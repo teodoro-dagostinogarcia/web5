@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://teodoro-dagostinogarcia.github.io/ouacc-website-v3/sitemap.xml
+Sitemap: https://teodoro-dagostinogarcia.github.io/web5/sitemap.xml

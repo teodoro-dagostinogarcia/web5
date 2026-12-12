@@ -5,19 +5,42 @@ document.addEventListener("DOMContentLoaded", async function () {
   const status = document.getElementById("search-status");
   if (!form || !input || !results || !status) return;
 
-  const indexUrl = document.body.dataset.siteRoot + "search-index.json";
+  const indexUrl = (document.body.dataset.siteRoot || "") + "search-index.json";
   let index = [];
+  let ready = false;
+  let failed = false;
+  const params = new URLSearchParams(location.search);
+  input.value = params.get("q") || "";
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    const q = input.value.trim();
+    history.replaceState({}, "", q ? "search.html?q=" + encodeURIComponent(q) : "search.html");
+    render(q);
+  });
+  status.textContent = "Loading search…";
   try {
     const response = await fetch(indexUrl, { cache: "no-store" });
+    if (!response.ok) throw new Error("Search index could not be loaded");
     index = await response.json();
+    if (!Array.isArray(index) || !index.every(function (item) {
+      return item && typeof item.title === "string" && typeof item.text === "string" && typeof item.url === "string";
+    })) throw new Error("Invalid search index");
+    ready = true;
   } catch (error) {
-    status.textContent = "Search is temporarily unavailable.";
-    return;
+    failed = true;
   }
 
   function render(raw) {
     const query = raw.trim().toLowerCase();
     results.innerHTML = "";
+    if (failed) {
+      status.textContent = "Search is temporarily unavailable. Please try again later.";
+      return;
+    }
+    if (!ready) {
+      status.textContent = "Loading search…";
+      return;
+    }
     if (!query) {
       status.textContent = "Enter a search term to begin.";
       return;
@@ -37,7 +60,9 @@ document.addEventListener("DOMContentLoaded", async function () {
     }).filter(function (entry) { return entry.score > 0; })
       .sort(function (a, b) { return b.score - a.score || a.item.title.localeCompare(b.item.title); });
 
-    status.textContent = ranked.length + " result" + (ranked.length === 1 ? "" : "s");
+    status.textContent = ranked.length > 30
+      ? "Showing 30 of " + ranked.length + " results. Refine your search to narrow the results."
+      : ranked.length + " result" + (ranked.length === 1 ? "" : "s");
     if (!ranked.length) {
       results.innerHTML = '<p class="no-results">No pages matched your search.</p>';
       return;
@@ -61,14 +86,5 @@ document.addEventListener("DOMContentLoaded", async function () {
     });
   }
 
-  const params = new URLSearchParams(location.search);
-  const initial = params.get("q") || "";
-  input.value = initial;
-  render(initial);
-  form.addEventListener("submit", function (event) {
-    event.preventDefault();
-    const q = input.value.trim();
-    history.replaceState({}, "", q ? "search.html?q=" + encodeURIComponent(q) : "search.html");
-    render(q);
-  });
+  render(input.value);
 });
