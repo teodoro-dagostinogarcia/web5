@@ -12,10 +12,11 @@
 </head>
 <body data-site-root="../">
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
+  <!-- BEGIN SHARED HEADER -->
+<header class="site-header">
   <div class="nav-shell">
     <a class="brand" href="../index.html" aria-label="OUACC home">
-      <img class="brand-mark" src="../OUCC_CREST.png" alt="OUACC crest">
+      <img class="brand-mark" src="../images/ouacc-crest.png" width="141" height="160" alt="OUACC crest">
       <span>
         <span class="brand-name">OUACC</span>
         <span class="brand-subtitle">Oxford University<br>Association Croquet Club</span>
@@ -23,7 +24,7 @@
       </span>
     </a>
     <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
-      <a href="../index.html">Home</a>
+      <a href="../index.html" class="nav-home">Home</a>
       
       <div class="nav-group">
         <a class="nav-parent" href="../oucc/about.html">The Club</a>
@@ -50,7 +51,7 @@
       </div>
       
       <div class="nav-group active">
-        <a class="nav-parent" href="../varsity/index.html">Varsity</a>
+        <a class="nav-parent" href="../varsity/index.html" aria-current="page">Varsity</a>
         <button class="nav-caret" type="button" aria-expanded="false" aria-label="Open Varsity menu">▾</button>
         <div class="dropdown-menu">
           <a href="../varsity/index.html" aria-current="page">Varsity overview</a><a href="../varsity/oxfordteam.html">Oxford team</a><a href="../varsity/varsity_results.html">Results</a><a href="../varsity/matchreports.html">Match reports</a><a href="../varsity/photos.html">Photographs</a><a href="../varsity/halfblue.html">Half Blues</a><a href="../varsity/archive.html">Archive</a>
@@ -74,11 +75,13 @@
       </div>
       
       <a class="nav-search" href="../search.html">Search</a>
+      <a class="nav-book" href="https://croquetbooking.com/book/index.php?view=day&amp;area=1&amp;room=1&amp;site=53">Book a court</a>
       <a class="nav-join" href="../oucc/join.html">Join</a>
     </nav>
     <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
   </div>
 </header>
+<!-- END SHARED HEADER -->
   <div class="page-shell">
   <div class="breadcrumb"><a href="../index.html">Home</a> / Varsity</div>
   <section class="page-hero">
@@ -105,14 +108,10 @@ our <a href="archive.html">archive</a> .</p>
 
       </article>
     </main>
-    <aside class="side-rail" aria-label="Section navigation">
-      <h2>Varsity</h2>
-      <nav><a href="../varsity/index.html" aria-current="page">Varsity overview</a><a href="../varsity/oxfordteam.html">Oxford team</a><a href="../varsity/varsity_results.html">Results</a><a href="../varsity/matchreports.html">Match reports</a><a href="../varsity/photos.html">Photographs</a><a href="../varsity/halfblue.html">Half Blues</a><a href="../varsity/archive.html">Archive</a></nav>
-      <div class="side-promo"><div class="section-label">Our sponsors</div><img alt="CE placeholder partner logo" src="../images/partners/ce-logo-long.png"><p>Our partners help support the Club and its programme of croquet.</p></div>
-    </aside>
   </div>
 </div>
-  <footer class="site-footer">
+  <!-- BEGIN SHARED FOOTER -->
+<footer class="site-footer">
 
   <div class="footer-shell">
 
@@ -228,7 +227,7 @@ our <a href="archive.html">archive</a> .</p>
           Croquet Cuppers
         </a>
 
-        <a href="../varsity/index.html">
+        <a href="../varsity/index.html" aria-current="page">
           Varsity
         </a>
 
@@ -275,10 +274,10 @@ our <a href="archive.html">archive</a> .</p>
 
       <div class="partner-logos">
 
-        <img
+        <a class="sponsor-link" href="../partnerships.html"><img
           src="../images/partners/ce-logo-long.png"
-          alt="CE"
-        >
+          alt="Croquet England"
+        ></a>
 
       </div>
 
@@ -297,5 +296,6 @@ our <a href="archive.html">archive</a> .</p>
   </div>
 
 </footer>
+<!-- END SHARED FOOTER -->
 </body>
 </html>

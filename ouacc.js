@@ -12,14 +12,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    if (nav && !nav.querySelector(".nav-book")) {
-        const bookingLink = document.createElement("a");
-        bookingLink.className = "nav-book";
-        bookingLink.href = "https://croquetbooking.com/book/index.php?view=day&area=1&room=1&site=53";
-        bookingLink.textContent = "Book a court";
-        nav.insertBefore(bookingLink, nav.querySelector(".nav-join") || null);
-    }
-
     document.querySelectorAll('img[src*="images/partners/"]').forEach(function (logo) {
         if (logo.closest("a")) return;
         const source = logo.getAttribute("src");

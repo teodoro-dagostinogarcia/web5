@@ -12,10 +12,11 @@
 </head>
 <body data-site-root="../">
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
+  <!-- BEGIN SHARED HEADER -->
+<header class="site-header">
   <div class="nav-shell">
     <a class="brand" href="../index.html" aria-label="OUACC home">
-      <img class="brand-mark" src="../OUCC_CREST.png" alt="OUACC crest">
+      <img class="brand-mark" src="../images/ouacc-crest.png" width="141" height="160" alt="OUACC crest">
       <span>
         <span class="brand-name">OUACC</span>
         <span class="brand-subtitle">Oxford University<br>Association Croquet Club</span>
@@ -23,7 +24,7 @@
       </span>
     </a>
     <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
-      <a href="../index.html">Home</a>
+      <a href="../index.html" class="nav-home">Home</a>
       
       <div class="nav-group active">
         <a class="nav-parent" href="../oucc/about.html">The Club</a>
@@ -74,11 +75,13 @@
       </div>
       
       <a class="nav-search" href="../search.html">Search</a>
+      <a class="nav-book" href="https://croquetbooking.com/book/index.php?view=day&amp;area=1&amp;room=1&amp;site=53">Book a court</a>
       <a class="nav-join" href="../oucc/join.html">Join</a>
     </nav>
     <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
   </div>
 </header>
+<!-- END SHARED HEADER -->
   <div class="page-shell">
   <div class="breadcrumb"><a href="../index.html">Home</a> / The Club</div>
   <section class="page-hero">
@@ -100,20 +103,16 @@ Club</a> : 1867 to present day</li>
 <li><a href="history/history2.html">Early References to Oxford University Croquet
 Club</a> : extracts from minute books of the
 University</li>
-<li><a href="http://www.oxfordcroquet.com/history/gazette/full_search.asp?query=oxford" target="_blank">Listing of Croquet in Oxford from the Croquet
+<li><a href="https://oxfordcroquet.org/history/gazette/full_search.php" target="_blank">Listing of Croquet in Oxford from the Croquet
 Gazette</a> from May 1904 to 1939</li>
 </ul>
 
       </article>
     </main>
-    <aside class="side-rail" aria-label="Section navigation">
-      <h2>The Club</h2>
-      <nav><a href="../oucc/about.html">About the Club</a><a href="../oucc/committee.html">Committee</a><a href="../oucc/join.html">Membership</a><a href="../oucc/directions.html">Find us</a><a href="../oucc/documents.html">Documents</a><a href="../oucc/history.html" aria-current="page">History</a></nav>
-      <div class="side-promo"><div class="section-label">Our sponsors</div><img alt="CE placeholder partner logo" src="../images/partners/ce-logo-long.png"><p>Our partners help support the Club and its programme of croquet.</p></div>
-    </aside>
   </div>
 </div>
-  <footer class="site-footer">
+  <!-- BEGIN SHARED FOOTER -->
+<footer class="site-footer">
 
   <div class="footer-shell">
 
@@ -196,7 +195,7 @@ Gazette</a> from May 1904 to 1939</li>
           Membership
         </a>
 
-        <a href="../oucc/history.html">
+        <a href="../oucc/history.html" aria-current="page">
           History
         </a>
 
@@ -276,10 +275,10 @@ Gazette</a> from May 1904 to 1939</li>
 
       <div class="partner-logos">
 
-        <img
+        <a class="sponsor-link" href="../partnerships.html"><img
           src="../images/partners/ce-logo-long.png"
-          alt="CE"
-        >
+          alt="Croquet England"
+        ></a>
 
       </div>
 
@@ -298,5 +297,6 @@ Gazette</a> from May 1904 to 1939</li>
   </div>
 
 </footer>
+<!-- END SHARED FOOTER -->
 </body>
 </html>

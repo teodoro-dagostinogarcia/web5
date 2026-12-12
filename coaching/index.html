@@ -12,10 +12,11 @@
 </head>
 <body data-site-root="../">
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
+  <!-- BEGIN SHARED HEADER -->
+<header class="site-header">
   <div class="nav-shell">
     <a class="brand" href="../index.html" aria-label="OUACC home">
-      <img class="brand-mark" src="../OUCC_CREST.png" alt="OUACC crest">
+      <img class="brand-mark" src="../images/ouacc-crest.png" width="141" height="160" alt="OUACC crest">
       <span>
         <span class="brand-name">OUACC</span>
         <span class="brand-subtitle">Oxford University<br>Association Croquet Club</span>
@@ -23,7 +24,7 @@
       </span>
     </a>
     <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
-      <a href="../index.html">Home</a>
+      <a href="../index.html" class="nav-home">Home</a>
       
       <div class="nav-group">
         <a class="nav-parent" href="../oucc/about.html">The Club</a>
@@ -37,7 +38,7 @@
         <a class="nav-parent" href="../coaching/howtoplay.html">Play</a>
         <button class="nav-caret" type="button" aria-expanded="false" aria-label="Open Play menu">▾</button>
         <div class="dropdown-menu">
-          <a href="../coaching/howtoplay.html" aria-current="page">How to play</a><a href="../coaching/intermediate.html">Intermediate coaching</a><a href="../coaching/handicapping.html">Handicapping</a>
+          <a href="../coaching/howtoplay.html">How to play</a><a href="../coaching/intermediate.html">Intermediate coaching</a><a href="../coaching/handicapping.html">Handicapping</a>
         </div>
       </div>
       
@@ -74,11 +75,13 @@
       </div>
       
       <a class="nav-search" href="../search.html">Search</a>
+      <a class="nav-book" href="https://croquetbooking.com/book/index.php?view=day&amp;area=1&amp;room=1&amp;site=53">Book a court</a>
       <a class="nav-join" href="../oucc/join.html">Join</a>
     </nav>
     <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
   </div>
 </header>
+<!-- END SHARED HEADER -->
   <div class="page-shell">
   <div class="breadcrumb"><a href="../index.html">Home</a> / Play</div>
   <section class="page-hero">
@@ -101,18 +104,18 @@ suitable equipment to buy for ordinary college and personal use, and
 details of a potential discount follow <a href="../college/equipment.html">this
 link</a> .</p>
 <h2 id="learning-the-game">Learning the game</h2>
-<p><a href="https://www.oxfordcroquet.com/coach/simplified/"><img alt="Simplified croquet court layout" data-hspace="15" data-vspace="0" src="../images/lawn.gif" style="float: right; margin: 0 0 15px 20px;"/></a></p>
+<p><a href="https://oxfordcroquet.org/coach/simplified/"><img alt="Simplified croquet court layout" data-hspace="15" data-vspace="0" src="../images/lawn.gif" style="float: right; margin: 0 0 15px 20px;"/></a></p>
 <p>To learn the game and tactics of croquet, OUACC recommends the book
 "Know the Game Croquet".
 This should be available in all good college libraries! For beginners we
 recommend looking at the
-<a href="http://www.oxfordcroquet.com/coach/simplified/" target="_top"><strong>simplified laws</strong></a> article on Dr Ian
+<a href="https://oxfordcroquet.org/coach/simplified/" target="_top"><strong>simplified laws</strong></a> article on Dr Ian
 Plummer's
-<a href="http://www.oxfordcroquet.com" target="_blank">Oxford Croquet
+<a href="https://oxfordcroquet.org/" target="_blank">Oxford Croquet
 website</a> . This website houses a huge number of articles wherein you
 can find out just about anything you want to know regarding croquet. We
 strongly recommend checking out the
-<a href="http://www.oxfordcroquet.com/coach/index.asp" target="_top">coaching section</a> for those eager to improve their
+<a href="https://oxfordcroquet.org/coach/" target="_top">coaching section</a> for those eager to improve their
 tactics.</p>
 <p>The Croquet England site also has
 <a href="https://www.croquetengland.org.uk/play-association-croquet/" target="_blank">a basic set of laws</a> and a full set of laws. The full
@@ -121,14 +124,10 @@ them alone. However, they will resolve almost all disputes!</p>
 
       </article>
     </main>
-    <aside class="side-rail" aria-label="Section navigation">
-      <h2>Play</h2>
-      <nav><a href="../coaching/howtoplay.html" aria-current="page">How to play</a><a href="../coaching/intermediate.html">Intermediate coaching</a><a href="../coaching/handicapping.html">Handicapping</a></nav>
-      <div class="side-promo"><div class="section-label">Our sponsors</div><img alt="CE placeholder partner logo" src="../images/partners/ce-logo-long.png"><p>Our partners help support the Club and its programme of croquet.</p></div>
-    </aside>
   </div>
 </div>
-  <footer class="site-footer">
+  <!-- BEGIN SHARED FOOTER -->
+<footer class="site-footer">
 
   <div class="footer-shell">
 
@@ -291,10 +290,10 @@ them alone. However, they will resolve almost all disputes!</p>
 
       <div class="partner-logos">
 
-        <img
+        <a class="sponsor-link" href="../partnerships.html"><img
           src="../images/partners/ce-logo-long.png"
-          alt="CE"
-        >
+          alt="Croquet England"
+        ></a>
 
       </div>
 
@@ -313,5 +312,6 @@ them alone. However, they will resolve almost all disputes!</p>
   </div>
 
 </footer>
+<!-- END SHARED FOOTER -->
 </body>
 </html>

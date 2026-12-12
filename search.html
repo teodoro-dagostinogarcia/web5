@@ -12,10 +12,11 @@
 </head>
 <body data-site-root="">
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
+  <!-- BEGIN SHARED HEADER -->
+<header class="site-header">
   <div class="nav-shell">
     <a class="brand" href="index.html" aria-label="OUACC home">
-      <img class="brand-mark" src="OUCC_CREST.png" alt="OUACC crest">
+      <img class="brand-mark" src="images/ouacc-crest.png" width="141" height="160" alt="OUACC crest">
       <span>
         <span class="brand-name">OUACC</span>
         <span class="brand-subtitle">Oxford University<br>Association Croquet Club</span>
@@ -23,7 +24,7 @@
       </span>
     </a>
     <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
-      <a href="index.html">Home</a>
+      <a href="index.html" class="nav-home">Home</a>
       
       <div class="nav-group">
         <a class="nav-parent" href="oucc/about.html">The Club</a>
@@ -73,12 +74,14 @@
         </div>
       </div>
       
-      <a class="nav-search active" href="search.html">Search</a>
+      <a class="nav-search active" href="search.html" aria-current="page">Search</a>
+      <a class="nav-book" href="https://croquetbooking.com/book/index.php?view=day&amp;area=1&amp;room=1&amp;site=53">Book a court</a>
       <a class="nav-join" href="oucc/join.html">Join</a>
     </nav>
     <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
   </div>
 </header>
+<!-- END SHARED HEADER -->
   <div class="page-shell">
 
   <section class="page-hero">
@@ -164,7 +167,8 @@
   </main>
 
 </div>
-  <footer class="site-footer">
+  <!-- BEGIN SHARED FOOTER -->
+<footer class="site-footer">
 
   <div class="footer-shell">
 
@@ -327,10 +331,10 @@
 
       <div class="partner-logos">
 
-        <img
+        <a class="sponsor-link" href="partnerships.html"><img
           src="images/partners/ce-logo-long.png"
-          alt="CE"
-        >
+          alt="Croquet England"
+        ></a>
 
       </div>
 
@@ -349,5 +353,6 @@
   </div>
 
 </footer>
+<!-- END SHARED FOOTER -->
 </body>
 </html>

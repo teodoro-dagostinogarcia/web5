@@ -21,7 +21,6 @@
 
     --max: 1160px;
     --measure: 70ch;
-    --rail: 224px;
 
     --shadow-soft: 0 1px 0 rgba(4, 33, 70, 0.05);
     --shadow-card: 0 4px 18px rgba(4, 33, 70, 0.09);
@@ -422,8 +421,7 @@ button {
 
 .page-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) var(--rail);
-    gap: 28px;
+    grid-template-columns: minmax(0, 1fr);
     align-items: start;
 
     padding-bottom: 44px;
@@ -495,6 +493,50 @@ button {
 
 .content li {
     margin: 0.13em 0;
+}
+
+/* Decimal labels match the linked references in the competition rules. */
+.content .competition-rules,
+.content .competition-rules > li > ol {
+    counter-reset: rule;
+    list-style: none;
+    padding-left: 2.7em;
+}
+
+.competition-rules > li,
+.competition-rules > li > ol > li {
+    position: relative;
+    counter-increment: rule;
+}
+
+.competition-rules > li::before,
+.competition-rules > li > ol > li::before {
+    content: counters(rule, ".") ".";
+    position: absolute;
+    right: calc(100% + 0.5em);
+    font-variant-numeric: tabular-nums;
+}
+
+.content .competition-rules > li {
+    margin-bottom: 1.25em;
+}
+
+.content .competition-rules > li > ol > li {
+    margin-top: 0.5em;
+}
+
+.competition-rules [id] {
+    scroll-margin-top: 96px;
+}
+
+@media (max-width: 600px) {
+    .content .competition-rules {
+        padding-left: 2em;
+    }
+
+    .content .competition-rules > li > ol {
+        padding-left: 0;
+    }
 }
 
 
@@ -649,96 +691,6 @@ button {
 
 .content summary::marker {
     color: var(--gold);
-}
-
-
-/* =========================================================
-   RIGHT-HAND SECTION RAIL
-   ========================================================= */
-
-.side-rail {
-    position: sticky;
-    top: 94px;
-
-    padding: 3px 0 0 2px;
-}
-
-.side-rail h2 {
-    margin: 0;
-    padding: 0 0 9px;
-
-    color: var(--blue);
-
-    font-family: "Libre Baskerville", Georgia, serif;
-    font-size: 15px;
-    font-weight: 700;
-}
-
-.side-rail nav {
-    border-top: 1px solid var(--line);
-}
-
-.side-rail nav a {
-    display: block;
-
-    padding: 8px 9px;
-
-    border-bottom: 1px solid var(--line);
-
-    color: var(--muted);
-    font-size: 10.5px;
-    text-decoration: none;
-}
-
-.side-rail nav a:hover,
-.side-rail nav a:focus-visible,
-.side-rail nav a[aria-current="page"] {
-    color: var(--blue);
-    background: rgba(228, 175, 51, 0.09);
-    box-shadow: inset 2px 0 0 var(--gold);
-}
-
-
-/* =========================================================
-   SPONSOR PANEL IN RIGHT RAIL
-   ========================================================= */
-
-.side-promo {
-    margin-top: 22px;
-    padding: 13px;
-
-    background: var(--white);
-
-    border: 1px solid var(--line);
-    border-top: 2px solid var(--gold);
-}
-
-.side-promo .section-label {
-    margin-bottom: 8px;
-
-    color: var(--green);
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
-}
-
-.side-promo img {
-    width: auto;
-    max-width: 190px;
-    max-height: 62px;
-
-    margin: 1px 0 5px;
-
-    object-fit: contain;
-}
-
-.side-promo p {
-    margin: 4px 0 0;
-
-    color: var(--muted);
-    font-size: 10.5px;
-    line-height: 1.45;
 }
 
 
@@ -1696,11 +1648,6 @@ button {
         padding-bottom: 28px;
     }
 
-    .side-rail {
-        position: static;
-        top: auto;
-    }
-
     .content {
         padding: 18px 20px 22px;
     }
@@ -2070,11 +2017,6 @@ button {
     }
 
     .page-grid { grid-template-columns: 1fr; }
-    .side-rail { position: static; order: -1; padding: 0 0 14px; }
-    .side-rail nav { display: flex; flex-wrap: wrap; gap: 0 4px; border-top: 0; }
-    .side-rail h2 { padding-bottom: 7px; }
-    .side-rail nav a { padding: 6px 8px; border: 1px solid var(--line); margin-bottom: 4px; }
-    .side-promo { display: none; }
     .home-hero-inner,
     .feature-inner { grid-template-columns: 1fr; }
     .home-photo { order: -1; min-height: 285px; }
@@ -2100,7 +2042,7 @@ button {
 }
 
 /* Collapse navigation before its links overflow at intermediate widths. */
-@media (max-width: 1000px) {
+@media (max-width: 1100px) {
     /* Tablets need the menu control as the full navigation is collapsed. */
     .nav-toggle { display: block; margin-left: auto; }
 
