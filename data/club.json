@@ -1,6 +1,17 @@
 {
   "email": "croquet.club@studentclubs.ox.ac.uk",
   "booking_url": "https://croquetbooking.com/book/index.php?view=day&area=1&room=1&site=53",
+  "mailing_list": {
+    "subscribe_email": "interested-2026-ouacc-subscribe@maillist.ox.ac.uk",
+    "instructions": "Send the prepared email, then follow any confirmation instructions you receive."
+  },
+  "social_links": [
+    {"name": "Instagram", "url": "https://www.instagram.com/oucroquet/"},
+    {"name": "Facebook", "url": "https://www.facebook.com/OUCroquet/"}
+  ],
+  "cuppers": {
+    "entry_status": "Entry dates and fees for the next competition have not yet been announced."
+  },
   "season": {
     "opens": "on the first day of Trinity term",
     "club_night": "Wednesdays from 5 pm"

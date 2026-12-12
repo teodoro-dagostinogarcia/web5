@@ -14,7 +14,7 @@
         <a class="nav-parent" href="{{root}}oucc/about.html">The Club</a>
         <button class="nav-caret" type="button" aria-expanded="false" aria-label="Open The Club menu">▾</button>
         <div class="dropdown-menu">
-          <a href="{{root}}oucc/about.html">About the Club</a><a href="{{root}}oucc/committee.html">Committee</a><a href="{{root}}oucc/join.html">Membership</a><a href="{{root}}oucc/directions.html">Find us</a><a href="{{root}}oucc/documents.html">Documents</a><a href="{{root}}oucc/history.html">History</a><a href="{{root}}members.html">Member resources</a><a href="{{root}}alumni.html">Alumni</a><a href="{{root}}partnerships.html">Partnerships</a><a href="{{root}}partnerships/benefits.html">Partner with us</a>
+          <a href="{{root}}oucc/about.html">About the Club</a><a href="{{root}}oucc/committee.html">Committee</a><a href="{{root}}oucc/join.html">Membership</a><a href="{{root}}oucc/directions.html">Find us</a><a href="{{root}}oucc/history.html">History</a>
         </div>
       </div>
       
@@ -22,7 +22,7 @@
         <a class="nav-parent" href="{{root}}coaching/howtoplay.html">Learn</a>
         <button class="nav-caret" type="button" aria-expanded="false" aria-label="Open Learn menu">▾</button>
         <div class="dropdown-menu">
-          <a href="{{root}}coaching/howtoplay.html">How to play</a><a href="{{root}}college/equipment.html">Equipment</a><a href="{{root}}coaching/intermediate.html">Intermediate coaching</a><a href="{{root}}coaching/handicapping.html">Handicapping</a><a href="{{root}}coaching/demomatch.html">Demonstration match (2022 archive)</a>
+          <a href="{{root}}coaching/howtoplay.html">How to play</a><a href="{{root}}college/equipment.html">Equipment</a><a href="{{root}}coaching/intermediate.html">Intermediate coaching</a><a href="{{root}}coaching/handicapping.html">Handicapping</a>
         </div>
       </div>
       
@@ -50,8 +50,14 @@
         </div>
       </div>
       
+      <div class="nav-group{{active:members}}">
+        <a class="nav-parent" href="{{root}}members.html">Members</a>
+        <button class="nav-caret" type="button" aria-expanded="false" aria-label="Open Members menu">▾</button>
+        <div class="dropdown-menu">
+          <a href="{{root}}members.html">Member resources</a><a data-club-booking="true" href="{{booking_url}}">Member court booking (external)</a><a href="{{root}}oucc/byelaws.html">Court byelaws</a><a href="{{root}}oucc/documents.html">Club documents</a>
+        </div>
+      </div>
       <a class="nav-search{{active:search}}" href="{{root}}search.html">Search</a>
-      <a class="nav-book" data-club-booking="true" href="{{booking_url}}">Book a court</a>
       <a class="nav-join" href="{{root}}oucc/join.html">Join</a>
     </nav>
     <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>

@@ -16,7 +16,8 @@ from html import escape as html_escape
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE_URL = "https://teodoro-dagostinogarcia.github.io/web5/"
-EXCLUDED = {"404.html", "search.html", "coaching/index.html", "college/join.html"}
+EXCLUDED = {"404.html", "search.html", "coaching/index.html", "college/join.html", "partnerships/benefits.html"}
+REDIRECTS = {"partnerships/benefits.html": "partnerships.html#partner-with-ouacc"}
 CLUB = json.loads((ROOT / "data/club.json").read_text(encoding="utf-8"))
 IMAGES = json.loads((ROOT / "data/images.json").read_text(encoding="utf-8")) if (ROOT / "data/images.json").exists() else {}
 VARSITY = json.loads((ROOT / "data/varsity.json").read_text(encoding="utf-8"))
@@ -51,6 +52,8 @@ def site_pages():
 
 
 def section_for(url):
+    if url in {"members.html", "oucc/documents.html", "oucc/byelaws.html", "oucc/codeofconduct.html", "oucc/constitution.html"}:
+        return "members"
     if url == "college/equipment.html":
         return "play"
     if url == "index.html":
@@ -71,6 +74,10 @@ def render_component(template, url):
     rendered = template.replace("{{root}}", prefix).rstrip()
     logos = ''.join('<a class="sponsor-link" href="' + prefix + 'partnerships.html" aria-label="Our partnership with ' + html_escape(sponsor["name"], quote=True) + '"><img src="' + prefix + html_escape(sponsor["logo"], quote=True) + '" alt="' + html_escape(sponsor["name"], quote=True) + '" width="' + str(sponsor["width"]) + '" height="' + str(sponsor["height"]) + '" loading="lazy" data-logo="true"></a>' for sponsor in CLUB["sponsors"])
     rendered = rendered.replace("{{sponsor_logos}}", logos)
+    rendered = rendered.replace("{{footer_sponsors}}", logos if url in {"index.html", "search.html", "404.html"} else '<a href="' + prefix + 'partnerships.html">Our sponsor: ' + html_escape(CLUB["sponsors"][0]["name"]) + '</a>')
+    resource = '<p class="sponsor-resource">New to the sport? <a href="' + prefix + 'coaching/howtoplay.html">Explore learning resources</a>.</p>' if section in {"members", "varsity", "fixtures"} else ""
+    rendered = rendered.replace("{{sponsor_resource}}", resource)
+    rendered = rendered.replace("{{social_links}}", " · ".join('<a href="' + html_escape(item["url"], quote=True) + '">' + html_escape(item["name"]) + ' (external)</a>' for item in CLUB["social_links"]))
     rows = "".join('<tr><th scope="row">' + escape(fee["category"]) + '</th><td>' +
                    escape(fee["period"]) + '</td><td>£' + str(fee["price"]) + '</td></tr>'
                    for fee in CLUB["membership"]["fees"])
@@ -79,6 +86,9 @@ def render_component(template, url):
         "applications_open": CLUB["membership"]["applications_open"],
         "key_deposit": str(CLUB["membership"]["key_deposit"]),
         "season_opens": CLUB["season"]["opens"], "club_night": CLUB["season"]["club_night"],
+        "student_fee": str(min(fee["price"] for fee in CLUB["membership"]["fees"] if fee["category"] == "Oxford University student")),
+        "mailing_list_url": "mailto:" + CLUB["mailing_list"]["subscribe_email"] + "?subject=subscribe",
+        "mailing_list_instructions": CLUB["mailing_list"]["instructions"],
     }
     for key, value in replacements.items():
         rendered = rendered.replace("{{" + key + "}}", escape(value))
@@ -89,6 +99,7 @@ def render_component(template, url):
     rendered = re.sub(r'<a\b[^>]*href="([^"]+)"[^>]*>',
                       lambda match: match[0][:-1] + ' aria-current="page">'
                       if match[1] == prefix + url else match[0], rendered)
+    rendered = "\n".join(line.rstrip() for line in rendered.splitlines())
     if "{{" in rendered:
         raise ValueError(f"Unresolved template token for {url}")
     return rendered
@@ -133,8 +144,9 @@ def render_varsity(name, url):
 
 
 def render_page(source, url, templates):
-    values = {**CLUB["membership"], "season_opens": CLUB["season"]["opens"], "club_night": CLUB["season"]["club_night"]}
-    for field in ("key_deposit", "applications_open", "season_opens", "club_night"):
+    values = {**CLUB["membership"], "season_opens": CLUB["season"]["opens"], "club_night": CLUB["season"]["club_night"],
+              "mailing_list_instructions": CLUB["mailing_list"]["instructions"], "cuppers_status": CLUB["cuppers"]["entry_status"]}
+    for field in values:
         source = re.sub(r'<!-- CLUB:' + field + r' -->.*?<!-- /CLUB:' + field + r' -->',
                         lambda _, field=field: '<!-- CLUB:' + field + ' -->' +
                         html_escape(str(values[field])) + '<!-- /CLUB:' + field + ' -->', source, flags=re.S)
@@ -167,7 +179,7 @@ def render_page(source, url, templates):
                     f' data-page-type="{page_family(url)}">', source, count=1)
     parents = {"club": ("oucc/about.html", "The Club"), "play": ("coaching/howtoplay.html", "Learn"),
                "cuppers": ("college/cuppersintro.html", "Cuppers"), "varsity": ("varsity/index.html", "Varsity"),
-               "fixtures": ("fixtures/index.html", "Fixtures")}
+               "fixtures": ("fixtures/index.html", "Fixtures"), "members": ("members.html", "Members")}
     prefix = "../" * (len(Path(url).parts) - 1)
     trail = '<a href="' + prefix + 'index.html">Home</a>'
     if section_for(url) in parents:
@@ -198,7 +210,46 @@ def render_page(source, url, templates):
     source = re.sub(r'<a\b[^>]*data-club-contact="true"[^>]*>.*?</a>', contact, source, flags=re.S)
     source = re.sub(r'<a\b[^>]*data-club-booking="true"[^>]*>',
                     lambda m: re.sub(r'href="[^"]*"', 'href="' + html_escape(CLUB["booking_url"], quote=True) + '"', m[0]), source)
-    return render_images(source, url)
+    source = re.sub(r'<a\b[^>]*data-club-mailing="true"[^>]*>',
+                    lambda m: re.sub(r'href="[^"]*"', 'href="mailto:' + html_escape(CLUB["mailing_list"]["subscribe_email"], quote=True) + '?subject=subscribe"', m[0]), source)
+    return render_metadata(render_images(source, url), url)
+
+
+def render_metadata(source, url):
+    source = re.sub(r'\s*<!-- BEGIN SHARED METADATA -->.*?<!-- END SHARED METADATA -->', '', source, flags=re.S)
+    title = re.search(r'<title>(.*?)</title>', source, re.S)[1]
+    description = re.search(r'<meta name="description" content="([^"]*)"', source)[1]
+    # Decode once before re-escaping attribute values.
+    from html import unescape
+    title, description = unescape(title), unescape(description)
+    canonical_path = REDIRECTS.get(url, "coaching/howtoplay.html" if url == "coaching/index.html" else url).split("#")[0]
+    canonical = SITE_URL + ("" if canonical_path == "index.html" else canonical_path)
+    image_url = SITE_URL + "images/editorial/playing_in_the_parks.jpg"
+    fields = [("property", "og:type", "website"), ("property", "og:site_name", "OUACC"),
+              ("property", "og:locale", "en_GB"), ("property", "og:title", title),
+              ("property", "og:description", description), ("property", "og:url", canonical),
+              ("property", "og:image", image_url), ("property", "og:image:alt", "Croquet on the OUACC courts in the University Parks"),
+              ("name", "twitter:card", "summary_large_image"), ("name", "twitter:title", title),
+              ("name", "twitter:description", description), ("name", "twitter:image", image_url),
+              ("name", "twitter:image:alt", "Croquet on the OUACC courts in the University Parks")]
+    metadata = '<!-- BEGIN SHARED METADATA -->\n<link rel="canonical" href="' + html_escape(canonical, quote=True) + '">\n'
+    metadata += "\n".join('<meta ' + kind + '="' + key + '" content="' + html_escape(value, quote=True) + '">' for kind, key, value in fields)
+    if url in REDIRECTS:
+        prefix = "../" * (len(Path(url).parts) - 1)
+        metadata += '\n<meta http-equiv="refresh" content="0; url=' + prefix + html_escape(REDIRECTS[url], quote=True) + '">'
+    if url in {"404.html", "search.html"} or url in REDIRECTS:
+        metadata += '\n<meta name="robots" content="noindex, follow">'
+    if url == "index.html":
+        club = {"@context": "https://schema.org", "@type": "SportsClub", "@id": SITE_URL + "#club",
+                "name": "Oxford University Association Croquet Club", "alternateName": "OUACC", "url": SITE_URL,
+                "email": CLUB["email"], "foundingDate": "1867", "image": image_url,
+                "logo": SITE_URL + "images/ouacc-crest.png", "sameAs": [item["url"] for item in CLUB["social_links"]],
+                "address": {"@type": "PostalAddress", "addressLocality": "Oxford", "addressCountry": "GB"},
+                "geo": {"@type": "GeoCoordinates", "latitude": 51.7601804, "longitude": -1.2530324}}
+        metadata += '\n<script type="application/ld+json">' + json.dumps(club, ensure_ascii=False).replace("<", "\\u003c") + '</script>'
+    metadata += '\n<!-- END SHARED METADATA -->\n'
+    source = re.sub(r'\s*</head>', '</head>', source, count=1)
+    return source.replace("</head>", "\n" + metadata + "</head>", 1)
 
 
 class ImageAttributes(HTMLParser):
@@ -280,7 +331,7 @@ def main():
     parser.add_argument("--check", action="store_true", help="Fail if generated files need updating")
     args = parser.parse_args()
     templates = {name: (ROOT / "_includes" / f"{name}.html").read_text(encoding="utf-8")
-                 for name in ("header", "footer", "sponsor", "membership")}
+                 for name in ("header", "footer", "sponsor", "membership", "key-facts")}
     stale = []
 
     def update(path, content):
@@ -306,7 +357,7 @@ def main():
             "url": url,
             "text": " ".join(" ".join(page.text).split()),
             "section": {"club": "The Club", "play": "Learn", "cuppers": "Cuppers",
-                        "varsity": "Varsity", "fixtures": "Fixtures", "home": "Home"}.get(section_for(url), "The Club"),
+                        "varsity": "Varsity", "fixtures": "Fixtures", "members": "Members", "home": "Home"}.get(section_for(url), "The Club"),
             "archive": page_family(url) == "archive" or url in {"college/join.html", "oucc/constitution.html", "oucc/codeofconduct.html"},
         })
 

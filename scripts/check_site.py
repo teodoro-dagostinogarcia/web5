@@ -11,7 +11,7 @@ import hashlib
 from html import unescape
 
 sys.dont_write_bytecode = True
-from update_site import ROOT, site_pages
+from update_site import ROOT, SITE_URL, CLUB, REDIRECTS, site_pages
 
 
 class Page(HTMLParser):
@@ -24,6 +24,8 @@ class Page(HTMLParser):
         self.headers = 0
         self.footers = 0
         self.sponsors = 0
+        self.meta = []
+        self.canonicals = []
         self.anchors = []
         self.empty_links = []
         self.main = False
@@ -33,6 +35,10 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "meta":
+            self.meta.append(attrs)
+        if tag == "link" and attrs.get("rel") == "canonical":
+            self.canonicals.append(attrs.get("href", ""))
         if tag == "main":
             self.main = True
         if tag == "h1":
@@ -87,6 +93,15 @@ def main():
             problems.append(f"{name}: shared header or footer is missing or duplicated")
         if name not in {"index.html", "search.html", "404.html"} and page.sponsors != 1:
             problems.append(f"{name}: sponsor acknowledgement is missing or duplicated")
+        if len(page.canonicals) != 1 or not page.canonicals[0].startswith(SITE_URL):
+            problems.append(f"{name}: expected one canonical URL under the published site")
+        for key in ("og:title", "og:description", "og:url", "og:image", "twitter:card"):
+            if len([meta for meta in page.meta if meta.get("name", meta.get("property")) == key and meta.get("content")]) != 1:
+                problems.append(f"{name}: missing or duplicated sharing metadata: {key}")
+        sponsor_files = {item["logo"].rsplit("/", 1)[-1] for item in CLUB["sponsors"]}
+        logo_count = sum(attrs.get("src", "").rsplit("/", 1)[-1] in sponsor_files for attrs in page.images)
+        if logo_count != len(CLUB["sponsors"]):
+            problems.append(f"{name}: sponsor logo is missing or repeated")
         problems.extend(f"{name}: duplicate id {key}" for key, count in Counter(page.ids).items() if count > 1)
         problems.extend(f"{name}: empty link to {url}" for url in page.empty_links)
         if re.search(r"\bplaceholder\b|ignore the form below", " ".join(page.visible), re.I):
@@ -158,6 +173,16 @@ def main():
         if not page or any("year" + str(year) not in page.ids for year in expected):
             problems.append(f"{name}: a restored historical account is missing")
     index = json.loads((ROOT / "search-index.json").read_text(encoding="utf-8"))
+    if any(item["url"] in REDIRECTS for item in index):
+        problems.append("A redirect page appears in search results")
+    home = (ROOT / "index.html").read_text(encoding="utf-8")
+    structured = re.findall(r'<script type="application/ld\+json">(.*?)</script>', home, re.S)
+    try:
+        club = json.loads(structured[0]) if len(structured) == 1 else {}
+        if club.get("@type") != "SportsClub" or club.get("email") != CLUB["email"] or club.get("url") != SITE_URL:
+            problems.append("Homepage Club structured data is missing or inconsistent")
+    except (ValueError, IndexError):
+        problems.append("Homepage structured data is invalid JSON")
     if len({item["url"] for item in index}) != len(index):
         problems.append("Duplicate search index URLs")
     if problems:
