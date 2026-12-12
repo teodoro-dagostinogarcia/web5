@@ -1,0 +1,137 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OUACC - Week 3 email</title>
+<style>
+* { margin: 0; padding: 0; border-collapse: collapse; font-family: Arial, Helvetica, sans-serif; font-size 10px;
+}
+#container { background-color: #fcfff4; width: 640px; }
+#mytable { width: 100%; background-color: #fcfff4; border: #000000 1px solid; }
+.fifty { width: 50%; background-color: #FFFFFF; }
+.vspacer { height: 15px; background-color: #519160; }
+.title { color: #FF9900; font-weight: bold; font-size: 18px; }
+.link { text-align: center; background-color: #EEEEEE; font-weight: bold; }
+p { margin: 10px; }
+.alert { color: #FF66FF; font-weight: bold; }
+.fg_white { color: white; }
+#footer { color: #FFFFFF; background-color: #bfcf91; text-align: center; }
+.copyright { font-size: 8px; color: #444444; margin: 0 2px 2px 2px; }
+</style>
+</head>
+
+<body>
+<p align="center">Display email <a href="http://users.ox.ac.uk/~croquet/mailshot/wk3/index.htm">in your browser</a></p>
+<table width="100%">
+  <tr>
+    <td></td>
+    <td width="640"><div id="container">
+        <table id="mytable">
+          <tr>
+            <td colspan="2"><a href="http://users.ox.ac.uk/~croquet"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/banner.jpg" width="640" height="97" alt="Oxford University Association Croquet Club banner"></a></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td colspan="2"></td>
+          </tr>
+          <tr>
+            <td colspan="2" ><p class="title">Week 3 - News</p>
+              <p>Good to see so many enthusiastic people coming to the FREE Croquet  Coaching last week. Coaching continues with session 3 - details below.</p>
+              <p><strong>Cuppers</strong>. Hopefully  the third round games are being completed this week.  </p>
+              <p><strong>Knocked out of Cuppers? </strong>Join the Club and get the skills to blast your opponents off the lawn next  year!</p>
+              <p>Oxford played Eynsham last Saturday with two players new to the  game on our side.  We won!  The next home fixtures are on the 19-20<sup>th</sup> April - contact the Captain <a href="mailto:mark.vanloon@merton.ox.ac.uk">Mark van Loon</a>, if you are interested in playing.</p>
+              <p>If you have not already joined then <a href="http://users.ox.ac.uk/~croquet/oucc/join.shtml" target="_blank">joining the Club</a> is  easy - students may join for Trinity term (£12) or for the entire Summer (£24). You  can obtain you own key for the equipment hut for a £5 deposit.</p>
+              <p class="link">  <a href="http://users.ox.ac.uk/~croquet/oucc/join.shtml" target="_blank">FIND OUT  MORE</a></p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk3/coach2.jpg" width="320" alt="Coaching at the OUACC lawns">
+              <p>Coaching  Week 3 - &quot;<a href="http://www.oxfordcroquet.com/coach/beginners/bcn3.asp" target="_blank">lecture notes</a>&quot;</p></td>
+            <td class="fifty"><p class="title">Free Croquet Coaching</p>
+              <p>This week we review the 'four-ball-break' and  learn the harder 3-ball break. We introduce more basic tactics and handicap  play.</p>
+              <p>Do join us at the University <a href="http://users.ox.ac.uk/%7Ecroquet/oucc/directions.shtml" target="_blank">lawns</a> for  the free coaching sessions <strong>5 p.m.  Tuesdays and Thursdays</strong>, <strong>weeks 1 to 4 Trinity</strong> Term. All you need  to bring are flat soled shoes. This is FREE - you do not need to be a member</p>
+              <p class="link"><a href="http://users.ox.ac.uk/~croquet/coaching/howtoplay.shtml" target="_blank" >FIND OUT  MORE</a></p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p class="title">Animated Croquet Manoeuvres </p>
+              <p>Finding it difficult to visualise 3- and 4-ball  breaks?</p>
+              <p>See the state of the art browser-based &quot;<em>demonstration sequences of a four-ball  break, pivot swap, 3-ball break, using bisques, extracting corner balls, a  triple and a sextuple peel.</em>&quot;</p>
+              <p class="link"><a href="http://www.oxfordcroquet.com/coach/3d/index.asp" target="_blank" >3D Virtual Croquet Lawn</a></p>
+              <p class="title">&nbsp;</p></td>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk3/3d.jpg" width="320" height="296" alt="3D animated lawn"></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk3/olympic.jpg" width="320" alt="1900 Olymics"></td>
+            <td class="fifty"><p class="title"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk3/olympic-logo.jpg" width="55" height="25" alt="Olympic logo">&nbsp;An Olympic Sport?</p>
+              <p>Croquet is credited with being the first Olympic event in which women participated.</p>
+              <p>At the 1900 Summer Olympics in Paris, three croquet events were contested. Seven men and three women participated.</p>
+              <p>The doubles competition was scheduled first, though it is unclear whether the French pair that won had any competition.</p>
+              <p>The one-ball singles was played the next week, followed by two-ball singles the week after. France, which supplied all 10 competitors, won all the medals. </p>
+              <p>Unfortunately this was the only appearance of croquet in the Olympics.</p>
+              <p>[image - The 1900 Olympic croquet tournament.]</p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p class="title">Wednesday is Club Night!</p>
+              <p> Wednesday evenings are when Club members know there  will be other people at the lawns. </p>
+              <p> There is scope for getting to know other members and  having games with new people, as well as individual coaching and setting  handicaps.</p>
+              <p>Club  Nights continue throughout the season.</p></td>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk2/players.jpg" width="320" alt="Playing at the OUACC lawns"></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk3/southern_federation_2015.jpg" width="320" alt="League Winners 2016"></td>
+            <td class="fifty"><p class="title">Play Croquet for the University</p>
+              <p> Any member is welcome to play for the University in  our matches against local teams.  These  matches are played 'handicap' hence a novice or weaker player will get extra  turns to give them an equal chance of winning.</p>
+              <p> Student members are eligible to play in the Varsity  Match.</p>
+              <p>Contact  the Captain, <a href="mailto:mark.vanloon@merton.ox.ac.uk">Mark van Loon</a>, if you are interested in competitive play.</p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p class="title">Croquet  Etiquette 2</p>
+              <p> Conventionally the lower handicap (better) player tosses  the coin at the start of a game! </p>
+              <p>At a croquet competition it is normally the <em>winner</em> who buys the drinks.  </p>
+              <p>It's normal to wear white clothing at formal croquet  competitions and tournaments.</p>
+              <p><br/>
+              </p></td>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk3/pimms-300x218.jpeg" width="320" height="233" alt="Pimms &amp; Croquet"></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td><img src="http://users.ox.ac.uk/~croquet/mailshot/wk3/AECC 1870.jpg" width="320" height="304" alt="Ladies and Gents mix"></td>
+            <td class="fifty"><p class="title">Random Croquet Facts</p>
+              <p> One reason for croquet's  popularity when it was introduced is that it gave an excuse for Ladies and  Gentlemen to meet socially. </p>
+              <p><strong>Jumping Balls! </strong>It  is a recognised croquet stroke to deliberately cause a ball to jump.  This is commonly used when running a hoop  which is blocked by another ball.  </p>
+              <p>Come to  coaching to find out how!</p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2" id="footer"><p>This email  has been sent by the <a href="http://users.ox.ac.uk/~croquet/">Oxford  University Association Croquet Club</a>.</p>
+              <p> If  you have any questions please contact us: <a href="mailto:croquet.club@studentclubs.ox.ac.uk">croquet.club@studentclubs.ox.ac.uk</a></p>
+              <p class="copyright">Copyright &copy;2017 Dr Ian Plummer</p></td>
+          </tr>
+        </table>
+      </div></td>
+    <td></td>
+  </tr>
+</table>
+</body>
+</html>

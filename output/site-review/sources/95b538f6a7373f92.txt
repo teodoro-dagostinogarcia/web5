@@ -1,0 +1,302 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Association Croquet Club - Welcome!</title>
+<style>
+.red {color:red;}
+.green {color:green;}
+</style>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="shortcut icon" href="/~croquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/~croquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+
+    <!--  Get banner and top links bar from source file -->
+
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file -->
+
+          <div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" -->
+          <h1>What kit to get and from where</h1>
+          <p>This page contains information about suitable equipment to buy for ordinary college and personal use, based on OUACC's experience of using similar equipment. For information about how to <strong>learn</strong> the basics of the game and how to receive <span style="color:red;">free</span> OUACC <strong>coaching</strong>, please follow <a href="/~croquet/coaching/howtoplay.shtml">this link</a>.</p>
+          <p>If you are considering buying kit, and would like to try out similar items before you buy or would like some further advice, then do not hesitate to get in touch with the <a href="http://users.ox.ac.uk/~croquet/oucc/committee.shtml">OUACC Committee</a>.</p>
+          <h2>Where to Buy Equipment</h2>
+          <p>[Updated April 2026.]</p>
+          <p>The most economic way of buying equipment is to buy the best value pieces of kit separately. Boxed sets are mostly naff and include unnecessary items. Separate pieces are available from various shops, but for many items the <strong><a href="https://www.croquetengland.org.uk/shop/" target="_blank">Croquet England Shop</a></strong> offers better prices than the high-street. Contact the CqE shop on 01242 233 555 or email<a href="mailto:office@croquetengland.org.uk"> office@croquetengland.org.uk</a>.  Note that being an <a href="https://www.croquet.org.uk/?p=ca/JoinUs" target="_blank">U25 <strong>Premium</strong> Croquet England Member</a> (&pound;10.50/&pound;18.00) gives you a <span style="color:red;"><strong>10%</strong></span> member discount  on many item in the CqE Shop, so if buying a George Wood  mallet (&pound;265-374), it is cheaper to join and buy a mallet with discount than buy a mallet on its own, etc. All you have to do is persuade your college/JCR to buy into the idea! Do check that the sum remains correct and exactly which items and how many of each are discounted in your membership deal!</p>
+          <h2> <strong>Boxed Croquet Sets from the Croquet England Shop</strong></h2>
+<p>The one thing not to  compromise on is the ball weight.</p>
+<p><strong>Discounts:</strong> If someone <u><a href="https://www.croquet.org.uk/?p=ca/JoinUs" target="_blank">joins  Croquet England</a></u> as a premium member, e.g. &pound;10.50 or &pound;18 for an  under 26-year old, there is a 10% discount on all items from the  shop.  Hence the George Wood  Hurlingham 4-Player Croquet Set at &pound;528.00 gets a &pound;52.80  discount easily covering the membership.</p>
+<p>The shop manager also writes: &quot;<em>If  a college is looking to buy a lot of stock, they are welcome to  contact us directly and we can look at what we can do for them as  well.</em>&quot; [<u><a href="mailto:office@croquetengland.org.uk">office@croquetengland.org.uk</a></u>]. </p>
+<p><strong>My  recommendations:</strong> &#10060; Avoid strongly,  &#10006; undesirable, &#10004; OK, &#9989; desirable.</p>
+<table border="1" style="border-collapse:collapse">
+  <tr valign="top">
+    <td><p><br/>
+      </p></td>
+    <th><p>From</p></th>
+    <th><p>To</p></th>
+    <th><p>Mallet shaft</p></th>
+    <th><p>Balls</p></th>
+    <th><p>Hoops</p></th>
+  </tr>
+  <tr valign="top">
+    <td><p><a href="https://www.croquetengland.org.uk/product/family-croquet-set/" target="_blank">Family Croquet Set</a></p></td>
+    <td><p>&pound;139</p></td>
+    <td><p>&pound;200</p></td>
+    <td><p>&#10004; Wood </p></td>
+    <td><p>&#10060; <span style="color:red;">9 oz</span> balls wrong diameter </p></td>
+    <td><p>&#10006; 4&rdquo; (10 cm) </p></td>
+  </tr>
+  <tr valign="top">
+    <td><p><a href="https://www.croquetengland.org.uk/product/garden-croquet-set/" target="_blank">Garden Croquet Set</a></p></td>
+    <td><p>&pound;185</p></td>
+    <td><p>&pound;244</p></td>
+    <td><p>&#10004; Wood </p></td>
+    <td><p>&#10060; <span style="color:red;">12 oz</span> balls unknown diameter</p></td>
+    <td><p>&#10006; 4&rdquo; (10 cm) </p></td>
+  </tr>
+  <tr valign="top">
+    <td><p><a href="https://www.croquetengland.org.uk/product/pro-croquet-set/" target="_blank">Pro Croquet Set</a></p></td>
+    <td><p>&pound;244</p></td>
+    <td><p>&pound;297</p></td>
+    <td><p>&#10004; Wood </p></td>
+    <td><p>&#10004; 16 oz, non-championship </p></td>
+    <td><p>&#10006; 4&rdquo; (10 cm) </p></td>
+  </tr>
+  <tr valign="top">
+    <td><p><a href="https://www.croquetengland.org.uk/product/4-player-garden-croquet-set-nylon-bag/" target="_blank">4-player GW Garden Croquet Set</a></p></td>
+    <td><p>&pound;358</p></td>
+    <td><p>&pound;506</p></td>
+    <td><p>&#10004; Wood </p></td>
+    <td><p>&#10004; 16 oz, non-championship  </p></td>
+    <td><p>&#10004; 3 7/8&rdquo; (10 cm) . Likely should read 7.7 cm</p></td>
+  </tr>
+  <tr valign="top">
+    <td><p><a href="https://www.croquetengland.org.uk/product/george-wood-4-player-hurlingham-croquet-set/" target="_blank">George Wood  Hurlingham 4-Player Croquet Set</a></p></td>
+    <td><p>&pound;528</p></td>
+    <td><p>&pound;600</p></td>
+    <td><p>&#10004; Wood </p></td>
+    <td><p>&#10004; 16 oz, non-championship</p></td>
+    <td><p>&#10004; 3 7/8&rdquo; (10 cm). Likely should read 7.7 cm</p></td>
+  </tr>
+  <tr valign="top">
+    <td><p><a href="https://www.croquetengland.org.uk/product/croquet-association-4-player-premium-croquet-set/" target="_blank">Croquet England Premium 4- Player Croquet Set</a></p></td>
+    <td><p>&pound;1,615</p></td>
+    <td><p><br/>
+      </p></td>
+    <td><p>&#10004; Wood </p></td>
+    <td><p>&#9989; 16 oz, Championship </p></td>
+    <td><p>&#9989; Championship  </p></td>
+  </tr>
+  <tr valign="top">
+    <td><p><a href="https://www.croquetengland.org.uk/product/croquet-england-hybrid-4-player-premium-croquet-set/" target="_blank">Croquet England Hybrid 4-Player Premium Croquet Set</a></p></td>
+    <td><p>&pound;1,695</p></td>
+    <td><p><br/>
+      </p></td>
+    <td><p>&#10004; &#10004; Partial carbon fibre shafts </p></td>
+    <td><p>&#9989; 16 oz, Championship  </p></td>
+    <td><p>&#9989; Championship </p></td>
+  </tr>
+  <tr valign="top">
+    <td><p><a href="https://www.croquetengland.org.uk/product/croquet-england-discovery-premium-4-player-croquet-set/" target="_blank">Croquet England Discovery 4-Player Premium Croquet Set</a></p></td>
+    <td><p>&pound;1,795</p></td>
+    <td><p><br/>
+      </p></td>
+    <td><p>&#9989; Carbon fibre shafts  </p></td>
+    <td><p>&#9989; 16 oz, Championship </p></td>
+    <td><p>&#9989; Championship  </p></td>
+  </tr>
+</table>
+<h2>Suitable Equipment for College Use</h2>
+          <p>The sections below contain details of items suitable for college use, and which are commonly used at the OUACC. For <em>detailed</em> information about buying kit see <a href="https://oxfordcroquet.org/equip/index.asp" target="_blank">https://oxfordcroquet.org/equip</a>. The prices in the sections below are only given for guidance: for up-to-date prices, please contact the supplier.</p>
+          <h2>Balls</h2>
+          <p>Note that for cuppers, visiting teams are permitted to bring standard equipment to substituted for absent or inferior equipment! You do not want to be practicing with a garage forecourt set. There are currently 3 types of Croquet England approved balls you can purchase. These meet the required tight specifications (size, bounce, weight).
+          Prices per set of four balls.<ul>
+            <li><strong>Sunshiny CQ-16 16 oz Tournament</strong><br>
+              <strong>&pound;491 </strong> available from the <a href="https://www.croquetengland.org.uk/product/sunshiny-tournament-16oz-croquet-balls-set-of-4/" target="_blank">Croquet England Shop</a>. These are more <strong>suitable for college purchases</strong> given their lower price.  These are  approved by Croquet England for championship play.<br>
+  &nbsp; </li>
+            <li><strong>Invictus Balls</strong>. Due soon in the UK.<br>
+              <strong>&pound;753!</strong> These are premium
+            championship standard croquet balls available from the <a href="https://www.croquetengland.org.uk/product/sunshiny-tournament-16oz-croquet-balls-set-of-4/" target="_blank">Croquet England Shop</a> and approved by Croquet England for championship play. The price is however ridiculous.</li>
+</ul>
+
+Available only from Australia - think long delivery times, shipping cost and customs duty:
+<ul>
+            <li><strong> Dawson International</strong><span style="color: red"> </span><strong>Mk3</strong><br>
+              Priced at around
+            &pound;550 for a set of four balls: <a href="https://www.dawsonballs.store/" target="_blank">https://www.dawsonballs.store/</a>. Croquet England approved for championship play.</li>
+          </ul>
+          <p>Many other balls <strong>DO NOT MEET </strong>the<strong> <a href="https://www.croquet.org.uk/?p=tournament/equipment" target="_blank">CqE specifications</a></strong>. If you have to economise ensure that the balls weigh <strong>16 oz</strong> (454 g). Read the description carefully: &quot;<span itemprop="description" target-of="appProductTabs" app-product-tabs="" template="tabs" default-texts="['Description','Items','Reviews']" first-opened="true" max-opened="1" add-reviews="1" add-aggregate-rating="true" css-modifier="horizontal left" import-list="[]" include-all-reviews="1" restrict-page-builder-tabs-class="" offset-top-elem="#headerarea" description="description"><em>The  balls meet with the regulation specifications for size and weight</em>&quot;. <strong>Urgh</strong>!!, they do not meet the <strong>bounce</strong> specifications and are not approved.</span></p>
+          <h2>Mallets</h2>
+          <p>When buying mallets there are several factors to consider, as well as price. (See <a href="https://oxfordcroquet.org/equip/mallets/" target="_blank">Oxford Croquet</a> for more than you wanted to know):</p>
+          <ul>
+            <li><strong>Handle length</strong><br>
+              The most common length is 36" (~91 cm), but if you are buying several for a college, it may be useful to include one that is slightly longer, for example 38" (96.5 cm), which may be more comfortable for taller players. Conversely, a shorter one can be useful, although this is less critical since players can always hold their hands slightly lower down a long shafted mallet.<br>&nbsp;
+            </li>
+            <li><strong>Handle material</strong><br>
+              Although mallets with wooden shafts are sometimes cheaper than other types, <strong>for general use in a college it IS  worth spending a little extra to buy a mallet with a carbon fibre or metal shaft</strong> which will not break easily if it receives rough treatment from inexperienced players. Having replacement handles/shafts fitted is expensive.<br>
+&nbsp; </li>
+            <li><strong>Weight</strong><br>
+              The typical weight is approximately 3lb (1360 g), since this often provides the best compromise for the demands of different strokes. Whilst handle length is a common option on mallets you normally accept the provided weight unless you want a bespoke mallet.<br>
+&nbsp;            </li>
+            <li><strong>Head length</strong><br>
+              Basic mallets often have approximately 9" long heads. However, where a longer head-length is an available option, it is well worth considering since longer heads are more 'stable' and more accurate to play with. For this reason the mallets used by elite players all tend to be about 11" long. Bear in mind also that longer length heads are easier to catch on the ground as the mallet is swung - for this reason <strong>for college use it is not advisable to buy a mallet with a head that is longer than 11".</strong> 10 - 11&quot; is fine.<br>
+&nbsp;            </li>
+            <li><strong>Head width</strong><br>
+              Narrower heads enable some shots to be played that might be hampered by a wider head, and most more expensive mallets tend to be quite narrow. However, for inexperienced players, such as <strong>for general college use, it is advisable to have a mallet with a standard head</strong> to reduce the likelihood of miss-hitting.<br>&nbsp;</li>
+          </ul>
+          <p>The following is a selection of mallets  of interest.</p>
+          <p>If possible avoid mallets with wooden shafts - they have a half-life measured in days. Pay extra for a carbon fibre shaft.</p>
+          <ul>
+            <li><strong>George Wood - Hybrid, Evolution or Discovery Mallets</strong> (&pound;265-374) - available from the <a href="https://www.croquetengland.org.uk/product-category/croquet-mallets/club-mallets/" target="_blank">CqE Shop</a> (Note potential 10% discount for Croquet England Premium members). Straightforward to purchase.<br>
+&nbsp;            </li>
+            <li><strong>Manor House's "2000"</strong> (~&pound;285) carbon fibre shaft, mallet wooden heads. Longer heads are available. Supplied by the manufacturer &quot;<a href="http://www.davetrimmermallets.co.uk/pidcocks.html" target="_blank">Dave Trimmer</a>&quot;. If you have a silly budget the top of the range carbon fibre mallets come in at ~&pound;500! There can be a waiting list of <strong>MANY</strong> months for some mallets so order early.<br>
+&nbsp;            </li>
+            <li><a href="https://dbmallets.co.uk/our-mallets/" target="_blank">db Mallets</a>. UK manufacturer. Robust design. &pound;248 - 336.<br>
+&nbsp;            </li>
+            <li><strong>M.C. Percival Mallets</strong> - <a href="http://www.croquetmallets.co.uk/" target="_blank">www.croquetmallets.co.uk</a>.<br>
+  &nbsp; </li>
+            <li><strong><a href="https://www.phcmallets.com/" target="_blank">PHC mallets</a></strong> from South Africa - rapid delivery.</li>
+          </ul>
+          <p>Don't forget that there are also charges for postage. If you buy a number of mallets, where applicable, postage is charged at bulk rates. <strong>Beware that mallets ordered from abroad can attract taxes and duties as well as shipping costs.</strong></p>
+          <h2><strong>Hoops</strong></h2>
+          <p>The ideal hoops for college are heavy metal hoops. Currently these would include the<a href="https://www.croquetengland.org.uk/product/croquet-england-championship-croquet-hoops/"> Croquet England Championship Croquet Hoops</a> (&pound;354) or if you have very deep pockets the <a href="https://www.croquetengland.org.uk/product/ultra-championship-croquet-hoops-set-of-6/" target="_blank">Ultra Championship Croquet Hoops</a> (&pound;660!) If your college buys solid metal hoops they should last many years. Tube and wire hoops are poor substitutes but budgets can be limited. See available hoops on the <a href="https://www.croquetengland.org.uk/shop/" target="_blank">Croquet England Shop</a> site. If possible avoid hoops which are 4&quot; (10.1 cm) wide; the intended gape is 3.75&quot; (~9.5 cm).</p>
+          <center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+<!-- InstanceEnd -->
+</body>
+</html>

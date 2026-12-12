@@ -1,0 +1,175 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Association Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/~croquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/~croquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+    
+    <!--  Get banner and top links bar from source file --> 
+    
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+    
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file --> 
+          
+          <div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" -->
+        <h1>Croquet Cuppers 2022 Report</h1>
+<p>Before Covid, Oxford's inter-college association croquet competition ('croquet cuppers') was regularly the largest sporting event in the university and (so far as I can tell) the largest single croquet tournament in the world. With a nine-round knockout bracket for 512 four-person teams, the maximum capacity is 2048 players, including seasoned players and absolute beginners alike.</p>
+<p>Yet, the last time a competition of this scope could be attempted was 2019! Due to the pandemic, there was no competition in 2020 and a mere 32-team competition in 2021. It was thus absolutely terrific to be able to have cuppers attempting to return to its former glory. While lacking two years' worth of word-of-mouth advertising, we nevertheless managed to gather together the 200 keenest teams for a substantial competition for 800 participants running over 8 weeks and in all the colleges.</p>
+<p>As usual, there was a plethora of confused and diverse 'house rules' being imported into some of the early games, which needed early ironing out. To help with this, the OUACC committee ran a demonstration match and eight large beginners' coaching sessions for anyone who turned up, generally around 30 a session. This coaching took players all the way from the basics of single ball strokes to how to play a four ball (or even three ball) break.</p>
+<p>Many beginners really took to the game, and the standard of cuppers games improved rapidly. We were also thrilled that, as intended, cuppers, the demo match, and the beginners' sessions all helped to boost membership of the club, where it is possible to get even more involved in association croquet and to improve rapidly.</p>
+<p>As mentioned, there was a great deal of variety in the skill and tactical knowledge of the tournament entrants. A particular challenge, especially for the most experienced players, was navigating the unpredictable terrain of the terrible college croquet lawns. Nevertheless, the play improved rapidly as the tournament went on, and so did the lawns, with the final and semi-finals (and optionally the quarter-finals) being played on the full-sized university lawns with more sturdy hoops. At this stage, the most practiced teams started getting the clearest upper hand.</p>
+<p>And so, we reached the final. The weather was sweltering, relieved only by a gentle and occasional breeze. Nevertheless, both teams were down in good time to warm up and discover that the lawns were faster than anything they had played before, rewarding precision and confident rushes. </p>
+<p>Curiously, the final ended up being between two Brasenose College teams. This can be placed down to a variety of factors: in part was the problem that many colleges had croquet participation hamstrung by Covid-related marquees being deposited on their poor lawns (a fate which Brasenose partly escaped), but the most important factor was the strong croquet culture engendered in the college by last year's OUACC president. It is a useful reminder of how successful cuppers can be at encouraging croquet, by starting at the college level and working up.</p>
+<p align="center"><a href="../../../images/2022_cuppers/cuppers-2022.JPG"><img src="../../../images/2022_cuppers/cuppers-2022-medium.jpg" width="723" height="458" alt="Both Brasenose teams, winners in yellow tops.  Phot Dr Ian Plummer"></a><br>
+Brasenose teams: Gaby Ford, Chris Summers, Ben Rienecker, Josh Taylor, Inigo De La Joya, <br>
+Dan Millard, Greg Simond, Tom Mewes. Winners in yellow tops. (Click for larger image).</p>
+<p>The Brasenose-Brasenose nature of the final was initially disappointing to the event organisers, as we worried that there would be fewer spectators. However, this worry was soon proved foolish as large numbers of supportive Brasenose college members and their friends came down to drink Pimm's in the sun (or, at least, in the dappled shade once the heat grew intolerable) and cheer on one or other of the teams.</p>
+<p>The teams played doubles matches, the better players on our upper lawn and the second pairs on the lower. Unlike teams from earlier in the tournament, who had shot for the first hoop or played &quot;Aunt Emma&quot; tactics, the finalists immediately showed that they knew what they were doing, with both games settling swiftly into a standard opening with the first ball to the East boundary and the second as a tice on the West.</p>
+<p>Both games had a sputtering start, with all players feeling the pressure of the final and the spectators and so missed some easy hoop runs. However, the four players of the Brasenose team that would go on to win clearly had the advantage of being able to build and maintain breaks more reliably, as well as a little more defensive savvy (e.g. pairing up on boundaries, shooting straight through opponents when unwisely paired in the middle of the lawn). This tactical prowess, picked up through coaching and diligent practice, ultimately paid dividends with victory on both lawns.</p>
+<p>All in all, the competition was a great success, excellently reminding us of how well suited cuppers can be at getting people into association croquet. To name just one example, four of the finalists went on to join the university team and win some of their games in this year's varsity match against Cambridge.
+</p>
+<p>Special thanks must go to those who made the event possible. The cuppers director, Will Allfrey, masterfully juggled the hundreds of disorganised players without breaking sweat, and our club coach, Ian Plummer, volunteered to run countless coaching sessions to improve the standard of the tournament. We must also thank our sponsors who provided the treasure trove of rewards for the winners (and a bottle or two for the runners up): the Oxford Wine Company, the Oxford Artisan Distillery, and the Croquet Association. The Croquet Association has been, as always, particularly supportive and we are always keen to work together and encourage student croquet (both to find young players, and older players who will rediscover the game later in their lives).
+</p>
+            <p align="right"><strong>Teddy Wilmot-Sitwell, OUACC President</strong></p>
+
+          <center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+<!-- InstanceEnd -->
+</body>
+</html>

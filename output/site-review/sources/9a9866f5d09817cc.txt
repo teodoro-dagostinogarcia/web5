@@ -1,0 +1,111 @@
+<html>
+<head>
+<title>Oxford University Association Croquet Club - Welcome!</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<link href="/%7Ecroquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+    
+    <!--  Get banner and top links bar from source file --> 
+    
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+    
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file --> 
+          
+          <div id=sidebar align = left >
+  <ul class="menu1">
+    <li class="top"> <a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/directions.shtml" class="top_link"><span>How to Find Us</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a> </li>
+    <li class="title1"> College Croquet </li>
+    <li class="top"> <a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a> </li>
+    <li class="title1"> Fixtures </li>
+    <li class="top"> <a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a> </li>
+    <li class="top"> <a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a> </li>
+    <li class="title1"> Coaching </li>
+    <li class="top"> <a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a> </li>
+    <li class="title1"> Varsity </li>
+    <li class="top"> <a href="/~croquet/varsity/" class="top_link"><span>Varsity</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a> </li>
+    <li class="title1"> CUPPERS SPONSORS </li>
+    <li class = "top"><span class="top"><a href="https://sipsmith.com/?srsltid=AfmBOorgnSajbzt38yWucW660An1cpmFPjDBgLy-acD-ptrGHb9WS-wF"  target="blank"><img src="/~croquet/includes/sipsmith-small.png" border="0" alt="Sipsmith Gins" title="Sipsmith Gins" align="center" width="190"></a></span></li>
+        <li class = "top"><span class="top"><a href="https://www.croquetengland.org.uk/"  target="blank"><img src="/~croquet/includes/CroquetEngland_Logo_Circle-sm.jpg" border="0" alt="Croquet England" title="Croquet England" align="center" width="190"></a></span></li>
+  </ul>
+</div>
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><h1>Croquet Cuppers 2026 Entry</h1>
+          <p>The entry fee for Croquet Cuppers is &pound;4 PER TEAM. Team captains are responsible for paying their team's fee.</p>
+                    <p> In order to complete your entry for Croquet Cuppers 2026, please pay the &pound;4 fee via PayPal. This should generate an automatic confirmation from PayPal, and all teams will be emailed by the Cuppers Director once entries have closed (<strong>Saturday 10pm on April 25 (0th Week TT) 2026</strong>.) </p>
+          <p> Any PayPal account or credit or debit card can be used so long as the team captain's <em><strong>Oxford University</strong></em> email address is in this box.</p>
+          <center>
+            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+              <input type="hidden" name="cmd" value="_s-xclick">
+              <input type="hidden" name="hosted_button_id" value="7WTUJSZ32JHL2">
+              <table>
+                <tr>
+                  <td><input type="hidden" name="on0" value="Croquet Cuppers e-mail address">
+                    <strong>Captain's Oxford e-mail address</strong></td>
+                  <td><input type="text" name="os0" maxlength="200" size="60"></td>
+                </tr>
+              </table>
+              <input type="image" src="https://www.paypalobjects.com/en_GB/i/btn/btn_paynowCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+              <img alt="" border="0" src="https://www.paypalobjects.com/en_GB/i/scr/pixel.gif" width="1" height="1">
+            </form>
+          </center>
+
+          <br/>
+          <br/>
+          <table align="center" cellpadding="5">
+            <tr>
+              <td bgcolor="#195042"><div align="center"><img src="../includes/sipsmith-small.png" width="190" height="113" alt="Sipsmiths"></div>
+                <p style="color:white;">Croquet Cuppers 2026 is supported by Sipsmith, our Official Drinks Partner. Founded in London in 2009, Sipsmith was the first copper-pot distillery to open in the city in nearly two centuries, playing a significant role in the revival of small-batch gin production in the UK. The distillery produces its spirits using traditional copper stills and a one-shot distillation process. Its core product, Sipsmith London Dry Gin, is made using a blend of botanicals including juniper berries, citrus peels, and spices, alongside a broader range of expressions such as sloe gin, overproof gin, and flavoured variants. Sipsmith has become an established name in the modern craft spirits sector, combining traditional distillation methods with a contemporary product range, and its support contributes to the delivery of Croquet Cuppers 2026, including the competition finals.</p></td>
+            </tr>
+          </table>
+          <!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+</body>
+</html>

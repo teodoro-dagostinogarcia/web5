@@ -1,0 +1,230 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+
+<!-- InstanceBeginEditable name="doctitle" -->
+
+<title>Oxford University Croquet Club - Welcome!</title>
+
+<!-- InstanceEndEditable -->
+
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+<link rel="shortcut icon" href="/~croquet/favico.ico">
+
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+
+<link href="/~croquet/stylesheet.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body background="/~croquet/Background1.gif">
+
+<center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="1000px">
+
+
+
+
+
+
+<!--  Get banner and top links bar from source file -->
+
+<!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+
+
+  <tbody>
+
+    <tr valign="top">
+
+
+      <td bgcolor="#dddddd">
+<!-- Get side navigation bar from file -->
+
+<div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+
+      </td>
+
+
+
+
+      <td colspan="2" class="bodytext" bgcolor="#FFFFFF">
+  
+
+  <!-- InstanceBeginEditable name="contents" -->
+
+
+
+<h1>The 2012 Varsity Match (14.6.2012)</h1>
+
+
+
+
+<p>Simon Hathrell's report on this years match can be found <a href="http://www.angliacroquet.uk/2012/varsity/varsity_match.php">here</a>.</P>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+
+
+    </tr>
+
+
+
+
+
+
+
+  
+  </tbody>
+</table>
+
+
+
+</center>
+
+
+
+<!-- InstanceEnd -->
+</body>
+</html>

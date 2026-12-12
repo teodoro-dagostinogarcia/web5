@@ -1,0 +1,20 @@
+{
+  "college/archive/cuppersdraw2011.html": {
+    "table_class": "knockout-draw",
+    "rows": 551,
+    "cell_text_sha256": "aaefa2c5a4526ee35ca21d04e2a0821f65eadc026d5846b35c49f28cd302f206",
+    "source": "https://users.ox.ac.uk/~croquet/college/archive/cuppersdraw2011.shtml"
+  },
+  "varsity/reports/varsity_05.html": {
+    "table_class": "match-scores",
+    "rows": 10,
+    "cell_text_sha256": "ce5f71859b8ee5521ea41c21dae965db2ea6582b84c0240f5dc68165b51f5960",
+    "source": "https://users.ox.ac.uk/~croquet/varsity/reports/varsity_05.shtml"
+  },
+  "varsity/reports/varsity_97.html": {
+    "table_class": "match-scores",
+    "rows": 11,
+    "cell_text_sha256": "a3840729a0a58a30c6a44f136e0bd528fe08dfbfb5ac8265a6c8adf36d937fc8",
+    "source": "https://users.ox.ac.uk/~croquet/varsity/reports/varsity_97.shtml"
+  }
+}

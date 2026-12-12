@@ -1,0 +1,328 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html><!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/~croquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/~croquet/stylesheet.css" rel="stylesheet" type="text/css">
+</head><body background="/~croquet/Background1.gif">
+
+<center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="1000px">
+
+
+
+
+
+
+<!--  Get banner and top links bar from source file -->
+
+<!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+
+
+  <tbody>
+
+    <tr valign="top">
+
+
+      <td bgcolor="#dddddd">
+<!-- Get side navigation bar from file -->
+
+<div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+
+      </td>
+
+
+
+
+      <td colspan="2" class="bodytext" bgcolor="#FFFFFF">
+  
+  <!-- InstanceBeginEditable name="contents" -->
+
+<h1>The 2004 Varsity Match (17.6.2004)</h1>
+
+<p>Oxford had ambitious goals for the varsity match this year. Not only was the win expected but there was a desire to get the afternoons games wrapped up in time the hear England v Switzerland on the radio in the minibus home! Things failed to go to plan from the start - traffic meant that Oxford arrived 30mins late for the usual start time.</p>
+
+<p>Kirby finished his match quickly as expected, opting only to do a triple. Gooding similarly finished his game by pulling off his first ever triple peel. Gray and Snow performed confidently against opponents whose preference for golf croquet showed in their ability to run hoops from amazing places. However Follows and Mooring struggled to get going. Mooring vs Elliston provided some excitement to the morning's games finishing level on time, after Mooring clawed back a few hoops in the last turn. Elliston suffered from the pressure, failing to get good position on his hoop, allowing Mooring to make the final hoop.</p>
+
+<p>Lunch at the 8 Bells was as good as ever.</p>
+
+<p>The depth of ability available for the Oxford team allowed us to hold trials for the places on the team. The decision was made to select 9 players rather than 6 to give varsity match experience to our newer players. The 3 new players for the afternoon were by no means weaker than the players that they substituted and had been selected as the better doubles players. Hope did what was necessary to allow Kirby to do a quintuple peel. Whilst Evseev showed his excellent break play to set Gooding up for another triple. Nobody is sure if this came to grief from incompetence or our sympathy for the Cambridge players.... Snow and Hansen finished the match to claim the 9-0 victory for Oxford for the second year running. </p>
+
+<p>Sadly with games running to time in the morning, and an extend lunch break at the pub, only 15mins of play remained in the England match.</p>
+
+
+<p>We are all grateful to The Hurlingham Club for once again kindly hosting the Varsity match on their excellent lawns.</p>
+<h2>The Teams</h2>
+<p>Players are listed by team, with handicaps in brackets. An asterisk indicates the team captain.</p>
+<table border="1" cellspacing="0" cellpadding="2">
+  <tr>
+    <th scope="col">Oxford</th>
+    <th scope="col">Cambridge</th>
+  </tr>
+  <tr>
+    <td>Jonathan Kirby (-2)</td>
+    <td>Asif Arshad* (14) </td>
+  </tr>
+  <tr>
+    <td>Mark Gooding (2) </td>
+    <td>Chris Rome (24) </td>
+  </tr>
+  <tr>
+    <td>Mark Snow (7) </td>
+    <td>B Wylie (24) </td>
+  </tr>
+  <tr>
+    <td>David Follows* (8) </td>
+    <td>W Hill (24) </td>
+  </tr>
+  <tr>
+    <td>Sam Mooring (10) </td>
+    <td>Paul Elliston (24) </td>
+  </tr>
+  <tr>
+    <td>Alex Gray (14) </td>
+    <td>Alex Mair (24) </td>
+  </tr>
+  <tr>
+    <td>John Hope (14) </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>Anton Evseev (16) </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>Chris Hansen (18) </td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+<h2>Singles Results </h2>
+<table border="1" cellspacing="0" cellpadding="2">
+  <tr>
+    <th scope="col">Oxford</th>
+    <th scope="col">&nbsp;</th>
+    <th scope="col">Cambridge</th>
+    <th scope="col">Score</th>
+  </tr>
+  <tr>
+    <td>Jonathan Kirby </td>
+    <td>vs</td>
+    <td>Asif Arshad </td>
+    <td>+26TP</td>
+  </tr>
+  <tr>
+    <td>Mark Gooding </td>
+    <td>vs</td>
+    <td>Chris Rome </td>
+    <td>+26TP</td>
+  </tr>
+  <tr>
+    <td>Mark Snow </td>
+    <td>vs</td>
+    <td>B Wylie </td>
+    <td>+19</td>
+  </tr>
+  <tr>
+    <td>David Follows </td>
+    <td>vs</td>
+    <td>W Hill </td>
+    <td>+10(T)</td>
+  </tr>
+  <tr>
+    <td>Sam Mooring </td>
+    <td>vs</td>
+    <td>Paul Elliston </td>
+    <td>+1(T)</td>
+  </tr>
+  <tr>
+    <td>Alex Gray </td>
+    <td>vs</td>
+    <td>Alex Mair </td>
+    <td>+23</td>
+  </tr>
+</table>
+<h2>Doubles Results</h2>
+<table border="1" cellspacing="0" cellpadding="2">
+  <tr>
+    <th scope="col">Oxford</th>
+    <th scope="col">&nbsp;</th>
+    <th scope="col">Cambridge</th>
+    <th scope="col">Score</th>
+  </tr>
+  <tr>
+    <td>JK &amp; JH </td>
+    <td>vs</td>
+    <td>AA &amp; BW </td>
+    <td>+23QnP</td>
+  </tr>
+  <tr>
+    <td>MG &amp; AE </td>
+    <td>vs</td>
+    <td>CR &amp; WH </td>
+    <td>+25</td>
+  </tr>
+  <tr>
+    <td>MS &amp; CH </td>
+    <td>vs</td>
+    <td>PE &amp; AM </td>
+    <td>+17</td>
+  </tr>
+</table>
+<h2>The Result</h2>
+<p><strong>Oxford 9-0 Cambridge  </strong></p>
+<p>&nbsp;</p>
+
+
+
+
+
+
+<center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+
+
+    </tr>
+
+
+
+
+
+
+
+  
+  </tbody>
+</table>
+
+
+
+</center>
+
+
+
+<!-- InstanceEnd -->
+</body>
+</html>

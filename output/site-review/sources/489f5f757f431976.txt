@@ -1,0 +1,183 @@
+9<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Association Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/%7Ecroquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+
+    <!--  Get banner and top links bar from source file -->
+
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file -->
+
+          <div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" -->
+          <h1>Student Association Croquet Championships <strong>2023</strong></h1>
+          <!-- <p>[<strong>Information about the 2023 Student Association Croquet Championships will appear here in due course. See also the entry in the <a href="https://www.croquet.org.uk/?p=tournament/caCalendar&TwOpen=y&calBaseID=4882" target="_blank">Croquet Association Calendar</a>. <span style="color:red">THE DATES AND INFORMATION ON THE CA CALENDAR ARE PROVISIONAL!</span></strong>]</p> -->
+          <p>The dates of the event are the 29th and 30th of July and the closing date for entries is the 22nd of July. It is free to enter both the singles and the doubles competitions. There will be a social on the Saturday night where food is provided, but otherwise it will be entrants to organise their own food (we can recommend good local eateries). It is also your responsibility to find accommodation for the weekend, though members of the club may be able to provide rough accommodation and we can point you in the direction of colleges that provide fairly priced accommodation over the summer. See below for more information on accommodation. Watch this page for updates on the format of the two events, which will be given below. Please send expressions of interest for the 2023 Championship to <a href="mailto:croquet.club@studentclubs.ox.ac.uk">croquet.club@studentclubs.ox.ac.uk</a>.</p>
+          <hr>
+          <p>THE 2023 STUDENT CROQUET CHAMPIONSHIPS</p>
+          <p align="center">Sponsored by <a href="http://www.croquet.org.uk">The Croquet Association</a>.</p>
+          <table width="100%">
+            <tbody>
+              <tr valign="top">
+                <td valign="top"><b>Venue:</b></td>
+                <td>Oxford University, the <a href="/%7Ecroquet/oucc/directions.shtml">University Parks</a></td>
+              </tr>
+            </tbody>
+          </table>
+          <h2>Event 1: The Student Open Championship</h2>
+          <blockquote>A Championship for individual players, to be played under the laws of level-advanced play. The format is likely to be a variant on a Swiss tournament, with the leading four players at lunchtime on Sunday being entered into a semi-final and final in the afternoon. The final will be seeded so that competitors from the same university will not meet in the first round if possible. <b>The Dudley Hamilton Miller Cup</b>.
+            Holder: <em>Aston Wade, Exeter University </em></blockquote>
+          <h2> Event 2:&nbsp; The Students' Doubles Championship</h2>
+          <blockquote>Teams of 2 players from the same institution playing level-advanced doubles.&nbsp; The format will depend on how many teams enter. <b>The Edmund Reeve Cup</b>. Holders: <em>Felix O'Rahilly & Finn Sutcliffe, Cambridge University</em></blockquote>
+          <h2>Exceptions and Additions to General Conditions</h2>
+          <ol>
+            <li>The Championships are being promoted by the Croquet Association. The format will depend on the number of entries. Regional heats will be organised prior to the final if
+              required. </li>
+            <li>To be eligible to compete, an entrant must be a student registered for and following a degree, diploma or apprenticeship at a Higher Education provider (listed on the gov.uk website gov.uk/check-a-university-is-officiallyrecognised/recognised-bodies) or international equivalent. A student finishing a course of study in December or March is eligible until the end of the academic year.</li>
+            <li>The cost of bed and breakfast accommodation in Oxford is likely to be in the region of &pound;60 per day. Players are responsible for making their own accommodation arrangements and accommodation lists can be requested with the entries. Limited rough accommodation is available with the Oxford team members - please contact the Secretary.</li>
+            <li>Athletic Unions may support expenses for this championship - players should apply to their own unions to determine the level of support.</li>
+          </ol>
+
+          <center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+<!-- InstanceEnd -->
+</body>
+</html>

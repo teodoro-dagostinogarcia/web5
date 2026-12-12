@@ -27,7 +27,16 @@ are still needed after layout or interaction changes.
 ## Shared information
 
 - `data/club.json`: the Club email, court booking address, confirmed membership
-  fees, key deposit and application-opening period.
+  fees, key deposit, application-opening period, court-opening wording, club night
+  and current sponsor artwork. The Club confirmed that courts open on the first
+  day of Trinity term, club night is Wednesday at 5 pm, and Croquet England is
+  the only current sponsor.
+- `data/varsity.json`: recorded results, players and available year resources.
+  Shared result/team tables, report links and photograph cross-links are generated
+  from this file. Keep disputed records explicitly qualified and cite corrections.
+- `data/archive-integrity.json`: row counts and cell-text fingerprints for the
+  restored 2011 draw and the 1997/2005 Varsity score records. Update only after
+  checking an intentional correction against its recorded source.
 - `_includes/header.html`: primary navigation and current-section tokens.
 - `_includes/footer.html`: footer links and partner acknowledgement.
 - `_includes/sponsor.html`: the side acknowledgement; it moves beneath the main
@@ -39,6 +48,20 @@ relative links for every folder depth. The `data-club-contact` and
 `data-club-booking` attributes keep current contact and booking links connected
 to the shared data. `CLUB` comment markers update isolated membership facts.
 Historical individual email addresses and archived fees remain historical.
+
+The old homepage's dated accounts are preserved in three static archive pages:
+`fixtures/reports/student-championships.html`,
+`college/reports/previous-finals.html` and
+`varsity/reports/homepage-records.html`. These are existing historical records,
+not a live news feed. The 2022 demonstration announcement is also preserved as
+`coaching/demomatch.html`. Keep original names, captions and credits; distinguish
+an editorial correction from the original narrative.
+
+Source checks made on 12 December 2026 confirmed the 1965 Varsity score as 6–0
+in the contemporary Croquet Gazette (August 1965, issue 82, PDF page 4), and
+the 2002 match date as 20 June in the Croquet Association's news archive. The
+1967 score and the 1968–1969 entries remain qualified because the available
+records conflict. Do not calculate definitive cumulative totals from them.
 
 For a new page, copy a page of the same type, retaining one shared header and
 footer region and, on interior pages, the shared sponsor region. Update

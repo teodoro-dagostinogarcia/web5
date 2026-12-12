@@ -1,0 +1,277 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+
+<!-- InstanceBeginEditable name="doctitle" -->
+
+<title>Oxford University Croquet Club - Welcome!</title>
+
+<!-- InstanceEndEditable -->
+
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+<link rel="shortcut icon" href="/~croquet/favico.ico">
+
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+
+<link href="/~croquet/stylesheet.css" rel="stylesheet" type="text/css">
+
+</head><body background="/~croquet/Background1.gif">
+
+<center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="1000px">
+
+
+
+
+
+
+<!--  Get banner and top links bar from source file -->
+
+<!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+
+
+  <tbody>
+
+    <tr valign="top">
+
+
+      <td bgcolor="#dddddd">
+<!-- Get side navigation bar from file -->
+
+<div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+
+      </td>
+
+
+
+
+      <td colspan="2" class="bodytext" bgcolor="#FFFFFF">
+  
+
+  <!-- InstanceBeginEditable name="contents" -->
+
+
+
+<h1>The 2005 Varsity Match (16.6.2005)</h1>
+
+
+<P>Oxford beat Cambridge in the 2005 Varsity Match by 8 games to 1.</P>
+
+<P>The match was held yesterday, Thursday 16th June, at the Hurlingham Club in 
+London.</P>
+
+<P>Richard Hilditch kindly agreed to come along to act as a referee, but he and 
+the players were a little disappointed that the promised sunshine didn't 
+materialise - instead it was cloudy with some misty rain and the odd heavier 
+shower. The Hurlingham Club was its usual immaculate self, with the Marsh 
+Classic professional tennis tournament going on as a backdrop to the Varsity 
+Match (or the other way round, depending on your point of view). The rain 
+ensured that the lawns were just on the slow side of easy-paced, but so much 
+flatter and smoother than anything in Oxford or Cambridge that the teams 
+found them a real pleasure to play on.</P>
+
+<P>Oxford were strong favourites to win the match for the third year running, 
+and most of last year's team were back again. In contrast, Cambridge had a 
+team with very little experience of competitive Association Croquet. Four of 
+the singles matches were settled in Oxford's favour by large margins, and at 
+number two Mark Snow established an unassailable lead but was unable to 
+close out a finish before time was called. In the last match, Sam Mooring 
+seemed unusually out of form, and eventually lost by 7 to a good performance 
+by Hugo Bush. Singles score: Oxford 5 Cambridge 1.</P>
+
+<P>This year the traditional lunch at the Eight Bells was turned down in the 
+interests of time. The Oxford team and some of the Cambridge team went to 
+the River Cafe (I think the proprietor thought the Opens had started when we 
+turned up in whites) while the remainder grabbed a sandwich from one of 
+Hurlingham's own eateries. With the match won at lunchtime, the teams made 
+five substitutions between them for the afternoon doubles. This didn't 
+affect the pattern, as Oxford won all three matches, two of them by large 
+margins again.</P>
+
+<P>Cambridge can take a lot of positives out of their performance as they 
+performed better than the gulf between the teams would have suggested. Hugo 
+in particular seemed to have all the strokes, and with a bit more playing 
+could be a good player. If Richard Gibson learned to be more decisive then 
+he could improve very rapidly too, but as it was both his games went to time 
+and it seemed that he couldn't possibly catch up in the three hours 
+available. From the matches I saw, Andrew Cottrell and Roger Cotes played 
+particularly well for Oxford.</P>
+
+<P>Both teams would like to thank the Hurlingham club warmly for hosting the 
+match once more.</P>
+
+<P>Jonathan</P>
+
+
+<h2>Results: (Oxford names first) </h2>
+
+Jonathan Kirby bt Asif Arshad (c) +20
+<br>Mark Snow bt Richard Gibson +12T (19-7)
+<br>Andrew Cottrell bt Mikey Lear +25
+<br>Sam Mooring lost to Hugo Bush -7
+<br>Chris Hansen (c) bt Michael T +24
+<br>Roger Cotes bt Chris Fenwick +24
+
+<br>Snow and Cotes bt Arshad and Alan Mak +23
+<br>Cottrell and Michael Solomon bt Bush and Gibson +10T (23-13)
+<br>Mooring and Anton Evseev bt Will Seymour and James Ellis +20
+
+
+
+
+
+
+
+
+
+
+
+<center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+
+
+    </tr>
+
+
+
+
+
+
+
+  
+  </tbody>
+</table>
+
+
+
+</center>
+
+
+
+<!-- InstanceEnd -->
+</body>
+</html>

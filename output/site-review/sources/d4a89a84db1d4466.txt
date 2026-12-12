@@ -1,0 +1,305 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/~croquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/~croquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+    
+    <!--  Get banner and top links bar from source file --> 
+    
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+    
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file --> 
+          
+          <div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" -->
+          <h1> Varsity Team Photos</h1>
+          <p>Photographs of several recent Varsity teams can be found below. Where both teams can be identified, those names given in bold are Oxford team members. Any additions to the archive will be most welcome; please contact <a href="mailto:croquet.club@studentclubs.ox.ac.uk">croquet.club@studentclubs.ox.ac.uk</a> with any details or offers of photographs. </p>
+          <p><a name="year2026" id="year2026"></a> </p>
+          <h2>2026</h2>
+          <p><img src="pictures/2026Ox.jpg"  alt="2026 Oxford Varsity Team" width="790" title="Photo: Ian Plummer"></p>
+          <p>Alex Gruen, Nihar Gokhale, Jonathan Dearlove, Charlie Sharpe, Teo D'Agostino, Swisa Pongpech.</p>
+          <p><a name="year2024" id="year2024"></a> </p>
+          <p><a name="year2025" id="year2025"></a> </p>
+          <h2>2025</h2>
+          <p><img src="pictures/2025Ox.jpg"  alt="2025 Oxford Varsity Team" width="790" title="Photo: Ian Plummer"></p>
+          <p>Alannah Chadwick, Hugo Bird, Ed Harrison, Charlie Sharpe,  Adrian Fernandes, Archie Bermingham, Teo D'Agostino.</p>
+          <p><a name="year2024" id="year2024"></a> </p>
+          <h2>2024</h2>
+          <p><img src="pictures/2024Ox.JPG"  alt="2024 Oxford Varsity Team" width="790" height="504" title="Photo: Ian Plummer"></p>
+          <p> Sam Reynolds, Charlie Sharpe, Oli Brewster, Colin Mullins, Josh Jackson, Greg Simond.</p>
+          <p><a name="year2023" id="year2023"></a> </p>
+          <h2>2023</h2>
+          <p><img src="pictures/2023Ox.jpg" width="790" height="550" alt="2023 Oxford Varsity Team" title="Photo: Ian Plummer"></p>
+          <p> Dan Millard,  Greg Simond, Tom Mewes (Captain), Charlie Sharpe, Gus Smith, Tom Cairns. </p>
+          <p><a name="year2022" id="year2022"></a> </p>
+          <h2>2022</h2>
+          <p><img src="pictures/2022Ox.jpg" width="790" height="550" alt="2022 Oxford Varsity Team"></p>
+          <p> Josh Taylor,  Harry Forsyth, Teddy Wilmot-Sitwell (Captain), Tom Mewes, Chris Summers, Greg Simond. Photo: Simon Yun-Farmbrough</p>
+          <p><a name="year2021" id="year2021"></a> </p>
+          <h2>2021</h2>
+          <p><img src="pictures/2021.jpg" width="790" height="521" alt="2021 Oxford Varsity Team.  Photo courtesy Simon Yun-Farmbrough"></p>
+          <p>Nicholas Orr, Joshua Cowls, Joshua Thomas, Mark Baker (Captain), Osian Williams, Harry Anderton</p>
+          <p><a name="year2020"></a> </p>
+          <h2>2020</h2>
+          <p>Cancelled due to Covid restrictions.
+          <p> <a name="year2019"></a>
+          <h2>2019</h2>
+          <h2><img src="pictures/2019Ox.jpg" width="790" alt="2019 Varsity Team"></h2>
+          <p>Tom Harmer, Mark Baker (Captain), Dan McKavanagh, Ollie Gardner, Mark van Loon, Harry Anderton</p>
+          <a name="year2018"></a>
+          <h2>2018</h2>
+          <h2><img src="pictures/2018Ox.jpg" width="790" alt="2018 Varsity Team"></h2>
+          <p>Thomas Peak, William Nathan, Kirandeep Saini, Mark van Loon (Captain), Joshua Bull, John-Francis Martin </p>
+          <a name="year2017"></a>
+          <h2>2017</h2>
+          <h2><img src="pictures/2017.jpg" width="790" height="554" alt="2017 Varsity Team"></h2>
+          <p>Alex Bishop, William Nathan, Jordan Waters (Captain), Mo KaramiNejadRanjbar, Jasper Theodor Kauth, Joshua Bull </p>
+          <a name="year2016"></a>
+          <h2>2016</h2>
+          <h2><img src="pictures/2016.jpg" width="790" height="550" alt="2016 Varsity Team"></h2>
+          <p>Alex Bishop, Harry Williams, Jordan Waters, Leif Bersweden, James Scoon, Mark van Loon (Captain)</p>
+          <a name="year2015"></a>
+          <h2>2015</h2>
+          <p><img src="pictures/2015.jpg" width="790" height="518" alt="2015 Varsity Team" title="Photograph: Dave Spicer"></p>
+          <p>Richard  Sykes,	Alex Bishop, Jordan Waters,	Mark van Loon (Captain),  Ian Plummer (Referee), Martin Lester, 
+            Theo Silkstone-Carter,	Daniel Gott<br>
+          </p>
+          <a name="year2014"></a>
+          <h2>2014</h2>
+          <p><img SRC="pictures/2014.jpg" width="790" alt="2014 Team"></p>
+          <p>(L to R) Martin Lester, Fred Woodcock, James Flannery, Harry Fisher, Richard Hilditch (referee), Rajiv Gogna, Jordan Waters</p>
+          <a name="year2013"></a>
+          <h2>2013</h2>
+          <p><img SRC="pictures/2013.jpg" width="790" alt="2013 Teams"></p>
+          <p>(L to R) Jordan Waters (ox), Martin Lester (ox), Peter Willeit (camb), Jamie Townsend (ox), Peter Ford (camb), Will Gee (ox), Cesar Miranda (camb), Jamie Morrison (ox), Richard Hilditch (referee), Richard Sykes (ox), Joel Taylor (ox), Renad Mansour (camb), Douglas Buisson (camb), Harry Fisher (ox), Tom Eccles (camb).</p>
+          <a name="year2012"></a>
+          <h2>2012</h2>
+          <p><img SRC="pictures/2012.jpg" width="790" alt="2012 Team"></p>
+          <p>(L to R) Ben Mason, James Keiller, Luke Valori, John Gale, Simon Picot, Richard Sykes. (Will Gee was unavailable for the photograph)</p>
+          <a name="year2011"></a>
+          <h2>2011</h2>
+          <p><img SRC="pictures/2011.jpg" width="790" alt="2011 Team"></p>
+          <p>(L to R)Nigel Urban, Matt Smith, Simon Picot, John Gale, William Gee, Harry Fisher, Jonathan Lindsell, Luke Valori. </p>
+          <a name="year2010"></a>
+          <h2>2010</h2>
+          <p><img SRC="pictures/2010.jpg" width="790" alt="20011 Team"></p>
+          <p>(L to R)Luke Valori, Jonathan Lindsell, James Ramsay, Will Alderton, Tom Whiteley, Yuri Gulla, Alex Evans, Ben Mason, Andrew Donner. </p>
+          <a name="year2009"></a>
+          <h2>2009</h2>
+          <p><img SRC="pictures/2009Ox.jpg" width="790" alt="2009 Oxford Team"></p>
+          <p>Oxford team (top) Matthew Smith, Oliver Cohen, Mark Baker, Harry Fisher, Robert Wilkinson, Yuri Gulla. </p>
+          <p><img src="pictures/2009Cam.jpg" width="790" alt="2009 Cambridge Team"></p>
+          <p>Cambridge team (bottom) Nick Jenkins, Elly Betton, Joel Taylor, William Eucker, Richard Fellows, Tom Davenport. </p>
+          <p>2008</p>
+          <p>2007</p>
+          <p>2006</p>
+          <a name="year2005"></a>
+          <h2>2005</h2>
+          <p><img src="pictures/2005.jpg" width="790" title="2005 Varsity Team.  Picture courtesy of Michael Solomon" alt="2005 Varsity Team.  Picture courtesy of Michael Solomon"></p>
+          <p>Team: Chris Hansen, Mark Snow, Roger Cotes, 
+            Andrew Cottrell, Michael Solomon, Jonathan  Kirby, Anton  Evseev, Sam Mooring,  (not in picture order; The 7 Oxford players are  wearing team shirts, and there are 4 Cambridge players in the photo as well (1  at left, 1 centre wearing a vest, and 2 at right). </p>
+          <a name="year2004"></a>
+          <h2>2004</h2>
+          <p><img SRC="pictures/2004.jpg" width="790" alt="2004 Team"></p>
+          <p>(L to R) B Wylie,  Chris Rome, Alex Mair , Asif Arshad (Capt.), W Hill, Paul Elliston, <strong>Jonathan Kirby</strong>,<strong> David Follows(Capt.)</strong>, <strong>Mark Snow</strong>, <strong>Mark Gooding</strong>, <strong>Sam Mooring</strong>,<strong> Alex Gray</strong>, <strong>Anton Evseev</strong>, <strong>Chris Hansen</strong>, <strong>John Hope</strong>. </p>
+          <a name="year2002"></a>
+          <h2>2002</h2>
+          <p><img src="pictures/2002.jpg" width="790" alt="2002 Team"></p>
+          <p>Back Row: <strong>Mark Snow</strong>, <strong>Simon Procter</strong>, <strong>Mark Gooding</strong>, Paul Kirby, Ben Elwell, Rob Bates <br>
+            Front Row: <strong>Jonathan Willson</strong>, <strong>Guy Towlson</strong>,<strong> Stuart Romeril (Capt.)</strong>,Jonathan Fuller (Capt.), Aaron Burchell<br>
+            Absent: Sam Tudor </p>
+          <a name="year2001"></a>
+          <h2>2001</h2>
+          <p><img src="pictures/2001.jpg" width="790" alt="2001 Team"></p>
+          <p>Back Row: <strong>Jonathan Jordan</strong>, <strong>Simon Procter</strong>, <strong>Mark Gooding</strong>, Aaron Burchell, William Windham, Paul Kirby, Ben Elwell <br>
+            Front Row: <strong>Jonathan Willson</strong>, <strong>John Taylor</strong>, <strong>Stuart Romeril (Capt.)</strong>, Richard Hilditch (Ref.), Aaron Westerby (Capt.), Jonathan Kirby<br>
+            Absent: <strong>Guy Towlson</strong>, Jonathan Fuller </p>
+          <a name="year2000"></a>
+          <h2>2000</h2>
+          <p><img src="pictures/2000.jpg" width="790" alt="2000 Team"> </p>
+          <p>Guy Towlson, Jenny Williams, John Taylor, Gabrielle Higgins, Oliver Homer, Nic Farhi (kneeling)</p>
+          <a name="year1999"></a>
+          <h2>1999</h2>
+          <p><img src="pictures/1999.jpg" width="790" alt="1999 Team" ></p>
+          <p>Nicholas Farhi, Alan Denton, Jenny Williams, John Taylor, Gabrielle Higgins, Guy Towlson, Rupert Parson</p>
+          <a name="year1997"></a>
+          <h2>1997</h2>
+          <p><img src="pictures/1997.jpg" width="790" alt="1997 Team"></p>
+          <p>Rupert Parson, Gabrielle Higgins, Russell Manning, Ian Plummer, Nick Stebbing, Doug Burns, Jonathan Repp.</p>
+          <a name="year1996"></a>
+          <h2>1996</h2>
+          <p><img src="pictures/1996.jpg" width="790" alt="1996 Team"></p>
+          <p>Stuart Parker, <strong>Jonathan Repp</strong>, Geoff Bache,<strong> Phil Rees</strong>, Justin Jones, Chris Dent, <strong>Nick Stebbing</strong>, David Harrision-Wood (referee), <strong>Russell Manning</strong>,<strong> Iain Fratter</strong>, <strong>Samir Patel</strong>, <strong>Douglas Burns</strong>, <strong>Rupert Parson</strong>,<strong> David Burns</strong></p>
+          <a name="year1994"></a>
+          <h2>1994</h2>
+          <p><img src="pictures/1994a.jpg" width="790" alt="1994 Team"></p>
+          <p>Back Row: Dominic Wreford, Christopher Farthing, Timothy Prosser.&nbsp; <br>
+            Front Row: Michael Porter, Philip Camp, David Burns</p>
+          <a name="year1993"></a>
+          <h2>1993</h2>
+          <p><img src="pictures/1993.jpg" width="790" alt="1993 Team"></p>
+          <p>Phil Rees, Dominic Wreford, David Burns, Simon Rea, Christopher Patmore, Christopher Farthing, Richard Hilditch (referee)</p>
+          <a name="year1992"></a>
+          <h2>1992</h2>
+          <p><img src="pictures/1992.jpg" width="790" alt="1992 Team"></p>
+          <p>From left: Philip Rees, Christopher Patmore, Christopher Farthing, Michael Porter, Timothy Prosser</p>
+          <a name="year1991"></a>
+          <h2>1991</h2>
+          <p><img src="pictures/1991.jpg" width="790" alt="1991 Team"></p>
+          <p>Crouching: Tony Whyte, Kevin Cooper, Steve Gardner, Andrew Byford, Andrew Grimbaldeston, Mark?</p>
+          <h2><a name="year1990"></a>1990</h2>
+          <p><img src="pictures/1990.jpg" width="790"  alt="1990 Team"></p>
+          <p>Back Row: Nigel Williams, Tony Whyte, Michael Aniley-Walker, Tim Marr, Robin Brown.&nbsp; <br>
+            Front Row: Nigel Turner, Paul Harbourd</p>
+          <a name="year1983"></a>
+          <h2>1983</h2>
+          <p><img src="pictures/1983.jpg" width="790" alt="1983 Team"></p>
+          <p>Back Row: Ian Plummer, Jon Watson, Adam Berry,&nbsp; Alan Harper <br>
+            Front Row: John Black, Robert Andrews</p>
+          <a name="year1978"></a>
+          <h2>1978</h2>
+          <p><img src="pictures/1978.jpg" width="790" alt="1978 Team"></p>
+          <p>Back Row: Ian Bond, Phil  Boddington, Graeme  Roberts<br>
+            Front Row: Colin  Dinwoodie, Sue Foden, Bryan Sykes </p>
+          <center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+<!-- InstanceEnd -->
+</body>
+</html>

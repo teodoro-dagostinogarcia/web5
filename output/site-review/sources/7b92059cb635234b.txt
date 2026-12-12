@@ -1,0 +1,755 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" --><head>
+<!-- InstanceBeginEditable name="doctitle" -->
+  <title>Oxford University Association Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+  <meta http-equiv="Content-Type"
+ content="text/html; charset=iso-8859-1">
+  <link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable -->
+  <link href="/%7Ecroquet/stylesheet_blue.css" rel="stylesheet"
+ type="text/css">
+</head>
+
+<body background="/~croquet/Background_light_grey.jpg">
+
+<center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="1000px">
+
+
+
+
+
+
+<!--  Get banner and top links bar from source file -->
+
+<!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+
+
+  <tbody>
+
+    <tr valign="top">
+
+
+      <td bgcolor="#dddddd">
+<!-- Get side navigation bar from file -->
+
+<div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+
+      </td>
+
+
+
+
+      <td colspan="2" class="bodytext" bgcolor="#FFFFFF">
+  <!-- InstanceBeginEditable name="contents" -->
+      <h1 style="text-align: center;">Fixtures Calendar</h1>
+      <div style="text-align: left;">The Club's fixtures range from
+A-class to beginners' fixtures and all members are encouraged to play.
+Since many games are played handicap you are guaranteed a good game,
+whatever your ability. Members are strongly encouraged to get involved, if you are interested please contact the <a href="../oucc/committee.shtml">Captain</a>.</div>
+      <br>
+This year's fixtures calendar is still being drawn up, but some matches
+have now been confirmed. Details of these, and some other forthcoming
+attractions, are given below. Please keep checking back, as we have a
+number of matches still to be confirmed.    <br>
+
+
+<br>
+<iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FLondon&bgcolor=%23ffffff&src=b3hmb3JkLnVuaS5jcm9xdWV0QGdtYWlsLmNvbQ&color=%23039BE5" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+<!-- <iframe src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=1&amp;bgcolor=%23FFFFFF&amp;src=croquet.club%40studentclubs.ox.ac.uk&amp;color=%231B887A&amp;ctz=Europe%2FLondon" style="border-width:0" width="800" height="600" frameborder="0" scrolling="no"></iframe> -->
+<!--<iframe src="https://calendar.google.com/calendar/b/2/embed?showTitle=0&amp;showNav=0&amp;showPrint=0&amp;showCalendars=0&amp;showTz=0&amp;height=600&amp;wkst=1&amp;bgcolor=%23ffffff&amp;src=croquet.club%40studentclubs.ox.ac.uk&amp;color=%231B887A&amp;ctz=Etc%2FGMT" style="border-width:0" width="800" height="600" frameborder="0" scrolling="no"></iframe>-->
+<!-- <iframe src="https://www.google.com/calendar/embed?title=Fixtures%20-%20Oxford%20University%20Croquet%20Club&amp;height=600&amp;wkst=1&amp;bgcolor=%23cccccc&amp;src=q0o593acb7cmr1aso2lmuomiik%40group.calendar.google.com&amp;color=%235F6B02&amp;ctz=Europe%2FLondon" style=" border-width:0 " width="800" height="600" frameborder="0" scrolling="no"></iframe> -->
+<!--<iframe src="https://calendar.google.com/calendar/embed?src=jordanwaters2160%40gmail.com&ctz=Europe/London" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>   https://accounts.google.com -->
+<br>
+<a href="https://calendar.google.com" target="_blank">Maintenance</a>
+<!--      <span style="font-weight: bold;"><br>
+      </span>
+      <table style="text-align: left; width: 100%;" border="1"
+ cellpadding="1" cellspacing="0">
+        <tbody>
+          <tr>
+            <td>Wk</td>
+            <td></td>
+            <td></td>
+            <td>Club Event</td>
+            <td>Club Fixture</td>
+            <td>Comments</td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">0</td>
+            <td style="background-color: #DDF;">Sat</td>
+            <td style="background-color: #DDF;">20 April</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">Friendly vs Surbiton</td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">1</td>
+            <td style="background-color: #FEF;">Sun</td>
+            <td style="background-color: #FEF;">21 April</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">1</td>
+            <td style="background-color: #FEF;">Mon</td>
+            <td style="background-color: #FEF;">22 April</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">1</td>
+            <td style="background-color: #FEF;">Tue</td>
+            <td style="background-color: #FEF;">23 April</td>
+            <td style="background-color: #FEF;">Beginners
+coaching</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">1</td>
+            <td style="background-color: #FEF;">Wed</td>
+            <td style="background-color: #FEF;">24 April</td>
+            <td style="background-color: #FEF;">Club Night</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">1</td>
+            <td style="background-color: #FEF;">Thu</td>
+            <td style="background-color: #FEF;">25 April </td>
+            <td style="background-color: #FEF;">Beginners
+coaching</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">1</td>
+            <td style="background-color: #FEF;">Fri</td>
+            <td style="background-color: #FEF;">26 April</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">1</td>
+            <td style="background-color: #FEF;">Sat</td>
+            <td style="background-color: #FEF;">27 April</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">2</td>
+            <td style="background-color: #DDF;">Sun</td>
+            <td style="background-color: #DDF;">28 April</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">2</td>
+            <td style="background-color: #DDF;">Mon</td>
+            <td style="background-color: #DDF;">29 April</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">2</td>
+            <td style="background-color: #DDF;">Tue</td>
+            <td style="background-color: #DDF;">30 April</td>
+            <td style="background-color: #DDF;">Beginners
+coaching</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">2</td>
+            <td style="background-color: #DDF;">Wed</td>
+            <td style="background-color: #DDF;">1 May</td>
+            <td style="background-color: #DDF;">Club Night</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">2</td>
+            <td style="background-color: #DDF;">Thu</td>
+            <td style="background-color: #DDF;">2 May</td>
+            <td style="background-color: #DDF;">Beginners
+coaching</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">2</td>
+            <td style="background-color: #DDF;">Fri</td>
+            <td style="background-color: #DDF;">3 May</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">2</td>
+            <td style="background-color: #DDF;">Sat</td>
+            <td style="background-color: #DDF;">4 May</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">3</td>
+            <td style="background-color: #FEF;">Sun</td>
+            <td style="background-color: #FEF;">5 May</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">3</td>
+            <td style="background-color: #FEF;">Mon</td>
+            <td style="background-color: #FEF;">6 May</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">3</td>
+            <td style="background-color: #FEF;">Tue</td>
+            <td style="background-color: #FEF;">7 May</td>
+            <td style="background-color: #FEF;">Beginners
+coaching</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">3</td>
+            <td style="background-color: #FEF;">Wed</td>
+            <td style="background-color: #FEF;">8 May</td>
+            <td style="background-color: #FEF;">Club Night</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">3</td>
+            <td style="background-color: #FEF;">Thu</td>
+            <td style="background-color: #FEF;">9 May</td>
+            <td style="background-color: #FEF;">Beginners
+coaching</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">3</td>
+            <td style="background-color: #FEF;">Fri</td>
+            <td style="background-color: #FEF;">10 May</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">3</td>
+            <td style="background-color: #FEF;">Sat</td>
+            <td style="background-color: #FEF;">11 May</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;">League Match vs High Wycombe</td>
+            <td style="background-color: #FEF;">10am Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">4</td>
+            <td style="background-color: #DDF;">Sun</td>
+            <td style="background-color: #DDF;">12 May</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">4</td>
+            <td style="background-color: #DDF;">Mon</td>
+            <td style="background-color: #DDF;">13 May</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">4</td>
+            <td style="background-color: #DDF;">Tue</td>
+            <td style="background-color: #DDF;">14 May</td>
+            <td style="background-color: #DDF;">Beginners
+coaching</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">4</td>
+            <td style="background-color: #DDF;">Wed</td>
+            <td style="background-color: #DDF;">15 May</td>
+            <td style="background-color: #DDF;">Club Night</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">4</td>
+            <td style="background-color: #DDF;">Thu</td>
+            <td style="background-color: #DDF;">16 May</td>
+            <td style="background-color: #DDF;">Beginners
+coaching</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">4</td>
+            <td style="background-color: #DDF;">Fri</td>
+            <td style="background-color: #DDF;">17 May</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">4</td>
+            <td style="background-color: #DDF;">Sat</td>
+            <td style="background-color: #DDF;">18 May</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">League Match vs Phyllis Court</td>
+            <td style="background-color: #DDF;">10am Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">5</td>
+            <td style="background-color: #FEF;">Sun</td>
+            <td style="background-color: #FEF;">19 May</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">5</td>
+            <td style="background-color: #FEF;">Mon</td>
+            <td style="background-color: #FEF;">20 May</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">5</td>
+            <td style="background-color: #FEF;">Tue</td>
+            <td style="background-color: #FEF;">21 May</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">5</td>
+            <td style="background-color: #FEF;">Wed</td>
+            <td style="background-color: #FEF;">22 May </td>
+            <td style="background-color: #FEF;">Club Night</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">5</td>
+            <td style="background-color: #FEF;">Thu</td>
+            <td style="background-color: #FEF;">23 May </td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">5</td>
+            <td style="background-color: #FEF;">Fri</td>
+            <td style="background-color: #FEF;">24 May</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">5</td>
+            <td style="background-color: #FEF;">Sat</td>
+            <td style="background-color: #FEF;">25 May</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">6</td>
+            <td style="background-color: #DDF;">Sun</td>
+            <td style="background-color: #DDF;">26 May</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">6</td>
+            <td style="background-color: #DDF;">Mon</td>
+            <td style="background-color: #DDF;">27 May</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">6</td>
+            <td style="background-color: #DDF;">Tue</td>
+            <td style="background-color: #DDF;">28 May</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">6</td>
+            <td style="background-color: #DDF;">Wed</td>
+            <td style="background-color: #DDF;">29 May</td>
+            <td style="background-color: #DDF;">Club Night</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">6</td>
+            <td style="background-color: #DDF;">Thu</td>
+            <td style="background-color: #DDF;">30 May</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">6</td>
+            <td style="background-color: #DDF;">Fri</td>
+            <td style="background-color: #DDF;">31 May</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">6</td>
+            <td style="background-color: #DDF;">Sat</td>
+            <td style="background-color: #DDF;">1 June</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">League Match vs Eynsham</td>
+            <td style="background-color: #DDF;">10am Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">7</td>
+            <td style="background-color: #FEF;">Sun</td>
+            <td style="background-color: #FEF;">2 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">7</td>
+            <td style="background-color: #FEF;">Mon</td>
+            <td style="background-color: #FEF;">3 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">7</td>
+            <td style="background-color: #FEF;">Tue</td>
+            <td style="background-color: #FEF;">4 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">7</td>
+            <td style="background-color: #FEF;">Wed</td>
+            <td style="background-color: #FEF;">5 June</td>
+            <td style="background-color: #FEF;">Club Night</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;">5pm Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">7</td>
+            <td style="background-color: #FEF;">Thu</td>
+            <td style="background-color: #FEF;">6 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">7</td>
+            <td style="background-color: #FEF;">Fri</td>
+            <td style="background-color: #FEF;">7 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">7</td>
+            <td style="background-color: #FEF;">Sat</td>
+            <td style="background-color: #FEF;">8 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;">League Match vs Harwell</td>
+            <td style="background-color: #FEF;">10am Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">8</td>
+            <td style="background-color: #DDF;">Sun</td>
+            <td style="background-color: #DDF;">9 June</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">League Match vs Blewbury</td>
+            <td style="background-color: #DDF;">10am Start</td>
+          </tr>
+          <tr>
+            <td style="background-color: rgb(204, 102, 204);">8</td>
+            <td style="background-color: rgb(204, 102, 204);">Mon</td>
+            <td style="background-color: rgb(204, 102, 204);">10 June</td>
+            <td style="background-color: rgb(204, 102, 204);"></td>
+            <td style="background-color: rgb(204, 102, 204);">Varsity Match</td>
+            <td style="background-color: rgb(204, 102, 204);"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">8</td>
+            <td style="background-color: #DDF;">Tue</td>
+            <td style="background-color: #DDF;">11 June</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">
+            </td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">8</td>
+            <td style="background-color: #DDF;">Wed</td>
+            <td style="background-color: #DDF;">12 June</td>
+            <td style="background-color: #DDF;">Annual General Meeting</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">5pm</td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">8</td>
+            <td style="background-color: #DDF;">Thu</td>
+            <td style="background-color: #DDF;">13 June</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">8</td>
+            <td style="background-color: #DDF;">Fri</td>
+            <td style="background-color: #DDF;">14 June</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;">Cuppers Final</td>
+            <td style="background-color: #DDF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #DDF;">8</td>
+            <td style="background-color: #DDF;">Sat</td>
+            <td style="background-color: #DDF;">15 June</td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+            <td style="background-color: #DDF;"></td>
+          </td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">9</td>
+            <td style="background-color: #FEF;">Sun</td>
+            <td style="background-color: #FEF;">16 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>      
+          </tr>
+            <td style="background-color: #FEF;">9</td>
+            <td style="background-color: #FEF;">Mon</td>
+            <td style="background-color: #FEF;">17 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">9</td>
+            <td style="background-color: #FEF;">Tue</td>
+            <td style="background-color: #FEF;">18 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">9</td>
+            <td style="background-color: #FEF;">Wed</td>
+            <td style="background-color: #FEF;">19 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">9</td>
+            <td style="background-color: #FEF;">Thu</td>
+            <td style="background-color: #FEF;">20 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">9</td>
+            <td style="background-color: #FEF;">Fri</td>
+            <td style="background-color: #FEF;">21 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            <td style="background-color: #FEF;">9</td>
+            <td style="background-color: #FEF;">Sat</td>
+            <td style="background-color: #FEF;">22 June</td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+            <td style="background-color: #FEF;"></td>
+          </tr>
+          <tr>
+            
+          </tr>
+        </tbody>
+      </table>
+      <span style="font-weight: bold;"><br>
+      </span> -->
+
+
+
+
+
+<center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+
+
+    </tr>
+
+
+
+
+
+
+
+  
+  </tbody>
+</table>
+
+
+
+</center>
+
+
+
+<!-- InstanceEnd -->
+</body>
+</html>

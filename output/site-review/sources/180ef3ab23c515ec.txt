@@ -1,0 +1,230 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Association  Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/%7Ecroquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+
+    <!--  Get banner and top links bar from source file -->
+
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file -->
+
+          <div id=sidebar align = left >
+  <ul class="menu1">
+    <li class="top"> <a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/directions.shtml" class="top_link"><span>How to Find Us</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a> </li>
+    <li class="title1"> College Croquet </li>
+    <li class="top"> <a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a> </li>
+    <li class="title1"> Fixtures </li>
+    <li class="top"> <a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a> </li>
+    <li class="top"> <a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a> </li>
+    <li class="title1"> Coaching </li>
+    <li class="top"> <a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a> </li>
+    <li class="title1"> Varsity </li>
+    <li class="top"> <a href="/~croquet/varsity/" class="top_link"><span>Varsity</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a> </li>
+    <li class="title1"> CUPPERS SPONSORS </li>
+    <li class = "top"><span class="top"><a href="https://sipsmith.com/?srsltid=AfmBOorgnSajbzt38yWucW660An1cpmFPjDBgLy-acD-ptrGHb9WS-wF"  target="blank"><img src="/~croquet/includes/sipsmith-small.png" border="0" alt="Sipsmith Gins" title="Sipsmith Gins" align="center" width="190"></a></span></li>
+        <li class = "top"><span class="top"><a href="https://www.croquetengland.org.uk/"  target="blank"><img src="/~croquet/includes/CroquetEngland_Logo_Circle-sm.jpg" border="0" alt="Croquet England" title="Croquet England" align="center" width="190"></a></span></li>
+  </ul>
+</div>
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" -->
+
+<!-- see http://www.oucs.ox.ac.uk/web/html/index.xml?ID=feedback for details -->
+
+<h1> CROQUET CUPPERS ENTRIES FOR 2026 </h1>
+
+<p>We are delighted to welcome entries for Croquet Cuppers 2026. You will need a team of <b>4 players ALL from the SAME college/PPH</b>. </p>
+
+<p>A large number of our entrants have never played croquet before, so don't be afraid to get stuck in if it's your first time. </p>
+
+<p>The deadline for entries is <strong style="color:red;">Sunday 26 April  (1st Week TT) 2026</strong> (i.e. first day of Trinity Term).</p>
+
+<p>There are two simple steps to confirming your entry:
+	<ol>
+	   <li> <b>Fill out the&nbsp; <a href="https://forms.gle/2SRWXs3YpEFeTVDW9" target="_blank">contact details form</a></b><br /><br />and<br />&nbsp;</li>
+	   <li> <b>Pay your &pound;4 entry fee</b> through PayPal <a href="cupperspaypal.shtml">here</a>, making sure to confirm your captain's Oxford email address.</li>
+	</ol>
+</p>
+<br />
+<br/>
+          <table align="center" cellpadding="5">
+            <tr>
+              <td bgcolor="#195042"><div align="center"><img src="../includes/sipsmith-small.png" width="190" height="113" alt="Sipsmiths"></div>
+                <p style="color:white;">Croquet Cuppers 2026 is supported by Sipsmith, our Official Drinks Partner. Founded in London in 2009, Sipsmith was the first copper-pot distillery to open in the city in nearly two centuries, playing a significant role in the revival of small-batch gin production in the UK. The distillery produces its spirits using traditional copper stills and a one-shot distillation process. Its core product, Sipsmith London Dry Gin, is made using a blend of botanicals including juniper berries, citrus peels, and spices, alongside a broader range of expressions such as sloe gin, overproof gin, and flavoured variants. Sipsmith has become an established name in the modern craft spirits sector, combining traditional distillation methods with a contemporary product range, and its support contributes to the delivery of Croquet Cuppers 2026, including the competition finals.</p></td>
+            </tr>
+          </table>
+
+<!-- <form method="post" action="http://users.ox.ac.uk/cgi-bin/FormMail.pl">
+            <input type="hidden" name="recipient" value="timothy.foot@merton.ox.ac.uk" />
+            <input type="hidden" name="subject" value="Cuppers Signup 2018" />
+            <input type="hidden" name="redirect" value="http://users.ox.ac.uk/~croquet/college/cuppersentry2.shtml" /> --> <!-- page after form submission -->
+            <input type="hidden" name="sort" value="order:email,name,name2,name3,name4,college,env_reports" />
+            <input type="hidden" name="required" value="name" /> <!-- mandatory fields, email is by default -->
+            <input type="hidden" name="env_report" value="REMOTE_HOST,REMOTE_ADDR,REMOTE_USER,HTTP_USER_AGENT,HTTP_REFERER" /> <!-- client information -->
+
+<!-- <table width="0" border="0">
+              <tr>
+                <td>Team Captain's Name :</td>
+                <td><input type="text" name="name" size="60" /></td>
+                <td>&nbsp;</td>
+              </tr>
+			  <tr>
+                <td>Other Player's Name :</td>
+                <td><input type="text" name="name2" size="60" /></td>
+                <td>&nbsp;</td>
+              </tr>
+			  <tr>
+                <td>Other Player's Name :</td>
+                <td><input type="text" name="name3" size="60" /></td>
+                <td>&nbsp;</td>
+              </tr>
+			  <tr>
+                <td>Other Player's Name :</td>
+                <td><input type="text" name="name4" size="60" /></td>
+                <td>&nbsp;</td>
+              </tr>
+			  <tr>
+                <td>Captain's e-mail address :</td>
+                <td><input type="text" name="email" size="60" /></td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>College/Society:</td>
+                <td><select name="college" id="select">
+                    <option value="All Souls College">All Souls College</option>
+                    <option value="Balliol College">Balliol College</option>
+                    <option value="Blackfriars">Blackfriars</option>
+                    <option value="Brasenose College">Brasenose College</option>
+                    <option value="Campion Hall">Campion Hall</option>
+                    <option value="Christ Church">Christ Church</option>
+                    <option value="Corpus Christi College">Corpus Christi College</option>
+                    <option value="Exeter College">Exeter College</option>
+                    <option value="Green Templeton College">Green Templeton College</option>
+                    <option value="Harris Manchester College">Harris Manchester College</option>
+                    <option value="Hertford College">Hertford College</option>
+                    <option value="Jesus College">Jesus College</option>
+                    <option value="Keble College">Keble College</option>
+                    <option value="Kellogg College">Kellogg College</option>
+                    <option value="Lady Margaret Hall">Lady Margaret Hall</option>
+                    <option value="Linacre College">Linacre College</option>
+                    <option value="Lincoln College">Lincoln College</option>
+                    <option value="Magdalen College">Magdalen College</option>
+                    <option value="Mansfield College">Mansfield College</option>
+                    <option value="Merton College">Merton College</option>
+                    <option value="New College">New College</option>
+                    <option value="Nuffield College">Nuffield College</option>
+                    <option value="Oriel College">Oriel College</option>
+                    <option value="Osler House">Osler House</option>
+                    <option value="Pembroke College">Pembroke College</option>
+                    <option value="Regent's Park College">Regent's Park College</option>
+                    <option value="Somerville College">Somerville College</option>
+                    <option value="St Anne's College">St Anne's College</option>
+                    <option value="St Antony's College">St Antony's College</option>
+                    <option value="St Benet's Hall">St Benet's Hall</option>
+                    <option value="St Catherine's College">St Catherine's College</option>
+                    <option value="St Cross College">St Cross College</option>
+                    <option value="St Edmund Hall">St Edmund Hall</option>
+                    <option value="St Hilda's College">St Hilda's College</option>
+                    <option value="St Hugh's College">St Hugh's College</option>
+                    <option value="St John's College">St John's College</option>
+                    <option value="St Peter's College">St Peter's College</option>
+                    <option value="St Stephen's House">St Stephen's House</option>
+                    <option value="The Queen's College">The Queen's College</option>
+                    <option value="Trinity College">Trinity College</option>
+                    <option value="University College">University College</option>
+                    <option value="Wadham College">Wadham College</option>
+                    <option value="Wolfson College">Wolfson College</option>
+                    <option value="Worcester College">Worcester College</option>
+                    <option value="Wycliffe Hall">Wycliffe Hall</option>
+                    <option value="OTHER`">OTHER</option>
+                  </select></td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td><input type="submit" value="Submit" />
+                  <input type="reset" value="Clear Form" /></td>
+                <td>&nbsp;</td>
+              </tr>
+            </table>
+
+          </form>
+          <hr />
+
+ -->
+
+<!--<table border="1" align="center" cellpadding="5">
+  <tr>
+    <td bgcolor="#FFFFCC"><p>Croquet Cuppers  is sponsored by <a href="https://www.croquet.org.uk/" title="https://www.croquet.org.uk/" target="_blank"> Croquet England (CqE)</a>. CqE is the National Governing Body of Croquet   in England. They provide tremendous support for the OUACC, as   well as croquet clubs across the country. Signing up to CqE grants you   access to discounts on equipment and allows   you to participate in national tournaments. See <a href="https://users.ox.ac.uk/~croquet/college/equipment.shtml" title="https://users.ox.ac.uk/~croquet/college/equipment.shtml">here</a>&nbsp;for more information on the perks of membership, how to become a   member, and the benefits of colleges going through CqE when purchasing   croquet equipment.</p>
+      <p>You can find the nearest croquet club to your home, where you will be able to get more coaching and competitive play <a href="https://www.croquet.org.uk/?p=games/clubs/details"  title="https://www.croquet.org.uk/?p=games/clubs/details" target="_blank"> here</a>.</p></td>
+  </tr>
+</table>-->
+<!--<p>&nbsp;</p>
+
+<center><img src="../images/CroquetEngland_Logo_Circle.png" alt = "ca logo" width="100" height="90"></center> -->
+
+          <center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+
+
+<!-- InstanceEnd -->
+</body>
+</html>

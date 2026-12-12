@@ -1,0 +1,145 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OUACC - Week 1 email</title>
+<style>
+* { margin: 0; padding: 0; border-collapse: collapse; font-family: Arial, Helvetica, sans-serif; font-size 10px;
+}
+#container { background-color: #fcfff4; width: 640px; }
+#mytable { width: 100%; background-color: #fcfff4; border: #000000 1px solid; }
+.fifty { width: 50%; background-color: #FFFFFF; }
+.vspacer { height: 15px; background-color: #519160; }
+.title { color: #FF9900; font-weight: bold; font-size: 18px; }
+.link { text-align: center; background-color: #EEEEEE; font-weight: bold; }
+p { margin: 10px; }
+.alert { color: #FF66FF; font-weight: bold; }
+.fg_white { color: white; }
+#footer { color: #FFFFFF; background-color: #bfcf91; text-align: center; }
+.copyright { font-size: 8px; color: #444444; margin: 0 2px 2px 2px; }
+</style>
+</head>
+
+<body>
+<p align="center">Display email <a href="http://users.ox.ac.uk/~croquet/mailshot/wk1/index.htm">in your browser</a></p>
+<table width="100%">
+  <tr>
+    <td></td>
+    <td width="640"><div id="container">
+        <table id="mytable">
+          <tr>
+            <td colspan="2"><a href="http://users.ox.ac.uk/~croquet"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/banner.jpg" width="640" height="97" alt="Oxford University Association Croquet Club banner"></a></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td colspan="2"></td>
+          </tr>
+          <tr>
+            <td colspan="2" ><p class="title">Week 1 - News</p>
+              <p> Hopefully your college has dusted off its croquet kit and set  out a lawn. It does not matter what size - you can still have great fun and  learn the basics.</p>
+              <p><strong>Cuppers.</strong> The last few Cuppers entries have come in and the Cuppers Draw is available on the <a href="http://users.ox.ac.uk/~croquet/college/cuppersintro.shtml" target="_blank">Cuppers Page</a></p>
+              <p><strong>Read  on and discover more…</strong></p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk1/beginners_session.jpg" alt="OUACC - Beginners' Coaching Session" width="320">
+              <p>Coaching  Week 1 - &quot;<a href="http://www.oxfordcroquet.com/coach/beginners/bcn1.asp" target="_blank">lecture notes</a>&quot;</p></td>
+            <td class="fifty"><p class="title">Free Croquet Coaching</p>
+              <p> Once again we will be inviting all  students to join us at the University <a href="http://users.ox.ac.uk/~croquet/oucc/directions.shtml" target="_blank">lawns</a> for  free coaching sessions <strong>5 p.m. Tuesdays and Thursdays</strong>,<strong> weeks 1 to 4</strong> Trinity Term. All you need to bring are flat soled shoes.</p>
+              <p>This week we cover the idea of the  game, different strokes, hoop running and demonstrate how to put them together  to run many hoops in one turn. </p>
+              <p class="link"><a href="http://users.ox.ac.uk/~croquet/coaching/howtoplay.shtml" target="_blank" >FIND OUT  MORE</a></p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p>The University Croquet Club lawns are in the <a href="http://users.ox.ac.uk/~croquet/oucc/directions.shtml" target="_blank">University Parks behind the Science Area</a>.</p>
+              <p> The University Croquet Club is one  of the oldest in the country being founded in 1867.</p>
+              <p><a href="http://users.ox.ac.uk/~croquet/oucc/join.shtml" target="_blank"><strong>Joining the Club</strong></a> is easy - students may join for Trinity term (£12) or for the entire Summer  (£24). You can obtain you own key for the equipment hut for a £5 deposit.</p>
+              <p class="link"><a href="http://users.ox.ac.uk/~croquet/oucc/join.shtml" target="_blank">FIND OUT MORE</a></p></td>
+            <td class="fifty"><a href="http://users.ox.ac.uk/~croquet/oucc/directions.shtml" target="_blank"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk1/cuppers-2016-qf-1.jpg" alt="OUACC - Lawn Location" width="320"></a></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk1/cupper-magd1.jpg" width="320" height="252" alt="2016 Cuppers Champions">
+              <p><strong>2016 Cuppers Champions - Magdalen I</strong></p></td>
+            <td class="fifty"><p class="title">Biggest Sporting Event in OU? </p>
+              <p>Last year's Croquet Cuppers attracted 1024 players  representing 4.5% of the student population. 1 in 22 people here play  competitive croquet!</p>
+              <p>At the 2013 Croquet World Championships 10% of the 80  entrants were ex-OUACC  players.  The winner was a 20-year old from Australia.</p>
+              <p>Croquet  is becoming a go-to sport for the young generation.</p>
+              <p class="title">&nbsp;</p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p class="title">Common Croquet Misconceptions </p>
+              <p><em>The following are true:</em></p>
+              <p>1 You do <strong>not</strong> start play a mallet's length away from the first hoop. </p>
+              <p>2 You <strong>can</strong> roquet balls before they have been through the first hoop. </p>
+              <p>3 The  balls need <strong>not</strong> be played in colour order. </p>
+              <p>4 You <strong>cannot</strong> place your foot on a ball during the croquet stroke. </p>
+              <p>5 You may <strong>only</strong> use the faces of the mallet to hit the ball. </p>
+              <p>6 You go  through the final hoop in the direction <strong>away</strong> from the peg. </p>
+              <p>7 <strong>Only</strong> balls which have been through all twelve  hoops (<strong>rover balls</strong>) may be pegged out. </p>
+              <p>8 A rover  ball can <strong>only</strong> be pegged out by a ball which is also a rover. </p>
+              <p>9 In the  croquet stroke, the ball which has been roqueted <strong>must</strong> move or shake. </p>
+              <p>10 You may <strong>not</strong> touch any part of the mallet head during a stroke. </p>
+              <p>11 You <strong>can</strong> touch the hoop with your mallet during a stroke. </p>
+              <p class="link"><a href="http://www.oxfordcroquet.com/coach/index.asp" target="_blank">FIND OUT MORE</a></p></td>
+            <td class="fifty"><a href="http://www.oxfordcroquet.com/coach/synopsis/index.asp" target="_blank"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk1/court.gif" width="320" alt="Court dimensions"></a><br/>
+              <img src="http://users.ox.ac.uk/~croquet/mailshot/wk1/ball-sets-sm.jpg" width="320" alt="Ball Colours"></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td colspan="2" class="fifty"><p class="title">Want to play on Oxford's Best Lawns?</p>
+              <p>If you have not joined us already, do join!  We have two full-size lawns equipped to  championship standard and all the equipment you need. The lawns are in the University  Parks behind the science area.</p>
+              <p>If you are competitive then croquet is a <span class="alert">Half-Blue  sport </span>and we compete in local and national competitions as well as hosting the  UK Student Championships.</p>
+              <p>We offer members' coaching throughout the season and  really encourage players to play in our friendly fixtures - there is normally a  free pub lunch and drink!</p>
+              <p>The OU Club also welcomes social players who enjoy a relaxing  pursuit to play in the 'lazy' Oxford summer days.</p>
+              <p>Most Cuppers finalists wish that they had joined the Club  in their 1st or 2nd years!</p>
+              <p><a href="http://users.ox.ac.uk/~croquet/oucc/join.shtml" target="_blank">Joining the Club</a> is  easy - you may join for Trinity term (£12) or for the entire Summer (£24). You can  obtain you own key for the equipment hut for a £5 deposit.</p>
+              <p class="link"><a href="http://users.ox.ac.uk/~croquet/oucc/join.shtml" target="_blank">FIND OUT MORE</a></p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk1/wire-hoop.jpg" width="320" height="289" alt="Splayed hoop"><br>&nbsp;<br/>              
+            <img src="http://users.ox.ac.uk/~croquet/mailshot/wk1/ballinhoop.jpg" width="320" height="71" alt="Ball clearance"></td>
+            <td><p class="title">Big and Little Numbers</p>
+              <p>* Unlike  the splayed wire hoops found in garden croquet sets the total clearance between  a croquet ball and the hoop uprights for competitive play is ~3mm.  For top level tournaments this may be reduced  to 0.4mm!</p>
+              <p>* A full-size croquet lawn is  32m x 25.6m (35 x 28 yards) - twice the size  of a doubles tennis court.  No surprise  there however since lawn tennis was devised after croquet so croquet courts  were split up for playing tennis.  </p>
+              <p>* Clips on hoops are used to mark which hoop a ball is next for. There are ~38,000 different permutations of clip positions in a non-handicapped game of croquet!</p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p class="title">Random  Croquet Facts</p>
+              <p>Croquet  has an excellent  <a href="http://www.oxfordcroquet.com/coach/handicaps/index.asp" target="_blank">handicapping system</a> where the weaker player gets extra turns against the better.  The restriction is that the extra turns must  be played with the same colour ball as you used in the turn which has just  finished.</p>
+              <p> In  handicap play a novice has the same probability of winning as an expert.</p>
+              </p></td>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk1/2003-04-20-bisques.jpg" width="320" alt="Wooden sticks counting free turns">
+              <p>Sticks count the available free turns</p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2" id="footer"><p>This email  has been sent by the <a href="http://users.ox.ac.uk/~croquet/">Oxford  University Association Croquet Club</a>.</p>
+              <p> If  you have any questions please contact us: <a href="mailto:croquet.club@studentclubs.ox.ac.uk">croquet.club@studentclubs.ox.ac.uk</a></p><p class="copyright">Copyright &copy;2017 Dr Ian Plummer</p></td>
+          </tr>
+        </table>
+      </div></td>
+    <td></td>
+  </tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,672 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/%7Ecroquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+    
+    <!--  Get banner and top links bar from source file --> 
+    
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+    
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file --> 
+          
+          <div id=sidebar align = left >
+
+<ul class="menu1">
+
+	
+
+	<li class="top">
+
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>How to Find Us</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+
+	</li>
+
+        <li class="top">
+
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+
+	</li>
+
+
+
+<li class="title1">
+
+	College Croquet
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+
+	</li>
+
+
+
+<li class="title1">
+
+	Fixtures
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+
+	</li>
+
+	
+
+<li class="title1">
+
+	Coaching
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+
+	</li>
+
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+
+	</li>
+<li class="title1">
+
+	Varsity
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+
+	</li>
+
+	<li class="top">
+
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+
+	</li>
+
+<li class="title1">
+	CUPPERS SPONSORS
+	</li>
+
+	<li class = "top"><span class="top"><a href="https://www.croquet.org.uk/"><img src="https://www.croquet.org.uk/scripts/images/graphics/CroquetEngland_Logo_Circle.svg" border="0" alt="Prime Find" title="Prime Find" align="center" width="180"></a></span></li>
+</ul>
+</div>
+
+
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" -->
+          <h1>Past Cuppers Winners</h1>
+          <table border="1" cellpadding="2" cellspacing="0" width="100%">
+            <tbody>
+              <tr>
+                <th scope="col">Year</th>
+                <th scope="col">College Team</th>
+                <th scope="col">Captain</th>
+                <th scope="col">Player 2</th>
+                <th scope="col">Player 3</th>
+                <th scope="col">Player 4</th>
+              </tr>
+              <tr>
+                <td><strong>2026</strong></td>
+                <td>New 4</td>
+                <td>Otis Sutherland</td>
+                <td>George Campbell-Ferguson</td>
+                <td>Rory Hayes</td>
+                <td>James Clegg &amp; (replacement for final) Iris Ferrar</td>
+              </tr>
+              <tr>
+                <td><strong>2025</strong></td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td><strong>2024</strong></td>
+                <td>SEH</td>
+                <td>Charlie Sharpe</td>
+                <td>Daisy Bressington</td>
+                <td>Jasper Singh</td>
+                <td>Ed Blackman</td>
+              </tr>
+              <tr>
+                <td><strong>2023</strong></td>
+                <td>Hertford</td>
+                <td>Oliver Brewster</td>
+                <td>Matthew Howard</td>
+                <td>Chris Carnegie</td>
+                <td>Alex Fish</td>
+              </tr>
+              <tr>
+                <td><strong>2022</strong></td>
+                <td>BNC</td>
+                <td>Tom Mewes</td>
+                <td>Chris Summers</td>
+                <td>Josh Taylor</td>
+                <td>Greg Simond</td>
+              </tr>
+              <tr>
+                <td><strong>2021</strong></td>
+                <td>Magdalen</td>
+                <td>Ross Martin</td>
+                <td>Alex Billing</td>
+                <td>Will Kilbourn</td>
+                <td>Joe Baden-Powell</td>
+              </tr>
+              <tr>
+                <td><strong>2020</strong></td>
+                <td>Not held*</td>
+                <td colspan="4">&nbsp;</td>
+              </tr>
+              <tr>
+                <td><strong>2019</strong></td>
+                <td>Jesus 1 or New 1</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td><strong>2018</strong></td>
+                <td>Lincoln 1</td>
+                <td>William Nathan</td>
+                <td>Thomas Peak</td>
+                <td>Tom Greenwood</td>
+                <td>Sam Smith</td>
+              </tr>
+              <tr>
+                <td><strong>2017</strong></td>
+                <td>New</td>
+                <td>Alexander Talbot</td>
+                <td>Declan Manning</td>
+                <td>Alexander Dwornik</td>
+                <td>Ruairidh James</td>
+              </tr>
+              <tr>
+                <td><strong>2016</strong></td>
+                <td>BNC 11</td>
+                <td>James Scoon</td>
+                <td>Andrew Richards</td>
+                <td>Conor McCleary</td>
+                <td>Jake Morgan</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2015</span></td>
+                <td>Magdalen 1</td>
+                <td>Chris Miller</td>
+                <td>Kabir Bali</td>
+                <td>Christian Kinnersley</td>
+                <td>Tom Dowley</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2014</span></td>
+                <td>Magdalen 2</td>
+                <td>Hugh Stevens</td>
+                <td>Cameron Deans</td>
+                <td>Jim Bradford</td>
+                <td>Pete Batley</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2013</span></td>
+                <td>New 2</td>
+                <td>William Mycroft</td>
+                <td>Tim Newman</td>
+                <td>Adam Chekroud</td>
+                <td>Alex Anthony</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2012</span></td>
+                <td>Keble MCR 1</td>
+                <td>Dan Guinness</td>
+                <td>Harry Guinness</td>
+                <td>Laura Howieson</td>
+                <td>Tom Dunton / Richled Wohlers</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2011</span></td>
+                <td>SEH 1</td>
+                <td>Matt Smith</td>
+                <td>Mark Baker</td>
+                <td>Ian Parr</td>
+                <td>Sam Adcock</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2010</span></td>
+                <td>SEH 10</td>
+                <td>Tom Whiteley</td>
+                <td>Harry Fisher</td>
+                <td>Kate Wright</td>
+                <td>Jo Skeels</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2009</span></td>
+                <td>New 1</td>
+                <td>Harry Slater</td>
+                <td>John Frew</td>
+                <td>Scott Liddle</td>
+                <td>John Sutton</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2008</span></td>
+                <td>SEH 7</td>
+                <td>Tom Whiteley</td>
+                <td>Harry Fisher</td>
+                <td>Douglas Sole</td>
+                <td>Edwin Chappell</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2007</span></td>
+                <td>Magdalen 1</td>
+                <td>Robert Wilkinson</td>
+                <td>Harry Trevor-Jones</td>
+                <td>Craig Slater</td>
+                <td>Anton Evseev</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2006</span></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2005</span></td>
+                <td>Magdalen</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2004</span></td>
+                <td>Magdalen</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2003</span></td>
+                <td>Merton</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2002</span></td>
+                <td>Merton</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2001</span></td>
+                <td>Merton</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2000</span></td>
+                <td>St. John's</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1999</span></td>
+                <td>Linacre</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1998</span></td>
+                <td>Balliol</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1997</span></td>
+                <td>Balliol</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1996</span></td>
+                <td>Balliol</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1995</span></td>
+                <td>Wadham</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1994</span></td>
+                <td>Balliol</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1993</span></td>
+                <td>New</td>
+                <td>Paul  Wilson</td>
+                <td>Patrick  Hort</td>
+                <td>Feno  Outen</td>
+                <td>Piers  Harrison</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1992</span></td>
+                <td>Keble</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1991</span></td>
+                <td>Keble</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1990</span></td>
+                <td>Merton</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1989</span></td>
+                <td>Keble</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1988</span></td>
+                <td>Keble</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1987</span></td>
+                <td>Keble</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1986</span></td>
+                <td>Keble</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1985</span></td>
+                <td>Balliol</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1984</span></td>
+                <td>Lincoln</td>
+                <td>Chris  Wood</td>
+                <td>Neal Kimberley</td>
+                <td>Neil  Matthews </td>
+                <td>Pete  Rothwell</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1983</span></td>
+                <td>CCC</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1982</span></td>
+                <td>Pembroke</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1981</span></td>
+                <td>Balliol</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1980</span></td>
+                <td>Balliol</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1979</span></td>
+                <td>Pembroke</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1978</span></td>
+                <td>Mansfield</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1977</span></td>
+                <td>BNC</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1976</span></td>
+                <td>BNC</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">1975</span></td>
+                <td>Merton</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+          <p> * <a href="https://xkcd.com/2502/" target="_blank">Pandemic lockdown</a></p>
+          <p>Below is a full copy of the draw and results from previous years. If anybody 
+            knows the names of the winners of Croquet Cuppers prior to 2007 please email the 
+            club at <a href="mailto:croquet.club@studentclubs.ox.ac.uk">croquet.club@studentclubs.ox.ac.uk</a>.</p>
+          <ul>
+            <li><a href="http://www.oxfordcroquet.com/manage/ko/display_ko.asp?t=OUACC+Cuppers+2024" target="_blank">2024</a></li>
+            <li><a href="http://www.oxfordcroquet.com/manage/ko/display_ko.asp?t=OUACC+Cuppers+2023" target="_blank">2023</a></li>
+            <li><a href="http://www.oxfordcroquet.com/manage/ko/display_ko.asp?t=OUACC+Cuppers+2022" target="_blank">2022</a></li>
+            <li><a href="http://www.oxfordcroquet.com/manage/ko/display_ko.asp?t=OUACC+Cuppers+2021">2021</a></li>
+            <li><a href="http://www.oxfordcroquet.com/manage/ko/display_ko.asp?t=OUACC+Cuppers+2019">2019</a></li>
+            <li><a href="http://www.oxfordcroquet.com/manage/ko/display_ko.asp?t=OUACC+Cuppers+2018">2018</a></li>
+            <li><a href="http://www.oxfordcroquet.com/manage/ko/display_ko.asp?t=OUACC+Cuppers+2017">2017</a></li>
+            <li>&nbsp;</li>
+            <li><a href="/~croquet/college/archive/cuppersdraw2013.shtml">2013</a></li>
+            <li><a href="/~croquet/college/archive/cuppersdraw2012.shtml">2012</a></li>
+            <li><a href="/~croquet/college/archive/cuppersdraw2011.shtml">2011</a></li>
+          </ul>
+          
+          <center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+<!-- InstanceEnd -->
+</body>
+</html>

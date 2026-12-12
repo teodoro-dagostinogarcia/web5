@@ -1,6 +1,13 @@
 {
   "email": "croquet.club@studentclubs.ox.ac.uk",
   "booking_url": "https://croquetbooking.com/book/index.php?view=day&area=1&room=1&site=53",
+  "season": {
+    "opens": "on the first day of Trinity term",
+    "club_night": "Wednesdays from 5 pm"
+  },
+  "sponsors": [
+    {"name": "Croquet England", "url": "https://www.croquetengland.org.uk/", "logo": "images/partners/ce-logo-long.png", "width": 2556, "height": 982}
+  ],
   "membership": {
     "applications_open": "at the end of Hilary term",
     "key_deposit": 6,

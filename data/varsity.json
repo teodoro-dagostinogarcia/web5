@@ -1,0 +1,917 @@
+[
+  {
+    "year": 2026,
+    "winner": "Cambridge",
+    "score": "5-4",
+    "report": "https://angliacroquet.uk/2026/varsity/varsity_match.php",
+    "players": [
+      "Charlie Sharpe (5)",
+      "Teo D'Agostino (20)",
+      "Jonathan Dearlove (24)",
+      "Alex Gruen (24)",
+      "Swisa Pongpech (28)",
+      "Nihar Gokhale (28)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2025,
+    "winner": "Oxford",
+    "score": "6-3",
+    "report": "https://angliacroquet.uk/2025/varsity/varsity_match.php",
+    "players": [
+      "Charlie Sharpe (8)",
+      "Archie Bermingham (24)",
+      "Teo D'Agostino (24)",
+      "Adrian Fernandes (28)",
+      "Ed Harrison (28)",
+      "Alannah Chadwick (28) Hugo Bird (28)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2024,
+    "winner": "Cambridge",
+    "score": "8-1",
+    "report": "https://angliacroquet.uk/2024/varsity/varsity_match.php",
+    "players": [
+      "Charlie Sharpe (8)",
+      "Gregory Simond (20)",
+      "Oli Brewster (24)",
+      "Josh Jackson (24)",
+      "Colin Mullins (24)",
+      "Sam Reynolds (26)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2023,
+    "winner": "Cambridge",
+    "score": "7-2",
+    "report": "https://www.angliacroquet.uk/2023/varsity/varsity_match.php",
+    "players": [
+      "Thomas Mewes (12)",
+      "Charlie Sharpe (16)",
+      "Gregory Simond (20)",
+      "Gus Smith (22)",
+      "Dan Millard",
+      "Tom Cairns"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2022,
+    "winner": "Oxford",
+    "score": "6-3",
+    "report": "https://www.angliacroquet.uk/2022/varsity/varsity_match.php",
+    "players": [
+      "Teddy Wilmot-Sitwell (8)",
+      "Thomas Mewes (14)",
+      "Harry Forsyth (14)",
+      "Joshua Taylor (16)",
+      "Christopher Summers (16)",
+      "Gregory Simond (22*)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2021,
+    "winner": "Oxford",
+    "score": "7-2",
+    "report": "https://www.angliacroquet.uk/2021/varsity/varsity_match.php",
+    "players": [
+      "Mark Baker (5)",
+      "Harry Anderton (14)",
+      "Osian Williams (14)",
+      "Nicholas Orr (16)",
+      "Joshua Cowls (20)",
+      "Joshua Thomas (20)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2020,
+    "winner": "Not contested",
+    "score": "Cancelled during the Covid-19 pandemic",
+    "report": null,
+    "players": [
+      "Covid"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2019,
+    "winner": "Cambridge",
+    "score": "6-3",
+    "report": "http://www.angliacroquet.uk/2019/varsity/varsity_match.php",
+    "players": [
+      "Mark van Loon (-0.5)",
+      "Mark Baker (7)",
+      "Tom Harmer (9)",
+      "Harry Anderton (18)",
+      "Ollie Gardner (18)",
+      "Dan McKavanagh (18)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2018,
+    "winner": "Oxford",
+    "score": "6-3",
+    "report": "http://www.angliacroquet.uk/2018/varsity/varsity_match.php",
+    "players": [
+      "Mark van Loon (0)",
+      "Thomas Peak (5)",
+      "John-Francis Martin (8)",
+      "Kirandeep Saini (8)",
+      "Will Nathan (10)",
+      "Joshua Bull (12)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2017,
+    "winner": "Cambridge",
+    "score": "7-2",
+    "report": "http://www.angliacroquet.uk/2017/varsity/varsity_match.php",
+    "players": [
+      "Jordan Waters (4.5)",
+      "Alex Bishop (9)",
+      "Mohammad KaramiNejadRanjbar (18)",
+      "Will Nathan (18)",
+      "Joshua Bull (18)",
+      "Jasper Theodor Kauth (20)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2016,
+    "winner": "Cambridge",
+    "score": "5-4",
+    "report": "varsity/reports/varsity_16.html",
+    "players": [
+      "Jordan Waters (5)",
+      "Mark van Loon (7)",
+      "James Scoon (12)",
+      "Alex Bishop (14)",
+      "Harry Williams (14)",
+      "Leif Bersweden (14)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2015,
+    "winner": "Oxford",
+    "score": "7-2",
+    "report": "varsity/reports/varsity_15.html",
+    "players": [
+      "Martin Lester (4.5)",
+      "Richard Sykes (5)",
+      "Jordan Waters (7)",
+      "Mark van Loon (9)",
+      "Daniel Gott (12)",
+      "Alex Bishop (18) Theo Silkstone-Carter (18)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2014,
+    "winner": "Oxford",
+    "score": "7-2",
+    "report": "varsity/reports/varsity_14.html",
+    "players": [
+      "Harry Fisher (-1)",
+      "Martin Lester (8)",
+      "Jordan Waters (10)",
+      "Fred Woodcock (12)",
+      "James Flannery (20)",
+      "Rajiv Gogna (20)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2013,
+    "winner": "Oxford",
+    "score": "9-0",
+    "report": "varsity/reports/varsity_13.html",
+    "players": [
+      "Will Gee (-1)",
+      "Harry Fisher (0)",
+      "Joel Taylor (3)",
+      "Richard Sykes (5)",
+      "Martin Lester (10) Jamie Morrison (12)",
+      "Jordan Waters (14) Jamie Townsend (18)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2012,
+    "winner": "Not recorded",
+    "score": "Not recorded",
+    "report": null,
+    "players": [
+      "Will Gee (-1)",
+      "John Gale (7)",
+      "Richard Sykes (9)",
+      "Luke Valori (10)",
+      "Simon Picot (12)",
+      "Ben Mason (14) James Keiller"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2011,
+    "winner": "Oxford",
+    "score": "9-0",
+    "report": "varsity/reports/varsity_11.html",
+    "players": [
+      "Will Gee (-1)",
+      "Harry Fisher (3)",
+      "Nigel Urban (3.5)",
+      "Luke Valori (9)",
+      "John Gale (10) Simon Picot (16)",
+      "Jonathan Lindsell Matt Smith"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2010,
+    "winner": "Oxford",
+    "score": "7-2",
+    "report": "varsity/reports/varsity_10.html",
+    "players": [
+      "Thomas Whiteley (3.5)",
+      "Alex Evans (12)",
+      "Yuri Gulla (12)",
+      "Will Alderton (14) James Ramsay (14)",
+      "Luke Valori (14) Andrew Donner (16)",
+      "Jonathan Lindsell Ben Mason"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2009,
+    "winner": "Oxford",
+    "score": "8-1",
+    "report": "varsity/reports/varsity_09.html",
+    "players": [
+      "Robert Wilkinson (0)",
+      "Harry Fisher (6)",
+      "Mark Baker (12)",
+      "Yuri Gulla (14)",
+      "Oliver Cohen (14)",
+      "Matthew Smith(20)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2008,
+    "winner": "Oxford",
+    "score": "9-0",
+    "report": "varsity/reports/varsity_08.html",
+    "players": [
+      "Robert Wilkinson (4)",
+      "Thomas Whiteley (4.5)",
+      "Harry Fisher (7)",
+      "John Wells (12)",
+      "John Frew (12) Yuri Gulla (20)",
+      "Harry Slater (12) Oliver Cohen (20)"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2006,
+    "winner": "Oxford",
+    "score": "9-0",
+    "report": null,
+    "players": [
+      "Samuel Mooring",
+      "Luther Sullivan",
+      "Richard Thomson",
+      "Robert Wilkinson",
+      "Anton Evseev",
+      "Roger Cotes"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2005,
+    "winner": "Oxford",
+    "score": "8-1",
+    "report": "varsity/reports/varsity_05.html",
+    "players": [
+      "Jonathan Kirby (-2)",
+      "Mark Snow (6)",
+      "Andrew Cottrell (6)",
+      "Sam Mooring (7)",
+      "Chris Hansen (12) Roger Cotes (12)",
+      "Anton Evseev (12) Michael Solomon (14)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2004,
+    "winner": "Oxford",
+    "score": "9-0",
+    "report": "varsity/reports/varsity_04.html",
+    "players": [
+      "Jonathan Kirby (-2)",
+      "Mark Gooding (2)",
+      "Mark Snow (7)",
+      "David Follows (8) John Hope (14)",
+      "Sam Mooring (10) Anton Evseev (16)",
+      "Alex Gray (14) Chris Hansen (18)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2003,
+    "winner": "Oxford",
+    "score": "9-0",
+    "report": "varsity/reports/varsity_03.html",
+    "players": [
+      "Jonathan Kirby (-1.5)",
+      "Stuart Romeril (3)",
+      "Mark Gooding (4)",
+      "Simon Procter (6)",
+      "Mark Snow (7)",
+      "David Follows (10)"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2002,
+    "winner": "Cambridge",
+    "score": "6-3",
+    "report": "varsity/reports/varsity_02.html",
+    "players": [
+      "Guy Towlson (4.5)",
+      "Mark Gooding (6)",
+      "Stuart Romeril (5)",
+      "Jonny Willson (8)",
+      "Simon Procter (12)",
+      "Mark Snow (12)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2001,
+    "winner": "Cambridge",
+    "score": "8-1",
+    "report": null,
+    "players": [
+      "Guy Towlson (6)",
+      "John Taylor (9)",
+      "Jonny Willson (9)",
+      "Mark Gooding (12)",
+      "Stuart Romeril (12)",
+      "Jonathan Jordan (18) Simon Procter (18)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 2000,
+    "winner": "Cambridge",
+    "score": "7-2",
+    "report": null,
+    "players": [
+      "Jenny Williams (5)",
+      "Gabrielle Higgins (8)",
+      "Guy Towlson (8)",
+      "John Taylor (11)",
+      "Oliver Homer (8)",
+      "Nic Farhi (16) Jack Bertram (10)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1999,
+    "winner": "Cambridge",
+    "score": "9-0",
+    "report": null,
+    "players": [
+      "Gabrielle Higgins (10)",
+      "Rupert Parson (12)",
+      "Guy Towlson (18)",
+      "John Taylor (18)",
+      "Nic Farhi (22)",
+      "Jenny Williams (22) Alan Denton (22)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1998,
+    "winner": "Cambridge",
+    "score": "6-3",
+    "report": null,
+    "players": [
+      "Russell Manning (10)",
+      "Rupert Parson (12)",
+      "Gabrielle Higgins (14)",
+      "Jonathan Repp (11)",
+      "Guy Bradbury (14)",
+      "Robert Bates (19)"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1997,
+    "winner": "Cambridge",
+    "score": "5-4",
+    "report": null,
+    "players": [
+      "Doug Burns (6)",
+      "Nick Stebbing",
+      "Russel Manning",
+      "Jonathan Repp",
+      "Gabrielle Higgins (16)",
+      "Rupert Parson"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1996,
+    "winner": "Oxford",
+    "score": "9-0",
+    "report": null,
+    "players": [
+      "Iain Fratter (5)",
+      "Phil Rees (2)",
+      "Samir Patel (7)",
+      "David Burns (4)",
+      "Doug Burns (10)",
+      "Rupert Parsons (12)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1995,
+    "winner": "Oxford",
+    "score": "8-1",
+    "report": null,
+    "players": [
+      "Chris Farthing (-1)",
+      "Phil Rees (3)",
+      "David Burns (4.5)",
+      "Mike Porter (5)",
+      "Tim Prosser (9)",
+      "Ian Fratter (10)"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1994,
+    "winner": "Cambridge",
+    "score": "",
+    "report": null,
+    "players": [
+      "Chris Farthing",
+      "Phil Camp (3)",
+      "David Burns",
+      "Mike Porter",
+      "Dominic Wreford",
+      "Tim Prosser"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1993,
+    "winner": "Oxford",
+    "score": "",
+    "report": null,
+    "players": [
+      "Chris Farthing",
+      "Chris Patmore",
+      "Patrick Hort",
+      "David Burns",
+      "Dominic Wreford",
+      "Phil Rees"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1992,
+    "winner": "Cambridge",
+    "score": "",
+    "report": null,
+    "players": [
+      "Philip Rees",
+      "Christopher Farthing",
+      "Christopher Patmore",
+      "Michael Porter",
+      "Timothy Prosser"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1991,
+    "winner": "Oxford",
+    "score": "",
+    "report": null,
+    "players": [
+      "Tony Whyte",
+      "Andrew Grimbaldeston",
+      "Steve Gardner",
+      "Kevin Cooper",
+      "Andrew Byford",
+      "Mark"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1990,
+    "winner": "Oxford",
+    "score": "5-4",
+    "report": null,
+    "players": [
+      "Nigel Williams",
+      "Mike Ainley-Walker",
+      "Peter Turner",
+      "Tony Whyte",
+      "Robin Brown (4.5)",
+      "Michael O'Shaughnessy"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1989,
+    "winner": "Cambridge",
+    "score": "5-4",
+    "report": null,
+    "players": [
+      "Nigel Williams (4.5)",
+      "Mike Ainley-Walker (5)",
+      "Peter Turner (6)",
+      "Paul Harbord (7)",
+      "Tim Marr (7)",
+      "Tony Whyte (7)"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1988,
+    "winner": "Cambridge",
+    "score": "5-4",
+    "report": null,
+    "players": [
+      "Mark Wormald (2)",
+      "David Orchard (4)",
+      "Mike Ainley-Walker (5.5)",
+      "Nigel Williams (6)",
+      "Stephen Heyes (6)",
+      "Richard Colthurst"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1987,
+    "winner": "Oxford",
+    "score": "6-3",
+    "report": null,
+    "players": [
+      "Nick Luff (5)",
+      "David Peterson (0.5)",
+      "Mark Wormald (2)",
+      "David Orchard (7)",
+      "Jon Calver (6)",
+      "John Watts (6)"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1986,
+    "winner": "Oxford",
+    "score": "6-3",
+    "report": null,
+    "players": [
+      "David Peterson (0.5)",
+      "Adam Berry (1)",
+      "Mark Wormald (3)",
+      "Nick Luff (6)",
+      "David Cohen (6)",
+      "Andrew Sedcole (6)"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1985,
+    "winner": "Oxford",
+    "score": "5-4",
+    "report": null,
+    "players": [
+      "David Peterson (0.5)",
+      "Adam Berry (1)",
+      "Tim Russell (4)",
+      "John Black (6)",
+      "David Cohen (6)",
+      "Mark Wormald (6)"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1984,
+    "winner": "Oxford",
+    "score": "5-4",
+    "report": null,
+    "players": [
+      "Adam Berry (1)",
+      "Ian Plummer (4.5)",
+      "Tim Russell (5.5)",
+      "John Black (6)",
+      "Toby Brereton (6)",
+      "Mark Wormald (8)"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1983,
+    "winner": "Cambridge",
+    "score": "9-0",
+    "report": null,
+    "players": [
+      "Adam Berry (3)",
+      "Robert Andrews (8)",
+      "Nigel Harper (8)",
+      "Jon Watson (8)",
+      "John Black (8)",
+      "Ian Plummer (8)"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1982,
+    "winner": "Cambridge",
+    "score": "9-0",
+    "report": null,
+    "players": [
+      "Marty Burn",
+      "Peter West",
+      "Phil Boddington",
+      "Jon Watson",
+      "Dave Preston",
+      "Richard Taylor"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1981,
+    "winner": "Cambridge",
+    "score": "6-3",
+    "report": null,
+    "players": [
+      "Marty Burn",
+      "Chris Crowcroft",
+      "Peter West",
+      "Rick Jones",
+      "Miles Holford",
+      "Phil Boddington"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1980,
+    "winner": "Oxford",
+    "score": "8-1",
+    "report": null,
+    "players": [
+      "Francis Landor",
+      "Nick Rhodes",
+      "Martin Atkinson (6)",
+      "P Hardcastle (8)",
+      "Marty Burn",
+      "Stephen Hobson"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1979,
+    "winner": "Cambridge",
+    "score": "5-4",
+    "report": null,
+    "players": [
+      "Bryan Sykes",
+      "Colin Dinwoodie",
+      "Francis Landor",
+      "Nick Rhodes",
+      "Martin Atkinson",
+      "Robin Hobbs"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1978,
+    "winner": "Oxford",
+    "score": "5-4",
+    "report": null,
+    "players": [
+      "Graeme Roberts",
+      "Bryan Sykes",
+      "Colin Dinwoodie",
+      "Ian Bond",
+      "Phil Boddington",
+      "Sue Foden"
+    ],
+    "photographs": true,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1977,
+    "winner": "Cambridge",
+    "score": "7-2",
+    "report": null,
+    "players": [
+      "Ian Bond",
+      "Colin Dinwoodie",
+      "Phil Boddington",
+      "Brian Sykes",
+      "I. Keable-Elliot",
+      "T. Hughes"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1976,
+    "winner": "Cambridge",
+    "score": "5-1",
+    "report": null,
+    "players": [],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1969,
+    "winner": "Cambridge",
+    "score": "won",
+    "report": null,
+    "players": [],
+    "photographs": false,
+    "note": "The Club’s summary lists a Cambridge win, but a contemporary 1977 Gazette account says the fixture lapsed between 1967 and 1976. Entry retained pending verification.",
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1968,
+    "winner": "Cambridge",
+    "score": "won",
+    "report": null,
+    "players": [],
+    "photographs": false,
+    "note": "The Club’s summary lists a Cambridge win, but a contemporary 1977 Gazette account says the fixture lapsed between 1967 and 1976. Entry retained pending verification.",
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1967,
+    "winner": "Cambridge",
+    "score": "Disputed: 8–1 or 7–2",
+    "report": "varsity/reports/varsity_1960s.html",
+    "players": [
+      "RGS Shewan",
+      "KA Ross",
+      "JS Chandler",
+      "DW Bateson",
+      "NA Jelley",
+      "JF Whitmore"
+    ],
+    "photographs": false,
+    "note": "The Club’s summary and Cambridge’s list give 8–1; the detailed Oxford transcription gives 7–2 and repeats three entries from 1965. The winning side is undisputed; the score needs primary-source confirmation.",
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1966,
+    "winner": "Cambridge",
+    "score": "8-1",
+    "report": "varsity/reports/varsity_1960s.html",
+    "players": [],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1965,
+    "winner": "Cambridge",
+    "score": "6–0; three games unfinished",
+    "report": "varsity/reports/varsity_1960s.html",
+    "players": [
+      "RGS Shewan",
+      "KA Ross",
+      "CG Miller",
+      "DW Bateson",
+      "JF Whitmore",
+      "M Yates"
+    ],
+    "photographs": false,
+    "note": "Corrected from 5–0 using the contemporary Croquet Gazette, August 1965, issue 82, PDF page 4.",
+    "source": "https://www.croquet.org.uk/?Issue=82&Service=Gazette&Year=1965&pup=y#page=4",
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1964,
+    "winner": "Cambridge",
+    "score": "9-0",
+    "report": "varsity/reports/varsity_1960s.html",
+    "players": [
+      "CG Miller",
+      "RGS Shewan",
+      "KA Ross",
+      "PW Robinson",
+      "CH Townshend",
+      "NG Campbell"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1963,
+    "winner": "Cambridge",
+    "score": "7-2",
+    "report": "varsity/reports/varsity_1960s.html",
+    "players": [
+      "Peter Fidler",
+      "Richard Nelson",
+      "Chris Miller",
+      "Nigel Campbell",
+      "Charles Townshend",
+      "Bill Robinson"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1962,
+    "winner": "Cambridge",
+    "score": "5-4",
+    "report": "varsity/reports/varsity_1960s.html",
+    "players": [
+      "PJ Fidler",
+      "RB Nelson",
+      "RS Green",
+      "CG Miller",
+      "RW Farrington",
+      "RHM Hargreave"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  },
+  {
+    "year": 1961,
+    "winner": "Cambridge",
+    "score": "5-2",
+    "report": "varsity/reports/varsity_1960s.html",
+    "players": [
+      "JE Andrews",
+      "RB Nelson",
+      "PJ Fidler",
+      "RHM Hargreaves",
+      "PW Fry",
+      "RS Green"
+    ],
+    "photographs": false,
+    "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
+  }
+]

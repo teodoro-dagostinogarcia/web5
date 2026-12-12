@@ -1,0 +1,1391 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" --><head>
+<!-- InstanceBeginEditable name="doctitle" -->
+
+
+
+  
+  <title>Oxford University Croquet Club - Cuppers Draw</title>
+<!-- InstanceEndEditable -->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+
+
+
+  <link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+  <style type="text/css">
+<!--
+.style1 {font-family: "Trebuchet MS"}
+-->
+  </style>
+  <style type="text/css">
+<!--
+.style2 {font-size: 10pt}
+-->
+  </style>
+  <style type="text/css">
+<!--
+.style3 {color: #FF0000}
+-->
+  </style>
+  <!-- InstanceEndEditable -->
+  
+  
+  
+  
+  <link href="/~croquet/stylesheet.css" rel="stylesheet" type="text/css">
+</head>
+<body background="/~croquet/Background1.gif">
+
+<center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="1000px">
+
+
+<!-- Get banner and top links bar from source file -->
+
+<!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+ 
+<tbody>
+
+    <tr valign="top">
+
+      <td bgcolor="#dddddd" width="190px">
+<!-- Get side navigation bar from file -->
+
+<div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+</td>
+
+      <td colspan="2" class="bodytext" >
+ <!-- InstanceBeginEditable name="contents" -->
+      
+    
+      
+      
+      
+      <h1>Cuppers Draw 2013</h1>
+
+
+      <p>The Croquet Association, the national governing body for the sport in England and Wales, is pleased to sponsor the Croquet Cuppers and delighted that so many have taken part. Many members of Oxford University Croquet Club have gone on to play in the higher levels of competition including several who have represented their countries in international teams.</p><p>
+
+To find the nearest croquet club to your home, where you will be able to get more coaching and competitive play, go to <a href="http://www.croquet.org.uk/clubs/">www.croquet.org.uk/clubs/</a>. 
+
+<center><img src="../../images/CA.png" alt = "ca logo" width="200" height="100"></center>
+
+</p>
+
+
+<p>The 2013 seeded teams, based on last years competition, are (in order from 1st seed to 8th seed): Keble 1, Mansfield 1, Brasenose 1, Oriel 1, Trinity 1, Queen's 1, Benet's 1, Magdalen 1</p> 
+
+
+<!-- <p><b>To find your team, search by pressing ctrl-F (or cmd-F on a mac) and enter the email of your team captain.</b> A full list of teams, ordered by college, can be found <a href="cuppersindex.xlsx" target="_blank">here</a>.</p> -->
+
+<p>Congratulations to New College 2, 2013 Champions!</p>
+
+
+<ul class="dtable"><li class="atitle">Round 1</li>
+ 
+ 
+<li class="atop">KEB 1: aran.keable-kinsella@keble.ox.ac.uk</li>	   
+<li class="abottom">Bye - Seed 1</li>	   
+<li class="atop">PMB 11: nishi.mehta@pmb.ox.ac.uk</li>	   
+<li class="abottom">PMB 6: harry.horner@pmb.ox.ac.uk</li>	   
+<li class="atop">LIN 6: mitchell.byrne@lincoln.ox.ac.uk</li>	   
+<li class="abottom">STB 4: joshua.atkinson@stb.ox.ac.uk</li>	   
+<li class="atop">TRI 21: fabian.burnettsmall@trinity.ox.ac.uk</li>	   
+<li class="abottom">WRC 33: samuel.thomas@worc.ox.ac.uk</li>	   
+<li class="atop">WRC 2: robert.moss@worc.ox.ac.uk</li>	   
+<li class="abottom">WRC 23: rajan.choudhary@worc.ox.ac.uk</li>	   
+<li class="atop">LIN 5: adam.montague@lincoln.ox.ac.uk</li>	   
+<li class="abottom">SPC 8: elizabeth.stockdale@spc.ox.ac.uk</li>	   
+<li class="atop">HUG 2: frederick.shaw@st-hughs.ox.ac.uk</li>	   
+<li class="abottom">MGD 8: mohammad.wadud@magd.ox.ac.uk</li>	   
+<li class="atop">PMB 31: samuel.dumigan@pmb.ox.ac.uk</li>	   
+<li class="abottom">MER 8: jack.austin@merton.ox.ac.uk</li>	   
+<li class="atop">WLF 1 : michael.cameron@wolfson.ox.ac.uk</li>	   
+<li class="abottom">HUG 4: thomas.pope@st-hughs.ox.ac.uk</li>	   
+<li class="atop">KEB 23: rishi.majithia@keble.ox.ac.uk</li>	   
+<li class="abottom">KEB 3: eshan.shah@keble.ox.ac.uk</li>	   
+<li class="atop">MAN 17: catriona.jones@mansfield.ox.ac.uk</li>	   
+<li class="abottom">HUG 5: colette.parker@st-hughs.ox.ac.uk</li>	   
+<li class="atop">EXE 9: noah.hillyard@exeter.ox.ac.uk</li>	   
+<li class="abottom">BAL 6: kelly.brotherhood@balliol.ox.ac.uk</li>	   
+<li class="atop">UNI 1: lukas.twist@univ.ox.ac.uk</li>	   
+<li class="abottom">SEH 12: hector.bagley@seh.ox.ac.uk</li>	   
+<li class="atop">WAD 6: mirela.ivanova@wadh.ox.ac.uk</li>	   
+<li class="abottom">BNC 11: fleming.puckett@yahoo.com</li>	   
+<li class="atop">KEB 33: anna.hubbard@keble.ox.ac.uk</li>	   
+<li class="abottom">EXE 16: bonnie.gammer@exeter.ox.ac.uk</li>	   
+<li class="atop">UNI 3: paul.cheston@univ.ox.ac.uk</li>	   
+<li class="abottom">BAL 8: robert.snell@balliol.ox.ac.uk</li>	   
+<li class="atop">BAL 1: yuval.fertig@balliol.ox.ac.uk</li>	   
+<li class="abottom">UNI 7: philip.brooks@univ.ox.ac.uk</li>	   
+<li class="atop">BAL 3: adam.laycock@balliol.ox.ac.uk</li>	   
+<li class="abottom">PMB 23: jonathon.oliver@pmb.ox.ac.uk</li>	   
+<li class="atop">SEH 4: david.hewitt@seh.ox.ac.uk</li>	   
+<li class="abottom">MGD 11: nicholas.whitney@magd.ox.ac.uk</li>	   
+<li class="atop">UNI 6: krista.sirola@univ.ox.ac.uk</li>	   
+<li class="abottom">CCC 5: alexander.law@ccc.ox.ac.uk</li>	   
+<li class="atop">CAT 2: pablo.simko@stcatz.ox.ac.uk</li>	   
+<li class="abottom">PMB 25: christopher.stromeyer@pmb.ox.ac.uk</li>	   
+<li class="atop">SPC 13: samuel.gebreselassie@spc.ox.ac.uk</li>	   
+<li class="abottom">SEH 8: angus.maudslay@seh.ox.ac.uk</li>	   
+<li class="atop">OSL 8: hamish.macdonald@wadh.ox.ac.uk</li>	   
+<li class="abottom">SJC 4: sean.cannon@sjc.ox.ac.uk</li>	   
+<li class="atop">TRI 3: alexander.stevenson@trinity.ox.ac.uk</li>	   
+<li class="abottom">RPC 4: miriam.hargreaves@regents.ox.ac.uk</li>	   
+<li class="atop">MER 1: cosmo.grant@merton.ox.ac.uk</li>	   
+<li class="abottom">CCC 9: daniel.shearer@ccc.ox.ac.uk</li>	   
+<li class="atop">MAN 12: calin.mocanu@mansfield.ox.ac.uk</li>	   
+<li class="abottom">WRC 14: nicholas.booth@worc.ox.ac.uk</li>	   
+<li class="atop">EXE 8: eleanor.shallow@exeter.ox.ac.uk</li>	   
+<li class="abottom">BNC 16: astrid.nestius-brown@bnc.ox.ac.uk</li>	   
+<li class="atop">WRC 12: george.pidgeon@worc.ox.ac.uk</li>	   
+<li class="abottom">HIL 4: wilson.hill@st-hildas.ox.ac.uk</li>	   
+<li class="atop">EXE 2: joseph.mills@exeter.ox.ac.uk</li>	   
+<li class="abottom">SEH 13: christopher.pike@seh.ox.ac.uk</li>	   
+<li class="atop">SEH 9: martin.platais@seh.ox.ac.uk</li>	   
+<li class="abottom">TRI 20: rosemary.harker@trinity.ox.ac.uk</li>	   
+<li class="atop">SPC 10: sophie.perry@spc.ox.ac.uk</li>	   
+<li class="abottom">TRI 9: ben.lake@trinity.ox.ac.uk</li>	   
+<li class="atop">MAN 8: samuel.knight@mansfield.ox.ac.uk</li>	   
+<li class="abottom">SPC 7: andrew.cairns@spc.ox.ac.uk</li>	   
+<li class="atop">MGD 1: hugh.stevens@magd.ox.ac.uk</li>	   
+<li class="abottom">Bye - Seed 8</li>	   
+<li class="atop">BAL 4: thomas.wainford@balliol.ox.ac.uk</li>	   
+<li class="abottom">NEW 5: anna.spencer@new.ox.ac.uk</li>	   
+<li class="atop">CHR 8: cosima.stewart@chch.ox.ac.uk</li>	   
+<li class="abottom">SPC 4: costas.tsiappourdhi@spc.ox.ac.uk</li>	   
+<li class="atop">SJC 7: joseph.larvin@sjc.ox.ac.uk</li>	   
+<li class="abottom">PMB 30: tomos.watkins@pmb.ox.ac.uk </li>	   
+<li class="atop">PMB 2: ella.stgeorgecarey@pmb.ox.ac.uk</li>	   
+<li class="abottom">TRI 15: cathy.mason@trinity.ox.ac.uk</li>	   
+<li class="atop">OSL 10: james.kennedy@new.ox.ac.uk</li>	   
+<li class="abottom">EXE 6: laura.spence@exeter.ox.ac.uk</li>	   
+<li class="atop">SJC 2: adam.kashani@sjc.ox.ac.uk</li>	   
+<li class="abottom">QNS 19: solomon.white@queens.ox.ac.uk</li>	   
+<li class="atop">BAL 9: jamie.mawhinney@balliol.ox.ac.uk</li>	   
+<li class="abottom">EXE 12: mateusz.slomka@exeter.ox.ac.uk</li>	   
+<li class="atop">EXE 1: tim.davies@exeter.ox.ac.uk</li>	   
+<li class="abottom">CHR 4: joshua.peppiatt@chch.ox.ac.uk</li>	   
+<li class="atop">KEB 6: michael.leung@keble.ox.ac.uk</li>	   
+<li class="abottom">PMB 17: ujwal.shreyas@pmb.ox.ac.uk</li>	   
+<li class="atop">PMB 22: johannes.kniess@pmb.ox.ac.uk</li>	   
+<li class="abottom">ORL 16: matilda.rhode@oriel.ox.ac.uk</li>	   
+<li class="atop">WRC 8: david.huggins@worc.ox.ac.uk</li>	   
+<li class="abottom">HRT 7: alice.vacani@hertford.ox.ac.uk</li>	   
+<li class="atop">BAL M 1: seb.pike@balliol.ox.ac.uk</li>	   
+<li class="abottom">EXE 13: harry.davies@exeter.ox.ac.uk</li>	   
+<li class="atop">CAT 8: molly.brown@stcatz.ox.ac.uk</li>	   
+<li class="abottom">MER 5: richard.mathers@merton.ox.ac.uk</li>	   
+<li class="atop">SPC 3: rory.horswell@spc.ox.ac.uk</li>	   
+<li class="abottom">CAT 4: beatrice.cooke@stcatz.ox.ac.uk</li>	   
+<li class="atop">BAL 7: christopher.parr@balliol.ox.ac.uk</li>	   
+<li class="abottom">CHR 11: alexandra.rollings@chch.ox.ac.uk</li>	   
+<li class="atop">LMH M 1: bhaveet.radia@education.ox.ac.uk</li>	   
+<li class="abottom">HUG 7: felix.light@st-hughs.ox.ac.uk</li>	   
+<li class="atop">WAD 3: ed.klinger@wadh.ox.ac.uk</li>	   
+<li class="abottom">EXE 23: kristian.fox@exeter.ox.ac.uk</li>	   
+<li class="atop">WRC 18: emma.fox@worc.ox.ac.uk</li>	   
+<li class="abottom">BNC 3: alastair.graves@bnc.ox.ac.uk</li>	   
+<li class="atop">CAT 6: ruby.byrne@stcatz.ox.ac.uk</li>	   
+<li class="abottom">WAD 15: luke.buckley@wadh.ox.ac.uk</li>	   
+<li class="atop">WAD 2: kieran.lucia@wadh.ox.ac.uk</li>	   
+<li class="abottom">MAN 18: lucy.long@mansfield.ox.ac.uk</li>	   
+<li class="atop">KEB 26: jmlefko@uga.edu</li>	   
+<li class="abottom">QNS 18: jessica.edwards@queens.ox.ac.uk</li>	   
+<li class="atop">GTC 2: matthew.davies@gtc.ox.ac.uk</li>	   
+<li class="abottom">NEW 3: laura.vandererve@new.ox.ac.uk</li>	   
+<li class="atop">PMB 13: alexander.morse@pmb.ox.ac.uk</li>	   
+<li class="abottom">WRC 6: ruth.munglani@worc.ox.ac.uk</li>	   
+<li class="atop">HMC 1: ian.clemente@hmc.ox.ac.uk</li>	   
+<li class="abottom">KEB 20: polly.rogers@keble.ox.ac.uk</li>	   
+<li class="atop">MGD 13: claudia.havranek@magd.ox.ac.uk</li>	   
+<li class="abottom">HIL 3: victoria.howard@st-hildas.ox.ac.uk</li>	   
+<li class="atop">KEB 31: ruairidh.battleday@keble.ox.ac.uk</li>	   
+<li class="abottom">EXE 7: fredrik.holmgren@exeter.ox.ac.uk</li>	   
+<li class="atop">KEB 10: kieran.hyatt@keble.ox.ac.uk</li>	   
+<li class="abottom">TRI 13: oliver.humphries@trinity.ox.ac.uk</li>	   
+<li class="atop">MGD 2: duncan.graves@magd.ox.ac.uk</li>	   
+<li class="abottom">MAN 13: rebecca.dellar@mansfield.ox.ac.uk</li>	   
+<li class="atop">WRC 28: samuel.ravenscroft@worc.ox.ac.uk</li>	   
+<li class="abottom">HMC 3: wanjiru.ngige@hmc.ox.ac.uk</li>	   
+<li class="atop">WRC 27: christopher.phillips-hart@worc.ox.ac.uk</li>	   
+<li class="abottom">KEB 29: sarah.worsley@keble.ox.ac.uk</li>	   
+<li class="atop">JES 5: matthew.blundell@jesus.ox.ac.uk</li>	   
+<li class="abottom">PMB 29: kayleigh.hubbbard@pmb.ox.ac.uk</li>	   
+<li class="atop">ORL 1: thomas.onslow@oriel.ox.ac.uk</li>	   
+<li class="abottom">Bye - Seed 4</li>	   
+<li class="atop">BNC 9: thomas.wait@bnc.ox.ac.uk</li>	   
+<li class="abottom">MAN 5: robbie.peck@mansfield.ox.ac.uk</li>	   
+<li class="atop">QNS 10: jun.goh@queens.ox.ac.uk</li>	   
+<li class="abottom">ORL 6: alice.correiamorton@oriel.ox.ac.uk</li>	   
+<li class="atop">PMB 26: james.hamel@pmb.ox.ac.uk</li>	   
+<li class="abottom">KEB 18: philip.dorrell@keble.ox.ac.uk</li>	   
+<li class="atop">SEH 2: henry.richardsonbanks@seh.ox.ac.uk</li>	   
+<li class="abottom">CHR 16: georgia.lotter@chch.ox.ac.uk</li>	   
+<li class="atop">EXE 21: nathan.ellis@exeter.ox.ac.uk </li>	   
+<li class="abottom">WAD 11: lia.orlando@wadh.ox.ac.uk</li>	   
+<li class="atop">MAN 2: james.fisher@mansfield.ox.ac.uk</li>	   
+<li class="abottom">WAD 12: adam.roberts@wadh.ox.ac.uk</li>	   
+<li class="atop">BAL M 9: michael.bennett@balliol.ox.ac.uk</li>	   
+<li class="abottom">EXE 24: jakob.dowse@exeter.ox.ac.uk</li>	   
+<li class="atop">NEW 1: jacob.shah@new.ox.ac.uk</li>	   
+<li class="abottom">CAT 11: brandan.rivard@stcatz.ox.ac.uk</li>	   
+<li class="atop">PMB 16: meghan.campbell@pmb.ox.ac.uk</li>	   
+<li class="abottom">OSL 13: holly.harris@seh.ox.ac.uk</li>	   
+<li class="atop">BNC 4: anna.broadley@bnc.ox.ac.uk</li>	   
+<li class="abottom">OSL 11: michael.weeks@new.ox.ac.uk</li>	   
+<li class="atop">EXE 22: ralph.spencer-tucker@exeter.ox.ac.uk</li>	   
+<li class="abottom">TRI 7: conor.kennedy@trinity.ox.ac.uk</li>	   
+<li class="atop">WAD 1: tom.dewilton@wadh.ox.ac.uk</li>	   
+<li class="abottom">TRI 11: nihar.dalmia@mba2012.sbs.oxford.edu</li>	   
+<li class="atop">ORL 17: darren.vanning@oriel.ox.ac.uk</li>	   
+<li class="abottom">OSL 14: rebecca.adamson@wadh.ox.ac.uk</li>	   
+<li class="atop">JES 7: ashleigh.tilley@jesus.ox.ac.uk</li>	   
+<li class="abottom">SJC 3: timothy.ang@sjc.ox.ac.uk</li>	   
+<li class="atop">KEB 9: felix.hamer@keble.ox.ac.uk</li>	   
+<li class="abottom">ORL 7: david.skuse@oriel.ox.ac.uk</li>	   
+<li class="atop">SEH 1: theodore.silkstonecarter@seh.ox.ac.uk</li>	   
+<li class="abottom">SEH 14: abishai.thomas@seh.ox.ac.uk</li>	   
+<li class="atop">MGD 6: james.common@magd.ox.ac.uk</li>	   
+<li class="abottom">HUG 10: bethan.gregory@st-hughs.ox.ac.uk</li>	   
+<li class="atop">NEW 11: harry.jewson@new.ox.ac.uk</li>	   
+<li class="abottom">RPC 3: william.tomsett@regents.ox.ac.uk</li>	   
+<li class="atop">KEB 13: james.hardie@keble.ox.ac.uk</li>	   
+<li class="abottom">KEB 27: joe.jordan@keble.ox.ac.uk</li>	   
+<li class="atop">NEW 2: william.mycroft@new.ox.ac.uk</li>	   
+<li class="abottom">KEB 5: thomas.phillips@keble.ox.ac.uk</li>	   
+<li class="atop">MER 9: katherine.molyneux@merton.ox.ac.uk</li>	   
+<li class="abottom">WRC 16: benedict.graves@worc.ox.ac.uk</li>	   
+<li class="atop">CHR 9: jack.wightman@chch.ox.ac.uk</li>	   
+<li class="abottom">PMB 14: leo.barnes@pmb.ox.ac.uk</li>	   
+<li class="atop">TRI 4: alan.miscampbell@trinity.ox.ac.uk</li>	   
+<li class="abottom">WLF 3: sarah.mckeever@wolfson.ox.ac.uk</li>	   
+<li class="atop">SOM 1: dominic.stanford@some.ox.ac.uk</li>	   
+<li class="abottom">MGD 4: shaan.tehal@magd.ox.ac.uk</li>	   
+<li class="atop">QNS 23: holly.cuthbert@queens.ox.ac.uk</li>	   
+<li class="abottom">CHR 12: alice.tusa@chch.ox.ac.uk</li>	   
+<li class="atop">QNS 13: luca.bertoli-mitchell@queens.ox.ac.uk</li>	   
+<li class="abottom">QNS 5: hugh.handy@queens.ox.ac.uk</li>	   
+<li class="atop">WRC 4: sarah.payne@worc.ox.ac.uk</li>	   
+<li class="abottom">ORL 3: innes.taylor@oriel.ox.ac.uk</li>	   
+<li class="atop">QNS 2: nathan.tongue@queens.ox.ac.uk</li>	   
+<li class="abottom">MAN 6: adrea.piazza@mansfield.ox.ac.uk</li>	   
+<li class="atop">TRI 17: kyran.schmidt@trinity.ox.ac.uk</li>	   
+<li class="abottom">LIN 7: anthony.jones@lincoln.ox.ac.uk</li>	   
+<li class="atop">SEH 5: benjamin.dobson@seh.ox.ac.uk</li>	   
+<li class="abottom">BAL 11: benjamin.marshall@balliol.ox.ac.uk</li>	   
+<li class="atop">NEW 13: Izabela.Karasinska-Stanley@new.ox.ac.uk</li>	   
+<li class="abottom">EXE 11: subhash.kachhwaha@exeter.ox.ac.uk</li>	   
+<li class="atop">TRI 1: jordan.waters@trinity.ox.ac.uk</li>	   
+<li class="abottom">Bye - Seed 5</li>	   
+<li class="atop">OSL 16: edward.lent@keble.ox.ac.uk</li>	   
+<li class="abottom">EXE 15: adam.baxter@exeter.ox.ac.uk</li>	   
+<li class="atop">MER 7: natasha.stotesbury@merton.ox.ac.uk</li>	   
+<li class="abottom">QNS 7: rachel.dobbs@queens.ox.ac.uk</li>	   
+<li class="atop">MAN 7: nastassia.dhanraj@mansfield.ox.ac.uk</li>	   
+<li class="abottom">KEB 19: james.gardener@keble.ox.ac.uk</li>	   
+<li class="atop">STB 2: orme.clarke@stb.ox.ac.uk</li>	   
+<li class="abottom">ORL 8: emily.smith@oriel.ox.ac.uk</li>	   
+<li class="atop">PMB 35: peter.musson@pmb.ox.ac.uk</li>	   
+<li class="abottom">QNS 11: robert.griffiths@queens.ox.ac.uk</li>	   
+<li class="atop">BAL M 2: samuel.harrison@balliol.ox.ac.uk</li>	   
+<li class="abottom">NEW 12: felix.huesken@new.ox.ac.uk</li>	   
+<li class="atop">BNC 13: nicolas.koslover@bnc.ox.ac.uk</li>	   
+<li class="abottom">CHR 19: eleanor.swift@chch.ox.ac.uk</li>	   
+<li class="atop">GTC 1: rodolfo.catena@gtc.ox.ac.uk</li>	   
+<li class="abottom">WRC 9: kirsty.iredale@worc.ox.ac.uk</li>	   
+<li class="atop">MAN 15: matthew.bradbury@mansfield.ox.ac.uk</li>	   
+<li class="abottom">KEB 2: eleanor.edge@keble.ox.ac.uk</li>	   
+<li class="atop">BNC 18: aska.ross@bnc.ox.ac.uk</li>	   
+<li class="abottom">CCC 4: george.berridge@ccc.ox.ac.uk</li>	   
+<li class="atop">CHR 10: christy.reynolds@chch.ox.ac.uk</li>	   
+<li class="abottom">NEW 20: rosie.powelldavies@new.ox.ac.uk</li>	   
+<li class="atop">OSL 1: sameer.ganatra@magd.ox.ac.uk</li>	   
+<li class="abottom">KEB 25: benjamin.haveron@keble.ox.ac.uk</li>	   
+<li class="atop">SPC 11: sarah.fan@spc.ox.ac.uk</li>	   
+<li class="abottom">MER 4: matt.booth@merton.ox.ac.uk</li>	   
+<li class="atop">LIN 8: marco.alessi@lincoln.ox.ac.uk</li>	     
+<li class="abottom">WRC 30: daniel.lowry@worc.ox.ac.uk</li>	   
+<li class="atop">QNS 17: evangeline.atkinson@queens.ox.ac.uk</li>	   
+<li class="abottom">KEB 14: alexander.stefanou@keble.ox.ac.uk</li>	   
+<li class="atop">RPC 1: samuel.hurst@regents.ox.ac.uk</li>	   
+<li class="abottom">WAD 10: anna.bradshaw@wadh.ox.ac.uk</li>	   
+<li class="atop">PMB 18: francisco.quevedocamargo@maths.ox.ac.uk</li>	   
+<li class="abottom">UNI 4: sophie.lucas@univ.ox.ac.uk</li>	   
+<li class="atop">MGD 16: max.long@magd.ox.ac.uk</li>	   
+<li class="abottom">CHR 17: oliver.schofield@chch.ox.ac.uk</li>	   
+<li class="atop">CAT 14: ben.trigg@stcatz.ox.ac.uk</li>	   
+<li class="abottom">PMB 8: emily.lindsay@pmb.ox.ac.uk</li>	   
+<li class="atop">CHR 2: charles.bridge@chch.ox.ac.uk</li>	   
+<li class="abottom">LIN 3: kitty.oneill@lincoln.ox.ac.uk</li>	   
+<li class="atop">WRC 21: ella.harley@worc.ox.ac.uk</li>	   
+<li class="abottom">KEB 8: matthew.gompels@keble.ox.ac.uk</li>	   
+<li class="atop">BNC 2: joshua.laban@bnc.ox.ac.uk</li>	   
+<li class="abottom">SJC 10: flora.sheldon@sjc.ox.ac.uk</li>	   
+<li class="atop">BAL 10: rachel.harpole@balliol.ox.ac.uk</li>	   
+<li class="abottom">CAT 10: shan.chang@stcatz.ox.ac.uk</li>	   
+<li class="atop">CCC 1: chloe.farrar@ccc.ox.ac.uk</li>	   
+<li class="abottom">NEW 17: paul.wilmore@new.ox.ac.uk</li>	   
+<li class="atop">QNS 4: jonathan.lindfield@queens.ox.ac.uk</li>	   
+<li class="abottom">CHR 6: abigail.schofield@chch.ox.ac.uk</li>	   
+<li class="atop">KEB 28: talfan.evans@keble.ox.ac.uk</li>	   
+<li class="abottom">BNC 12: danai.kyriakopoulou@bnc.ox.ac.uk</li>	   
+<li class="atop">STB 3: sanesh.mistry@stb.ox.ac.uk</li>	   
+<li class="abottom">CAT 15: alice.angliss@stcatz.ox.ac.uk</li>	   
+<li class="atop">HMC 2: wladimir.nikoluk@hmc.ox.ac.uk</li>	   
+<li class="abottom">NEW 15: joel.mann@new.ox.ac.uk</li>	   
+<li class="atop">PMB 19: richard.yates@pmb.ox.ac.uk</li>	   
+<li class="abottom">EXE 20: catherine.gillespie@exeter.ox.ac.uk</li>	   
+<li class="atop">MAN 3: matilda.slight@mansfield.ox.ac.uk</li>	   
+<li class="abottom">KEB 11: barbara.bell@keble.ox.ac.uk</li>	   
+<li class="atop">QNS 21: sophie.collins@queens.ox.ac.uk</li>	   
+<li class="abottom">CHR 3: sabian.chauhan@chch.ox.ac.uk</li>	   
+<li class="atop">MAN 1: samuel.firman@mansfield.ox.ac.uk</li>	   
+<li class="abottom">Bye - Seed 2</li>	   
+<li class="atop">HUG 6: nicola.milburn@st-hughs.ox.ac.uk</li>	   
+<li class="abottom">PMB 12: cian.wade@pmb.ox.ac.uk</li>	   
+<li class="atop">JES 4: andrew.lindsay@jesus.ox.ac.uk</li>	   
+<li class="abottom">OSL 7: james.whittington@spc.ox.ac.uk</li>	   
+<li class="atop">SOM 7: michael.davies@some.ox.ac.uk</li>	   
+<li class="abottom">KEB 17: thomas.last@keble.ox.ac.uk</li>	   
+<li class="atop">HRT 2: rajkiran.barhey@hertford.ox.ac.uk</li>	   
+<li class="abottom">KEB 32: eleanor.jaskowska@keble.ox.ac.uk</li>	   
+<li class="atop">WAD 9: alistair.johnson@wadh.ox.ac.uk</li>	   
+<li class="abottom">BAL M 4: stephen.gaw@balliol.ox.ac.uk</li>	   
+<li class="atop">UNI 2: james.morrison@univ.ox.ac.uk
+</li>	   
+<li class="abottom">MGD 18: helen.long@magd.ox.ac.uk</li>	   
+<li class="atop">TRI 18: constance.thurlow@trinity.ox.ac.uk</li>	   
+<li class="abottom">KEB 24: cornelius.christian@keble.ox.ac.uk</li>	   
+<li class="atop">ANN 1: patrick.stockwell@st-annes.ox.ac.uk</li>	   
+<li class="abottom">MGD 12: jasmine.ramsaygray@magd.ox.ac.uk</li>	   
+<li class="atop">PMB 24: rebecca.henshaw@pmb.ox.ac.uk</li>	   
+<li class="abottom">KEB 7: james.marchant@keble.ox.ac.uk</li>	   
+<li class="atop">WAD 14: hannah.smith@wadh.ox.ac.uk </li>	   
+<li class="abottom">OSL 4: arvind.singhal@bnc.ox.ac.uk</li>	   
+<li class="atop">NEW 16: danielle.ellenby@new.ox.ac.uk</li>	   
+<li class="abottom">QNS 8: toby.webster@queens.ox.ac.uk</li>	   
+<li class="atop">CMP 1: john.coverdale@campion.ox.ac.uk</li>	   
+<li class="abottom">ORL 19: benjamin.symington@oriel.ox.ac.uk</li>	   
+<li class="atop">MGD 9: albert.wood@magd.ox.ac.uk</li>	   
+<li class="abottom">CHR 7: lawrence.houldsworth@chch.ox.ac.uk</li>	   
+<li class="atop">WRC 13: patrick.scott@worc.ox.ac.uk</li>	   
+<li class="abottom">EXE 3: thomas.coy@exeter.ox.ac.uk</li>	   
+<li class="atop">KEB 22: owen.beckett@keble.ox.ac.uk</li>	   
+<li class="abottom">EXE 19: sian.davies@exeter.ox.ac.uk</li>	   
+<li class="atop">LIN 1: robert.herrod@lincoln.ox.ac.uk</li>	   
+<li class="abottom">WAD 8: charlotte.goodman@wadh.ox.ac.uk</li>	   
+<li class="atop">ORL 14: elizabeth.duncan@oriel.ox.ac.uk</li>	   
+<li class="abottom">ORL 5: nika.jones@oriel.ox.ac.uk</li>	   
+<li class="atop">HMC 4: jessica.wright@hmc.ox.ac.uk</li>	   
+<li class="abottom">HUG 11: luis.glaeser@st-hughs.ox.ac.uk </li>	   
+<li class="atop">QNS 20: emily.giles@queens.ox.ac.uk</li>	   
+<li class="abottom">BNC 8: sarah.abdoo@bnc.ox.ac.uk</li>	   
+<li class="atop">OSL 2: felicity.devere@wadh.ox.ac.uk</li>	   
+<li class="abottom">SOM 5: timothy.williams@some.ox.ac.uk</li>	   
+<li class="atop">SOM 4: amelia.hamer@some.ox.ac.uk</li>	   
+<li class="abottom">TRI 23: benjamin.morrell@trinity.ox.ac.uk</li>	   
+<li class="atop">SPC 12: martin.leggett@spc.ox.ac.uk</li>	   
+<li class="abottom">SEH 7: thomas.archer@seh.ox.ac.uk</li>	   
+<li class="atop">SPC 5: louise.burn@spc.ox.ac.uk</li>	   
+<li class="abottom">QNS 6: taylor.knight@queens.ox.ac.uk</li>	   
+<li class="atop">PMB 1: arthur.knaggs@pmb.ox.ac.uk</li>	   
+<li class="abottom">NEW 18: emma.parkin@new.ox.ac.uk</li>	   
+<li class="atop">WRC 24: miranda.elvidge@worc.ox.ac.uk</li>	   
+<li class="abottom">EXE 17: john.ryan@exeter.ox.ac.uk</li>	   
+<li class="atop">BNC 6: maria.fleischer@bnc.ox.ac.uk</li>	   
+<li class="abottom">NEW 10: jessica.bone@new.ox.ac.uk</li>	   
+<li class="atop">WRC 20: lewis.morgan@worc.ox.ac.uk</li>	   
+<li class="abottom">HIL 5: james.aylward@st-hildas.ox.ac.uk</li>	   
+<li class="atop">JES 2: sarah.coombes@jesus.ox.ac.uk</li>	   
+<li class="abottom">OSL 9: benjamin.stewart@merton.ox.ac.uk</li>	   
+<li class="atop">CHR 14: zoe.coopersutton@chch.ox.ac.uk</li>	   
+<li class="abottom">HRT 11: miranda.essex@hertford.ox.ac.uk</li>	   
+<li class="atop">MER 6: ikhuemose.ikhena@merton.ox.ac.uk</li>	   
+<li class="abottom">TRI 19: helen.owen@trinity.ox.ac.uk</li>	   
+<li class="atop">TRI 22: erin.dexter@trinity.ox.ac.uk</li>	   
+<li class="abottom">SOM 3: thomas.smith@some.ox.ac.uk</li>	   
+<li class="atop">STB 1: james.charteris-black@stb.ox.ac.uk</li>	   
+<li class="abottom">Bye - Seed 7</li>	   
+<li class="atop">MGD 17: greg.moreton-smith@magd.ox.ac.uk</li>	   
+<li class="abottom">WRC 31: dennis.wang@worc.ox.ac.uk</li>	   
+<li class="atop">JES 6: james.walker@jesus.ox.ac.uk</li>	   
+<li class="abottom">TRI 16: georgia.watson@trinity.ox.ac.uk</li>	   
+<li class="atop">BNC 15: caroline.greenfield@bnc.ox.ac.uk</li>	   
+<li class="abottom">PMB 4: george.brighten@pmb.ox.ac.uk</li>	   
+<li class="atop">SOM 2: michael.brett@some.ox.ac.uk</li>	   
+<li class="abottom">CAT 7: poppy.simmonds@stcatz.ox.ac.uk</li>	   
+<li class="atop">WRC 29: eileen.coughlan@worc.ox.ac.uk</li>	   
+<li class="abottom">SPC 9: caitlin.mcardle@spc.ox.ac.uk</li>	   
+<li class="atop">TRI 2: joseph.robinson@trinity.ox.ac.uk</li>	   
+<li class="abottom">MAN 16: sarab.sethi@mansfield.ox.ac.uk</li>	   
+<li class="atop">MAN 9: daniel.shipley@mansfield.ox.ac.uk</li>	   
+<li class="abottom">SOM 6: daniel.yon@some.ox.ac.uk</li>	   
+<li class="atop">HRT 1: sarah.mckinnon@hertford.ox.ac.uk</li>	   
+<li class="abottom">QNS 3: ashley.francis-roy@queens.ox.ac.uk</li>	   
+<li class="atop">BNC 19: max.smeets@bnc.ox.ac.uk</li>	   
+<li class="abottom">EXE 4: rebecca.musgrove@exeter.ox.ac.uk</li>	   
+<li class="atop">TRI 6: adam.carter@trinity.ox.ac.uk</li>	   
+<li class="abottom">BAL M 6: spencerheijnen@gmail.com</li>	   
+<li class="atop">HRT 3: alexander.monk@hertford.ox.ac.uk</li>	   
+<li class="abottom">MGD 19: samuel.thompson@magd.ox.ac.uk</li>	   
+<li class="atop">WRC 1: daniel.willoughby@worc.ox.ac.uk</li>	   
+<li class="abottom">CHR 18: anna.hughes@chch.ox.ac.uk</li>	   
+<li class="atop">CHR 13: charles.malton@chch.ox.ac.uk</li>	   
+<li class="abottom">HUG 3: william.golightly@st-hughs.ox.ac.uk</li>	   
+<li class="atop">MGD 7: jack.trigger@magd.ox.ac.uk</li>	   
+<li class="abottom">KEB 34: william.mason@keble.ox.ac.uk</li>	   
+<li class="atop">WAD 7: geetanjali.normandale@wadh.ox.ac.uk</li>	   
+<li class="abottom">MGD 14: jessica.whitmore@magd.ox.ac.uk</li>	   
+<li class="atop">CHR 1: rowan.callinan@chch.ox.ac.uk</li>	   
+<li class="abottom">ORL 13: jeremy.libre@oriel.ox.ac.uk</li>	   
+<li class="atop">SJC 9: maxwell.ramsay@sjc.ox.ac.uk</li>	   
+<li class="abottom">TRI 24: iman.ahmedani@trinity.ox.ac.uk</li>	   
+<li class="atop">MER 3: mark.vanloon@merton.ox.ac.uk</li>	   
+<li class="abottom">CCC 3: alastair.marsh@ccc.ox.ac.uk</li>	   
+<li class="atop">ORL 18: ianthe.greenwood@oriel.ox.ac.uk</li>	   
+<li class="abottom">HRT 8: amelia.green@hertford.ox.ac.uk</li>	   
+<li class="atop">ORL 2: max.lau@oriel.ox.ac.uk</li>	   
+<li class="abottom">BNC 7: jack.l.carlson@gmail.com</li>	   
+<li class="atop">MGD 10: alasdair.griffett@magd.ox.ac.uk</li>	   
+<li class="abottom">HRT 9: evangeline.howorth@hertford.ox.ac.uk</li>	   
+<li class="atop">HIL 2: harry.browne@st-hildas.ox.ac.uk</li>	   
+<li class="abottom">TRI 14: daniela.piper-vegh@trinity.ox.ac.uk</li>	   
+<li class="atop">HUG 9: charlotte.hempstead@st-hughs.ox.ac.uk</li>	   
+<li class="abottom">CAT 12: shuesken@college.harvard.edu</li>	   
+<li class="atop">LMH 1: david.ormrodmorley@lmh.ox.ac.uk</li>	   
+<li class="abottom">QNS 14: andrew.russell@queens.ox.ac.uk</li>	   
+<li class="atop">SEH 10: henry.wilkinson@seh.ox.ac.uk</li>	   
+<li class="abottom">HRT 4: filippa.ronquist@hertford.ox.ac.uk</li>	   
+<li class="atop">TRI 5: elinor.pennicott@trinity.ox.ac.uk</li>	   
+<li class="abottom">ORL 4: luke.tullo@oriel.ox.ac.uk</li>	   
+<li class="atop">CAT 3: poppy.lambert@stcatz.ox.ac.uk</li>	   
+<li class="abottom">HUG 8: venkat.kondragunta@st-hughs.ox.ac.uk</li>	   
+<li class="atop">ANN 2: isabelle.gerretsen@st-annes.ox.ac.uk</li>	   
+<li class="abottom">QNS 9: michelle.van@queens.ox.ac.uk</li>	   
+<li class="atop">OSL 3: katie.myint@jesus.ox.ac.uk</li>	   
+<li class="abottom">NEW 14: katherine.nicholls@new.ox.ac.uk</li>	   
+<li class="atop">HRT 6: francis.martin@hertford.ox.ac.uk</li>	   
+<li class="abottom">TRI 10: jessica.small@trinity.ox.ac.uk</li>	   
+<li class="atop">KEB 21: emilie.brignall@keble.ox.ac.uk</li>	   
+<li class="abottom">WRC 34: emily.firmston@worc.ox.ac.uk</li>	   
+<li class="atop">BNC 1: james.lindsay@bnc.ox.ac.uk</li>	   
+<li class="abottom">Bye - Seed 3</li>	   
+<li class="atop">CCC 8: david.bell@ccc.ox.ac.uk</li>	   
+<li class="abottom">SPC 14: oscar.reid@spc.ox.ac.uk</li>	   
+<li class="atop">NEW 21: nicholas.demulder@new.ox.ac.uk</li>	   
+<li class="abottom">CAT 13: nicole.evans@stcatz.ox.ac.uk</li>	   
+<li class="atop">SEH 6: taariq.ismail@seh.ox.ac.uk</li>	   
+<li class="abottom">WRC 11: emily.frost@worc.ox.ac.uk</li>	   
+<li class="atop">RPC 2: alexander.figurski@regents.ox.ac.uk</li>	   
+<li class="abottom">WRC 5: elizabeth.thompson@worc.ox.ac.uk</li>	   
+<li class="atop">BNC 10: thomas.volker@bnc.ox.ac.uk</li>	   
+<li class="abottom">KEB 15: bethan.poole@keble.ox.ac.uk</li>	   
+<li class="atop">WLF 2: matthew.naiman@wolfson.ox.ac.uk</li>	   
+<li class="abottom">PMB 33: marco.mancuso-marcello@pmb.ox.ac.uk</li>	   
+<li class="atop">MAN 10: thomas.bates@mansfield.ox.ac.uk</li>	   
+<li class="abottom">ORL 9: joseph.evans@oriel.ox.ac.uk</li>	   
+<li class="atop">JES 1: toby.mather@jesus.ox.ac.uk</li>	   
+<li class="abottom">BNC 5: louise.meredith@bnc.ox.ac.uk</li>	   
+<li class="atop">QNS 22: james.lam@queens.ox.ac.uk</li>	   
+<li class="abottom">HRT 12: amber.westerholm-smyth@hertford.ox.ac.uk </li>	   
+<li class="atop">PMB 28: theodore.wye@pmb.ox.ac.uk </li>	   
+<li class="abottom">WLF 4: sasja.christensen@wolfson.ox.ac.uk</li>	   
+<li class="atop">ORL 15: eleanor.jones@oriel.ox.ac.uk</li>	   
+<li class="abottom">PMB 20: safiah.chowdhury@pmb.ox.ac.uk</li>	   
+<li class="atop">HUG 1: michael.holloway@st-hughs.ox.ac.uk</li>	   
+<li class="abottom">MAN 11: franziska.kirschner@mansfield.ox.ac.uk</li>	   
+<li class="atop">NEW 7: erika.lam@new.ox.ac.uk</li>	   
+<li class="abottom">MAN 14: pippa.reid@mansfield.ox.ac.uk</li>	   
+<li class="atop">PMB 15: robin.bast@pmb.ox.ac.uk</li>	   
+<li class="abottom">OSL 15: alexandra.barry@new.ox.ac.uk</li>	   
+<li class="atop">JES 3: joshua.berkley@jesus.ox.ac.uk</li>	   
+<li class="abottom">PMB 34: annie.smith@pmb.ox.ac.uk </li>	   
+<li class="atop">CAT 1: scott.tully@stcatz.ox.ac.uk</li>	   
+<li class="abottom">MGD 5: kabir.bali@magd.ox.ac.uk</li>	   
+<li class="atop">SJC 6: rosa.cheesman@sjc.ox.ac.uk</li>	   
+<li class="abottom">BAL M 3: john.jordan@balliol.ox.ac.uk</li>	   
+<li class="atop">KEB 4: helena.copely@keble.ox.ac.uk</li>	   
+<li class="abottom">PMB 10: andrew.humphrey@pmb.ox.ac.uk</li>	   
+<li class="atop">UNI 8: abigail.reeves@univ.ox.ac.uk</li>	   
+<li class="abottom">WRC 22: robert.heywood@worc.ox.ac.uk</li>	   
+<li class="atop">LMH 2: william.bolton@lmh.ox.ac.uk</li>	   
+<li class="abottom">WRC 25: hester.burn@worc.ox.ac.uk</li>	   
+<li class="atop">EXE 5: eve.dimery@exeter.ox.ac.uk</li>	   
+<li class="abottom">KEB 12: emma.alexander@keble.ox.ac.uk</li>	   
+<li class="atop">MGD 15: timothy.lintern@magd.ox.ac.uk</li>	   
+<li class="abottom">CHR 15: theo.oulton@chch.ox.ac.uk</li>	   
+<li class="atop">CCC 6: william.glover@ccc.ox.ac.uk</li>	   
+<li class="abottom">EXE 10: abigail.adams@exeter.ox.ac.uk</li>	   
+<li class="atop">STX 1: robert.fink@stx.ox.ac.uk</li>	   
+<li class="abottom">BAL 5: isaac.rose@balliol.ox.ac.uk</li>	   
+<li class="atop">ORL 10: hugh.acland@oriel.ox.ac.uk</li>	   
+<li class="abottom">WRC 10: julius.ossenberg-engels@worc.ox.ac.uk</li>	   
+<li class="atop">LIN 4: raphael.torrance@lincoln.ox.ac.uk</li>	   
+<li class="abottom">ORL 12: dylan.milner-stopps@oriel.ox.ac.uk</li>	   
+<li class="atop">HRT 5: justin.hubbard@hertford.ox.ac.uk</li>	   
+<li class="abottom">MGD 21: abigail.enlander@magd.ox.ac.uk </li>	   
+<li class="atop">CCC 2: ian.headley@ccc.ox.ac.uk</li>	   
+<li class="abottom">CCC 10: jgillespie175@gmail.com</li>	   
+<li class="atop">BAL M 7: shamim.gammage@balliol.ox.ac.uk</li>	   
+<li class="abottom">WRC 7: nicholas.williams@worc.ox.ac.uk</li>	   
+<li class="atop">WRC 32: adam.speake@worc.ox.ac.uk</li>	   
+<li class="abottom">NEW 9: steven.donlon@new.ox.ac.uk</li>	   
+<li class="atop">SEH 3: freya.tomley@seh.ox.ac.uk</li>	   
+<li class="abottom">JES 8: dafydd.roberts-harry@jesus.ox.ac.uk</li>	   
+<li class="atop">QNS 1: yuhao.zhang@queens.ox.ac.uk</li>	   
+<li class="abottom">Bye - Seed 6</li>	   
+<li class="atop">QNS 15: rachel.hanley@queens.ox.ac.uk</li>	   
+<li class="abottom">BAL M 10: brshephe@gmail.com</li>	   
+<li class="atop">WAD 4: alistair.farley@wadh.ox.ac.uk</li>	   
+<li class="abottom">EXE 18: will.edwards@exeter.ox.ac.uk</li>	   
+<li class="atop">OSL 5: aakash.amlani@gtc.ox.ac.uk</li>	   
+<li class="abottom">ORL 11: ciaran.cassidy@oriel.ox.ac.uk</li>	   
+<li class="atop">SPC 2: richard.hall@spc.ox.ac.uk</li>	   
+<li class="abottom">QNS 12: clarissa.kayser@queens.ox.ac.uk</li>	   
+<li class="atop">BAL M 5: ramtinamin@gmail.com</li>	   
+<li class="abottom">EXE 14: thomas.taylor@exeter.ox.ac.uk</li>	   
+<li class="atop">LIN 2: marion.bettsworth@lincoln.ox.ac.uk</li>	   
+<li class="abottom">SEH 11: samuel.lovell@seh.ox.ac.uk</li>	   
+<li class="atop">NEW 19: alexander.ockenden@new.ox.ac.uk</li>	   
+<li class="abottom">UNI 5: stuart.perrett@univ.ox.ac.uk</li>	   
+<li class="atop">SJC 1: thomas.ough@sjc.ox.ac.uk</li>	   
+<li class="abottom">MAN 4: eleanor.lacey@mansfield.ox.ac.uk</li>	   
+<li class="atop">NEW 6: oliver.bainbridge@new.ox.ac.uk</li>	   
+<li class="abottom">PMB 9: theo.taylor@pmb.ox.ac.uk</li>	   
+<li class="atop">CHR 5: thomas.fetherstonhaugh@chch.ox.ac.uk</li>	   
+<li class="abottom">PMB 27: pravina.rudra@pmb.ox.ac.uk</li>	   
+<li class="atop">NEW 8: duncan.heagan@new.ox.ac.uk</li>	   
+<li class="abottom">WRC 26: alexander.hunt@worc.ox.ac.uk</li>	   
+<li class="atop">HIL 1: ben.reavley@st-hildas.ox.ac.uk</li>	   
+<li class="abottom">TRI 12: alex.shavick@trinity.ox.ac.uk</li>	   
+<li class="atop">PMB 21: rene.niehus@pmb.ox.ac.uk</li>	   
+<li class="abottom">MGD 3: meriwether.beckwith@magd.ox.ac.uk</li>	   
+<li class="atop">MGD 20: josephine.bentley@magd.ox.ac.uk </li>	   
+<li class="abottom">LIN 9: daniel.sperrin@lincoln.ox.ac.uk</li>	   
+<li class="atop">OSL 12: amy.zheng@gtc.ox.ac.uk</li>	   
+<li class="abottom">SJC 8: niloy.biswas@sjc.ox.ac.uk </li>	   
+<li class="atop">SPC 1: oliver.bristowe@spc.ox.ac.uk</li>	   
+<li class="abottom">PMB 7: nicholas.koeniger@pmb.ox.ac.uk</li>	   
+<li class="atop">PMB 5: daniel.pennington@pmb.ox.ac.uk</li>	   
+<li class="abottom">NEW 4: robert.hunt46@gmail.com</li>	   
+<li class="atop">WRC 3: william.gewanter@worc.ox.ac.uk</li>	   
+<li class="abottom">WAD 13: bijan.rafraf@wadh.ox.ac.uk</li>	   
+<li class="atop">WRC 15: isaac.goodwin@worc.ox.ac.uk</li>	   
+<li class="abottom">BNC 14: ihsaan.faisal@bnc.ox.ac.uk</li>	   
+<li class="atop">MER 2: luke.hughes@merton.ox.ac.uk</li>	   
+<li class="abottom">SJC 5: christopher.burrows@sjc.ox.ac.uk</li>	   
+<li class="atop">CCC 7: bethany.kingston@ccc.ox.ac.uk</li>	   
+<li class="abottom">CAT 9: peter.mckenna@stcatz.ox.ac.uk</li>	   
+<li class="atop">KEL 2: michaela.peykovska@anthro.ox.ac.uk</li>	   
+<li class="abottom">ORL 20: cara.cullen@oriel.ox.ac.uk</li>	   
+<li class="atop">HRT 10: erin.goldfinch@hertford.ox.ac.uk</li>	   
+<li class="abottom">QNS 16: tristram.young@queens.ox.ac.uk</li>	   
+<li class="atop">KEL 1: michaela.peykovska@anthro.ox.ac.uk</li>	   
+<li class="abottom">CHR 20: rosalind.brody@chch.ox.ac.uk</li>	   
+<li class="atop">WRC 19: duncan.webb@worc.ox.ac.uk</li>	   
+<li class="abottom">WAD 5: joshua.bappoo@wadh.ox.ac.uk</li>	   
+<li class="atop">CAT 5: james.windmill@stcatz.ox.ac.uk</li>	   
+<li class="abottom">WRC 17: jim.fouracre@plants.ox.ac.uk</li>	   
+<li class="atop">BNC 17: harry.allport@bnc.ox.ac.uk</li>	   
+<li class="abottom">KEB 16: thomas.vipond@keble.ox.ac.uk</li>	   
+<li class="atop">BAL 2: alistair.teeney@balliol.ox.ac.uk</li>	   
+<li class="abottom">PMB 3: joseph.russell@pmb.ox.ac.uk</li>	   
+<li class="atop">PMB 32: thomas.outram@pmb.ox.ac.uk</li>	   
+<li class="abottom">KEB 30: hannah.gladman@keble.ox.ac.uk</li>	   
+<li class="atop">SPC 6: tariq.yasin@spc.ox.ac.uk</li>	   
+<li class="abottom">OSL 6: martin.ince@st-hughs.ox.ac.uk</li>	   
+<li class="atop">TRI 8: emma.walshe@trinity.ox.ac.uk</li>	   
+<li class="abottom">BAL M 8: julian.ensbey@balliol.ox.ac.uk</li>	 
+	 
+
+
+	
+</ul>
+
+<ul class="dtable"><li class="btitle"> Round 2 </li>
+
+ 
+ 
+ 
+ 
+ 
+<li class="btop">KEB 1</li>	   
+<li class="bbottom">PMB 6</li>	   
+<li class="btop">LIN 6</li>	   
+<li class="bbottom">TRI 21</li>	   
+<li class="btop">WRC 2</li>	   
+<li class="bbottom">LIN 5</li>	   
+<li class="btop">HUG 2</li>	   
+<li class="bbottom">PMB 31</li>	   
+<li class="btop">WLF 1</li>	   
+<li class="bbottom">KEB 23</li>	   
+<li class="btop">HUG 5</li>	   
+<li class="bbottom">EXE 9</li>	   
+<li class="btop">UNI 1</li>	   
+<li class="bbottom">WAD 6</li>	   
+<li class="btop">KEB 33</li>	   
+<li class="bbottom">UNI 3</li>	   
+<li class="btop">BAL 1</li>	   
+<li class="bbottom">BAL 3</li>	   
+<li class="btop">MGD 11</li>	   
+<li class="bbottom">PMB 37*</li>	   
+<li class="btop">PMB 25</li>	   
+<li class="bbottom">SEH 8</li>	   
+<li class="btop">SJC 4</li>	   
+<li class="bbottom">TRI 3</li>	   
+<li class="btop">MER 1</li>	   
+<li class="bbottom">WRC 14</li>	   
+<li class="btop">BNC 16</li>	   
+<li class="bbottom">WRC 12</li>	   
+<li class="btop">EXE 2</li>	   
+<li class="bbottom">SEH 9</li>	   
+<li class="btop">TRI 9</li>	   
+<li class="bbottom">MAN 8</li>	   
+<li class="btop">MGD 1</li>	   
+<li class="bbottom">BAL 4</li>	   
+<li class="btop">CHR 8</li>	   
+<li class="bbottom">SJC 7</li>	   
+<li class="btop">PMB 2</li>	   
+<li class="bbottom">EXE 6</li>	   
+<li class="btop">QNS 19</li>	   
+<li class="bbottom">BAL 9</li>	   
+<li class="btop">EXE 1</li>	   
+<li class="bbottom">KEB 6</li>	   
+<li class="btop">ORL 16</li>	   
+<li class="bbottom">WRC 8</li>	   
+<li class="btop">BAL M1</li>	   
+<li class="bbottom">MER 5</li>	   
+<li class="btop">SPC 3</li>	   
+<li class="bbottom">BAL 7</li>	   
+<li class="btop">LMH M1</li>	   
+<li class="bbottom">EXE 23</li>	   
+<li class="btop">BNC 3</li>	   
+<li class="bbottom">CAT 6</li>	   
+<li class="btop">WAD 2</li>	   
+<li class="bbottom">KEB 26</li>	   
+<li class="btop">GTC 2</li>	   
+<li class="bbottom">PMB 13</li>	   
+<li class="btop">HMC 1</li>	   
+<li class="bbottom">MGD 13</li>	   
+<li class="btop">KEB 31</li>	   
+<li class="bbottom">KEB 10</li>	   
+<li class="btop">MGD 2</li>	   
+<li class="bbottom">HMC 3</li>	   
+<li class="btop">WRC 27</li>	   
+<li class="bbottom">PMB 29</li>	   
+<li class="btop">ORL 1</li>	   
+<li class="bbottom">MAN 5</li>	   
+<li class="btop">QNS 10</li>	   
+<li class="bbottom">KEB 18</li>	   
+<li class="btop">CHR 16</li>	   
+<li class="bbottom">WAD 11</li>	   
+<li class="btop">WAD 12</li>	   
+<li class="bbottom">BAL M9</li>	   
+<li class="btop">NEW 1</li>	   
+<li class="bbottom">PMB 16</li>	   
+<li class="btop">OSL 11</li>	   
+<li class="bbottom">TRI 7</li>	   
+<li class="btop">TRI 11</li>	   
+<li class="bbottom">OSL 17</li>	   
+<li class="btop">JES 7</li>	   
+<li class="bbottom">KEB 9</li>	   
+<li class="btop">SEH 1</li>	   
+<li class="bbottom">MGD 6</li>	   
+<li class="btop">RPC 3</li>	   
+<li class="bbottom">KEB 27</li>	   
+<li class="btop">NEW 2</li>	   
+<li class="bbottom">WRC 16</li>	   
+<li class="btop">CHR 9</li>	   
+<li class="bbottom">TRI 4</li>	   
+<li class="btop">SOM 1</li>	   
+<li class="bbottom">GTC 3*</li>	   
+<li class="btop">BAL 13*</li>	   
+<li class="bbottom">WRC 4</li>	   
+<li class="btop">QNS 2</li>	   
+<li class="bbottom">TRI 17</li>	   
+<li class="btop">SEH 5</li>	   
+<li class="bbottom">EXE 11</li>	   
+<li class="btop">TRI 1</li>	   
+<li class="bbottom">OSL 16</li>	   
+<li class="btop">QNS 7</li>	   
+<li class="bbottom">LMH 3*</li>	   
+<li class="btop">ORL 8</li>	   
+<li class="bbottom">HUG 13*</li>	   
+<li class="btop">NEW 12</li>	   
+<li class="bbottom">CHR 19</li>	   
+<li class="btop">GTC 1</li>	   
+<li class="bbottom">PMB 36*</li>	   
+<li class="btop">CCC 4</li>	   
+<li class="bbottom">HUG M1*</li>	   
+<li class="btop">OSL 1</li>	   
+<li class="bbottom">MER 4</li>	   
+<li class="btop">LIN 8</li>	   
+<li class="bbottom">KEB 14</li>	   
+<li class="btop">RPC 1</li>	   
+<li class="bbottom">PMB 18</li>	   
+<li class="btop">CHR 17</li>	   
+<li class="bbottom">PMB 8</li>	   
+<li class="btop">CHR 2</li>	   
+<li class="bbottom">KEB 8</li>	   
+<li class="btop">BNC 2</li>	   
+<li class="bbottom">EXE 25*</li>	   
+<li class="btop">NEW 17</li>	   
+<li class="bbottom">QNS 4</li>	   
+<li class="btop">BNC 12</li>	   
+<li class="bbottom">CAT 15</li>	   
+<li class="btop">HMC 2</li>	   
+<li class="bbottom">BNC 20*</li>	   
+<li class="btop">KEB 11</li>	   
+<li class="bbottom">QNS 21</li>	   
+<li class="btop">MAN 1</li>	   
+<li class="bbottom">HUG 6</li>	   
+<li class="btop">JES 4</li>	   
+<li class="bbottom">KEB 17</li>	   
+<li class="btop">KEB 32</li>	   
+<li class="bbottom">WAD 9</li>	   
+<li class="btop">UNI 2</li>	   
+<li class="bbottom">KEB 24</li>	   
+<li class="btop">ANN 1</li>	   
+<li class="bbottom">KEB 7</li>	   
+<li class="btop">OSL 4</li>	   
+<li class="bbottom">NEW 16</li>	   
+<li class="btop">ORL 19</li>	   
+<li class="bbottom">CHR 7</li>	   
+<li class="btop">WRC 13</li>	   
+<li class="bbottom">EXE 19</li>	   
+<li class="btop">WAD 8</li>	   
+<li class="bbottom">ORL 14</li>	   
+<li class="btop">HMC 4</li>	   
+<li class="bbottom">QNS 20</li>	   
+<li class="btop">SOM 5</li>	   
+<li class="bbottom">SOM 4</li>	   
+<li class="btop">SEH 7</li>	   
+<li class="bbottom">SPC 5</li>	   
+<li class="btop">PMB 1</li>	   
+<li class="bbottom">WRC 24</li>	   
+<li class="btop">BNC 6</li>	   
+<li class="bbottom">WRC 20</li>	   
+<li class="btop">OSL 9</li>	   
+<li class="bbottom">HRT 11</li>	   
+<li class="btop">MER 6</li>	   
+<li class="bbottom">SOM 3</li>	   
+<li class="btop">STB 1</li>	   
+<li class="bbottom">MGD 17</li>	   
+<li class="btop">TRI 16</li>	   
+<li class="bbottom">PMB 4</li>	   
+<li class="btop">SOM 2</li>	   
+<li class="bbottom">WRC 29</li>	   
+<li class="btop">TRI 2</li>	   
+<li class="bbottom">SOM 6</li>	   
+<li class="btop">QNS 3</li>	   
+<li class="bbottom">NEW 23*</li>	   
+<li class="btop">TRI 6</li>	   
+<li class="bbottom">HRT 3</li>	   
+<li class="btop">WRC 1</li>	   
+<li class="bbottom">CHR 13</li>	   
+<li class="btop">KEB 34</li>	   
+<li class="bbottom">WAD 7</li>	   
+<li class="btop">CHR 1</li>	   
+<li class="bbottom">SJC 9</li>	   
+<li class="btop">MER 3</li>	   
+<li class="bbottom">HRT 8</li>	   
+<li class="btop">ORL 2</li>	   
+<li class="bbottom">MGD 10</li>	   
+<li class="btop">HIL 2</li>	   
+<li class="bbottom">CAT 12</li>	   
+<li class="btop">LMH 1</li>	   
+<li class="bbottom">SEH 10</li>	   
+<li class="btop">ORL 4</li>	   
+<li class="bbottom">HUG 8</li>	   
+<li class="btop">NEW M1*</li>	   
+<li class="bbottom">OSL 3</li>	   
+<li class="btop">HRT 6</li>	   
+<li class="bbottom">WRC 34</li>	   
+<li class="btop">BNC 1</li>	   
+<li class="bbottom">LMH 4*</li>	   
+<li class="btop">CAT 13</li>	   
+<li class="bbottom">SEH 6</li>	   
+<li class="btop">RPC 2</li>	   
+<li class="bbottom">KEB 15</li>	   
+<li class="btop">WLF 2</li>	   
+<li class="bbottom">ORL 9</li>	   
+<li class="btop">BNC 5</li>	   
+<li class="bbottom">QNS 22</li>	   
+<li class="btop">WLF 4</li>	   
+<li class="bbottom">PMB 20</li>	   
+<li class="btop">HUG 1</li>	   
+<li class="bbottom">NEW 7</li>	   
+<li class="btop">PMB 15</li>	   
+<li class="bbottom">JES 3</li>	   
+<li class="btop">MGD 5</li>	   
+<li class="bbottom">BAL M3</li>	   
+<li class="btop">PMB 10</li>	   
+<li class="bbottom">WRC 22</li>	   
+<li class="btop">LMH 2</li>	   
+<li class="bbottom">EXE 5</li>	   
+<li class="btop">WRC 35*</li>	   
+<li class="bbottom">CCC 6</li>	   
+<li class="btop">STX 1</li>	   
+<li class="bbottom">ORL 10</li>	   
+<li class="btop">LIN 4</li>	   
+<li class="bbottom">HRT 5</li>	   
+<li class="btop">CCC 10</li>	   
+<li class="bbottom">WRC 7</li>	   
+<li class="btop">NEW 9</li>	   
+<li class="bbottom">JES 8</li>	   
+<li class="btop">QNS 1</li>	   
+<li class="bbottom">BNC 21*</li>	   
+<li class="btop">WAD 4</li>	   
+<li class="bbottom">ORL 11</li>	   
+<li class="btop">SPC 2</li>	   
+<li class="bbottom">EXE 14</li>	   
+<li class="btop">SEH 11</li>	   
+<li class="bbottom">UNI 5</li>	   
+<li class="btop">SJC 1</li>	   
+<li class="bbottom">NEW 6</li>	   
+<li class="btop">CHR 5</li>	   
+<li class="bbottom">WRC 26</li>	   
+<li class="btop">HIL 1</li>	   
+<li class="bbottom">MGD 3</li>	   
+<li class="btop">MGD 20</li>	   
+<li class="bbottom">SJC 8</li>	   
+<li class="btop">PMB 7</li>	   
+<li class="bbottom">NEW 4</li>	   
+<li class="btop">WAD 13</li>	   
+<li class="bbottom">WRC 15</li>	   
+<li class="btop">SJC 5</li>	   
+<li class="bbottom">CAT 9</li>	   
+<li class="btop">KEL 2</li>	   
+<li class="bbottom">HRT 10</li>	   
+<li class="btop">KEL 1</li>	   
+<li class="bbottom">WAD 5</li>	   
+<li class="btop">WRC 17</li>	   
+<li class="bbottom">KEB 16</li>	   
+<li class="btop">PMB 3</li>	   
+<li class="bbottom">PMB 32</li>	   
+<li class="btop">STX 2*</li>	   
+<li class="bbottom">TRI 8</li>	 
+	 
+	 
+
+
+</ul>
+
+<ul class="dtable"><li class="btitle">Round 3</li>
+
+ 
+ 
+<li class="ctop">KEB 1</li>	   
+<li class="cbottom">LIN 6</li>	   
+<li class="ctop">WRC 2</li>	   
+<li class="cbottom">PMB 31</li>	   
+<li class="ctop">WLF 1</li>	   
+<li class="cbottom">HUG 5</li>	   
+<li class="ctop">UNI 1</li>	   
+<li class="cbottom">UNI 3</li>	   
+<li class="ctop">BAL 1</li>	   
+<li class="cbottom">PMB 37*</li>	   
+<li class="ctop">PMB 25</li>	   
+<li class="cbottom">TRI 3</li>	   
+<li class="ctop">MER 1</li>	   
+<li class="cbottom">WRC 12</li>	   
+<li class="ctop">SEH 9</li>	   
+<li class="cbottom">MAN 8</li>	   
+<li class="ctop">MGD 1</li>	   
+<li class="cbottom">SJC 7</li>	   
+<li class="ctop">PMB 2</li>	   
+<li class="cbottom">BAL 9</li>	   
+<li class="ctop">EXE 1</li>	   
+<li class="cbottom">ORL 16</li>	   
+<li class="ctop">BAL M1</li>	   
+<li class="cbottom">BAL 7</li>	   
+<li class="ctop">LMH M1</li>	   
+<li class="cbottom">BNC 3</li>	   
+<li class="ctop">WAD 2</li>	   
+<li class="cbottom">PMB 13</li>	   
+<li class="ctop">HMC 1</li>	   
+<li class="cbottom">KEB 31</li>	   
+<li class="ctop">MGD 2</li>	   
+<li class="cbottom">WRC 27</li>	   
+<li class="ctop">MAN 5</li>	   
+<li class="cbottom">KEB 18</li>	   
+<li class="ctop">CHR 16</li>	   
+<li class="cbottom">BAL M9</li>	   
+<li class="ctop">NEW 1</li>	   
+<li class="cbottom">OSL 11</li>	   
+<li class="ctop">OSL 17</li>	   
+<li class="cbottom">KEB 9</li>	   
+<li class="ctop">SEH 1</li>	   
+<li class="cbottom">KEB 27</li>	   
+<li class="ctop">NEW 2</li>	   
+<li class="cbottom">TRI 4</li>	   
+<li class="ctop">MGD 15*</li>	   
+<li class="cbottom">WRC 4</li>	   
+<li class="ctop">QNS 2</li>	   
+<li class="cbottom">SEH 5</li>	   
+<li class="ctop">TRI 1</li>	   
+<li class="cbottom">QNS 7</li>	   
+<li class="ctop">ORL 8</li>	   
+<li class="cbottom">QNS 23*</li>	   
+<li class="ctop">GTC 1</li>	   
+<li class="cbottom">HUG M1*</li>	   
+<li class="ctop">MER 4</li>	   
+<li class="cbottom">LIN 8</li>	   
+<li class="ctop">RPC 1</li>	   
+<li class="cbottom">CHR 17</li>	   
+<li class="ctop">CHR 2</li>	   
+<li class="cbottom">BNC 2</li>	   
+<li class="ctop">NEW 17</li>	   
+<li class="cbottom">CAT 15</li>	   
+<li class="ctop">HMC 2</li>	   
+<li class="cbottom">KEB 11</li>	   
+<li class="ctop">MAN 1</li>	   
+<li class="cbottom">JES 4</li>	   
+<li class="ctop">KEB 32</li>	   
+<li class="cbottom">UNI 2</li>	   
+<li class="ctop">KEB 7</li>	   
+<li class="cbottom">OSL 4</li>	   
+<li class="ctop">ORL 19</li>	   
+<li class="cbottom">EXE 19</li>	   
+<li class="ctop">ORL 14</li>	   
+<li class="cbottom">HMC 4</li>	   
+<li class="ctop">SOM 4</li>	   
+<li class="cbottom">SPC 5</li>	   
+<li class="ctop">PMB 1</li>	   
+<li class="cbottom">WRC 20</li>	   
+<li class="ctop">HRT 11</li>	   
+<li class="cbottom">SOM 3</li>	   
+<li class="ctop">STB 1</li>	   
+<li class="cbottom">PMB 4</li>	   
+<li class="ctop">SOM 2</li>	   
+<li class="cbottom">TRI 2</li>	   
+<li class="ctop">NEW 23*</li>	   
+<li class="cbottom">TRI 6</li>	   
+<li class="ctop">WRC 1</li>	   
+<li class="cbottom">KEB 34</li>	   
+<li class="ctop">CHR 1</li>	   
+<li class="cbottom">MER 3</li>	   
+<li class="ctop">ORL 2</li>	   
+<li class="cbottom">CAT 12</li>	   
+<li class="ctop">SEH 10</li>	   
+<li class="cbottom">ORL 4</li>	   
+<li class="ctop">NEW M1*</li>	   
+<li class="cbottom">WRC 34</li>	   
+<li class="ctop">BNC 1</li>	   
+<li class="cbottom">SEH 6</li>	   
+<li class="ctop">RPC 2</li>	   
+<li class="cbottom">ORL 9</li>	   
+<li class="ctop">BNC 5</li>	   
+<li class="cbottom">WLF 4</li>	   
+<li class="ctop">HUG 1</li>	   
+<li class="cbottom">PMB 15</li>	   
+<li class="ctop">MGD 5</li>	   
+<li class="cbottom">WRC 22</li>	   
+<li class="ctop">EXE 5</li>	   
+<li class="cbottom">CCC 6</li>	   
+<li class="ctop">STX 1</li>	   
+<li class="cbottom">LIN 4</li>	   
+<li class="ctop">WRC 7</li>	   
+<li class="cbottom">JES 8</li>	   
+<li class="ctop">QNS 1</li>	   
+<li class="cbottom">WAD 4</li>	   
+<li class="ctop">EXE 14</li>	   
+<li class="cbottom">UNI 5</li>	   
+<li class="ctop">NEW 6</li>	   
+<li class="cbottom">WRC 26</li>	   
+<li class="ctop">HIL 1</li>	   
+<li class="cbottom">SJC 8</li>	   
+<li class="ctop">NEW 4</li>	   
+<li class="cbottom">WAD 13</li>	   
+<li class="ctop">SJC 5</li>	   
+<li class="cbottom">KEL 2</li>	   
+<li class="ctop">WAD 5</li>	   
+<li class="cbottom">WRC 17</li>	   
+<li class="ctop">PMB 3</li>	   
+<li class="cbottom">TRI 8</li>	 
+
+	 
+	 
+
+
+</ul>
+
+<ul class="dtable"><li class="btitle">Round 4</li>
+
+ 
+ 
+ 
+<li class="dtop">KEB 1</li>	   
+<li class="dbottom">WRC 2</li>	   
+<li class="dtop">WLF 1</li>	   
+<li class="dbottom">UNI 3</li>	   
+<li class="dtop">PMB 37*</li>	   
+<li class="dbottom">PMB 25</li>	   
+<li class="dtop">MER 1</li>	   
+<li class="dbottom">MAN 8</li>	   
+<li class="dtop">MGD 1</li>	   
+<li class="dbottom">PMB 2</li>	   
+<li class="dtop">ORL 16</li>	   
+<li class="dbottom">BAL M1</li>	   
+<li class="dtop">LMH M1</li>	   
+<li class="dbottom">WAD 2</li>	   
+<li class="dtop">HMC 1</li>	   
+<li class="dbottom">MGD 2</li>	   
+<li class="dtop">KEB 18</li>	   
+<li class="dbottom">BAL M9</li>	   
+<li class="dtop">NEW 1</li>	   
+<li class="dbottom">KEB 9</li>	   
+<li class="dtop">SEH 1</li>	   
+<li class="dbottom">NEW 2</li>	   
+<li class="dtop">WRC 4</li>	   
+<li class="dbottom">QNS 2</li>	   
+<li class="dtop">TRI 1</li>	   
+<li class="dbottom">ORL 8</li>	   
+<li class="dtop">HUG M1*</li>	   
+<li class="dbottom">MER 4</li>	   
+<li class="dtop">RPC 1</li>	   
+<li class="dbottom">CHR 2</li>	   
+<li class="dtop">NEW 17</li>	   
+<li class="dbottom">KEB 11</li>	   
+<li class="dtop">MAN 1</li>	   
+<li class="dbottom">UNI 2</li>	   
+<li class="dtop">OSL 4</li>	   
+<li class="dbottom">ORL 19</li>	   
+<li class="dtop">ORL 14</li>	   
+<li class="dbottom">SOM 4</li>	   
+<li class="dtop">PMB 1</li>	   
+<li class="dbottom">SOM 3</li>	   
+<li class="dtop">STB 1</li>	   
+<li class="dbottom">TRI 2</li>	   
+<li class="dtop">NEW 23*</li>	   
+<li class="dbottom">WRC 1</li>	   
+<li class="dtop">MER 3</li>	   
+<li class="dbottom">ORL 2</li>	   
+<li class="dtop">ORL 4</li>	   
+<li class="dbottom">WRC 34</li>	   
+<li class="dtop">BNC 1</li>	   
+<li class="dbottom">ORL 9</li>	   
+<li class="dtop">BNC 5</li>	   
+<li class="dbottom">PMB 15</li>	   
+<li class="dtop">MGD 5</li>	   
+<li class="dbottom">CCC 6</li>	   
+<li class="dtop">STX 1</li>	   
+<li class="dbottom">JES 8</li>	   
+<li class="dtop">QNS 1</li>	   
+<li class="dbottom">EXE 14</li>	   
+<li class="dtop">WRC 26</li>	   
+<li class="dbottom">HIL 1</li>	   
+<li class="dtop">NEW 4</li>	   
+<li class="dbottom">KEL 2</li>	   
+<li class="dtop">WRC 17</li>	   
+<li class="dbottom">PMB 3</li>	 
+ 
+
+
+</ul>
+
+<ul class="dtable"><li class="btitle">Round 5</li>
+
+ 
+<li class="etop">KEB 1</li>	   
+<li class="ebottom">WLF 1</li>	   
+<li class="etop">PMB 37*</li>	   
+<li class="ebottom">MER 1</li>	   
+<li class="etop">MGD 1</li>	   
+<li class="ebottom">BAL M1</li>	   
+<li class="etop">WAD 2</li>	   
+<li class="ebottom">MGD 2</li>	   
+<li class="etop">KEB 18</li>	   
+<li class="ebottom">KEB 9</li>	   
+<li class="etop">NEW 2</li>	   
+<li class="ebottom">WRC 4</li>	   
+<li class="etop">TRI 1</li>	   
+<li class="ebottom">HUG M1*</li>	   
+<li class="etop">CHR 2</li>	   
+<li class="ebottom">KEB 11</li>	   
+<li class="etop">MAN 1</li>	   
+<li class="ebottom">ORL 19</li>	   
+<li class="etop">SOM 4</li>	   
+<li class="ebottom">PMB 1</li>	   
+<li class="etop">STB 1</li>	   
+<li class="ebottom">WRC 1</li>	   
+<li class="etop">MER 3</li>	   
+<li class="ebottom">ORL 4</li>	   
+<li class="etop">ORL 9</li>	   
+<li class="ebottom">PMB 15</li>	   
+<li class="etop">MGD 5</li>	   
+<li class="ebottom">STX 1</li>	   
+<li class="etop">EXE 14</li>	   
+<li class="ebottom">WRC 26</li>	   
+<li class="etop">NEW 4</li>	   
+<li class="ebottom">PMB 3</li>	 
+
+
+
+</ul>
+
+<ul class="dtable"><li class="btitle">Round 6</li>
+
+ 
+ 
+ 
+<li class="ftop">KEB 1</li>	   
+<li class="fbottom">PMB 37*</li>	   
+<li class="ftop">MGD 1</li>	   
+<li class="fbottom">MGD 2</li>	   
+<li class="ftop">KEB 9</li>	   
+<li class="fbottom">NEW 2</li>	   
+<li class="ftop">HUG M1*</li>	   
+<li class="fbottom">CHR 2</li>	   
+<li class="ftop">MAN 1</li>	   
+<li class="fbottom">PMB 1</li>	   
+<li class="ftop">STB 1</li>	   
+<li class="fbottom">ORL 4</li>	   
+<li class="ftop">ORL 9</li>	   
+<li class="fbottom">MGD 5</li>	   
+<li class="ftop">WRC 26</li>	   
+<li class="fbottom">NEW 4</li>	 
+ 
+
+
+</ul>
+
+<ul class="dtable"><li class="btitle">Round 7</li>
+
+ 
+<li class="gtop">KEB 1</li>	   
+<li class="gbottom">MGD 1</li>	   
+<li class="gtop">NEW 2</li>	   
+<li class="gbottom">CHR 2</li>	   
+<li class="gtop">MAN 1</li>	   
+<li class="gbottom">ORL 4</li>	   
+<li class="gtop">MGD 5</li>	   
+<li class="gbottom">NEW 4</li>	 
+
+
+</ul>
+
+<ul class="dtable"><li class="btitle">Round 8</li>
+
+ 
+<li class="htop">MGD 1</li>	   
+<li class="hbottom">NEW 2</li>	   
+<li class="htop">ORL 4</li>	   
+<li class="hbottom">MGD 5</li>	 
+
+
+</ul>
+
+<ul class="dtable"><li class="btitle">Round 9</li>
+
+<li class="itop">NEW 2</li>
+<li class="ibottom">MGD 5</li>
+
+
+</ul>
+
+
+
+
+
+
+
+</div>
+
+
+
+<p><b>*The following extra teams will play first round matches against each other, with winners being substituted into gaps in the draw (unplayed matches).</b> <!--The draw for the extra entries can be found <a href="ExtraTeamsDraw.xlsx" target="_blank">here</a>.</p> -->
+
+<p>
+
+<table border="0">
+ 
+<tr><td>BAL 12: georgina.woodhouse-hills@balliol.ox.ac.uk </td></tr>	   
+<tr><td>BAL 13: john.clark-maxwell@balliol.ox.ac.uk </td></tr>	   
+ 
+<tr><td>BLF 1: aaron.green@bfriars.ox.ac.uk</td></tr>	   
+<tr><td>BNC 20: edward.imrie@bnc.ox.ac.uk </td></tr>	   
+<tr><td>BNC 21: michael.young@bnc.ox.ac.uk</td></tr>	   
+<tr><td>BNC 22: melissa.thorne@bnc.ox.ac.uk</td></tr>	   
+<tr><td>CAT 16: linda.geaves@stcatz.ox.ac.uk</td></tr>	   
+<tr><td>EXE 25: jeanne.wang@exeter.ox.ac.uk </td></tr>	   
+<tr><td>GTC 3: rahul.kejriwal@gtc.ox.ac.uk</td></tr>	   
+<tr><td>HUG 12: jasmine.husband@st-hughs.ox.ac.uk </td></tr>	   
+<tr><td>HUG 13: diana.hindlefisher@st-hughs.ox.ac.uk</td></tr>	   
+<tr><td>HUG M 1: josh.cowls@st-hughs.ox.ac.uk</td></tr>	   
+<tr><td>HUG M 2: markus.rauch@sbs.ox.ac.uk</td></tr>	   
+<tr><td>JES 9: daniel.judd@jesus.ox.ac.uk</td></tr>	   
+<tr><td>LIN 10: eleanor.rowbottom@lincoln.ox.ac.uk</td></tr>	   
+<tr><td>LMH 3: edward.smith@lmh.ox.ac.uk</td></tr>	   
+<tr><td>LMH 4: paul.bennett@lmh.ox.ac.uk</td></tr>	   
+<tr><td>MGD 15: timothy.lintern@magd.ox.ac.uk</td></tr>	   
+<tr><td>MGD 22: vrinda.bhandari@magd.ox.ac.uk</td></tr>	   
+<tr><td>NEW 22: charles.davies@new.ox.ac.uk</td></tr>	   
+<tr><td>NEW 23: frederick.drapkin@new.ox.ac.uk</td></tr>	   
+<tr><td>NEW 24: johannes.jaeckle@new.ox.ac.uk</td></tr>	   
+<tr><td>NEW 25: stephen.fox@new.ox.ac.uk</td></tr>	   
+<tr><td>NEW 26: sophie.bird@new.ox.ac.uk</td></tr>	   
+<tr><td>NEW 27: james.mannion@new.ox.ac.uk</td></tr>	   
+<tr><td>NEW M 1: helena.beeley@new.ox.ac.uk</td></tr>	   
+<tr><td>PMB 36: niraj.dalmia@mba2012.sbs.oxford.edu</td></tr>	   
+<tr><td>PMB 37: samuel.hill-smith@pmb.ox.ac.uk</td></tr>	   
+<tr><td>QNS 23: holly.cuthbert@queens.ox.ac.uk</td></tr>	   
+<tr><td>QNS 24: sophia.kinally@queens.ox.ac.uk</td></tr>	   
+<tr><td>SEH 15: william.loughney@seh.ox.ac.uk</td></tr>	   
+<tr><td>SJC 11: max.person@sjc.ox.ac.uk</td></tr>	   
+<tr><td>STX 2: rosa.goodman@stx.ox.ac.uk</td></tr>
+<tr><td>WAD 16: matthew.burnett@wadh.ox.ac.uk</td></tr>
+<tr><td>WLF 5: kim.wilkinson@wolfson.ox.ac.uk</td></tr>	   
+<tr><td>WRC 35: timothy.drewett@worc.ox.ac.uk</td></tr>	 
+	 
+</table>
+
+</p>
+
+
+<center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+
+
+    </tr>
+
+
+
+
+
+
+
+  
+  </tbody>
+</table>
+
+
+
+</center>
+
+
+
+<!-- InstanceEnd -->
+</body>
+</html>

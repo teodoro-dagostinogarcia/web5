@@ -167,8 +167,16 @@ body[data-page-type="utility"] .page-grid { grid-template-columns: minmax(0,1fr)
 .year-index a { padding: 10px; text-align: center; }
 .archive-year { margin-top: 48px; padding-top: 8px; border-top: 1px solid var(--line); }
 .archive-year h2 { margin: 20px 0; }
+.archive-year span[id^="year"] { scroll-margin-top: 56px; }
 .archive-year .archive-photo { margin: 20px 0; }
 .archive-related { font-size: 15px; }
+.record-note { max-width: 40ch; margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.sponsor-resource { grid-column: 1 / -1; padding-top: 16px; border-top: 1px solid var(--line); }
+.resource-list > li { margin-bottom: 20px; }
+.resource-list > li > p { margin: 8px 0 0; }
+.content .knockout-draw { min-width: 1100px; font-size: 13px; }
+.knockout-draw td { min-width: 120px; overflow-wrap: anywhere; }
+.content .archive-year:target, .content tr:target { outline: 2px solid var(--gold); outline-offset: 2px; }
 .photo-names { max-width: var(--measure); }
 
 /* Rule numbers correspond to their linked decimal references. */

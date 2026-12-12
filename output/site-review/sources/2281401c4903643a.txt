@@ -1,0 +1,699 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/%7Ecroquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+    
+    <!--  Get banner and top links bar from source file --> 
+    
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+    
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file --> 
+          
+          <div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" -->
+          <h1>Previous Varsity Teams </h1>
+          <p>The list below attempts to record all Oxford players (and their handicap at the time, in brackets) in the Croquet Varsity
+            Match. 
+            The data is very sketchy and any corrections or additions would
+            be welcomed. 
+            Please contact us via <a href="mailto:croquet.club@studentclubs.ox.ac.uk">croquet.club@studentclubs.ox.ac.uk</a> with any additions. </p>
+          <table border="1" cellpadding="2" cellspacing="0" width="100%">
+            <tbody>
+              <tr>
+                <td width="5%"><b>1961</b></td>
+                <td width="13%">JE Andrews</td>
+                <td width="15%">RB Nelson</td>
+                <td width="22%">PJ Fidler</td>
+                <td width="13%">RHM Hargreaves</td>
+                <td width="15%">PW Fry</td>
+                <td width="17%">RS Green</td>
+              </tr>
+              <tr>
+                <td><b>1962</b></td>
+                <td>PJ Fidler</td>
+                <td>RB Nelson</td>
+                <td>RS Green</td>
+                <td>CG Miller</td>
+                <td>RW Farrington</td>
+                <td>RHM Hargreave</td>
+              </tr>
+              <tr>
+                <td><b>1963</b></td>
+                <td>Peter Fidler</td>
+                <td>Richard Nelson</td>
+                <td>Chris Miller</td>
+                <td>Nigel Campbell</td>
+                <td>Charles Townshend</td>
+                <td>Bill Robinson</td>
+              </tr>
+              <tr>
+                <td><b>1964</b></td>
+                <td>CG Miller</td>
+                <td>RGS Shewan</td>
+                <td>KA Ross</td>
+                <td>PW Robinson</td>
+                <td>CH Townshend</td>
+                <td>NG Campbell</td>
+              </tr>
+              <tr>
+                <td><b>1965</b></td>
+                <td>RGS Shewan</td>
+                <td>KA Ross</td>
+                <td>CG Miller</td>
+                <td>DW Bateson</td>
+                <td>JF Whitmore</td>
+                <td>M Yates</td>
+              </tr>
+              <tr>
+                <td><b>1966</b></td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td><b>1967</b></td>
+                <td>RGS Shewan</td>
+                <td>KA Ross</td>
+                <td>JS Chandler</td>
+                <td>DW Bateson</td>
+                <td>NA Jelley</td>
+                <td>JF Whitmore</td>
+              </tr>
+              <tr>
+                <td><b>68-76</b></td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td><b>1977</b></td>
+                <td>Ian Bond</td>
+                <td>Colin Dinwoodie</td>
+                <td>Phil Boddington</td>
+                <td>Brian Sykes</td>
+                <td>I. Keable-Elliot</td>
+                <td>T. Hughes</td>
+              </tr>
+              <tr>
+                <td><b>1978</b></td>
+                <td>Graeme Roberts</td>
+                <td>Bryan Sykes</td>
+                <td>Colin Dinwoodie</td>
+                <td>Ian Bond</td>
+                <td>Phil Boddington</td>
+                <td>Sue Foden</td>
+              </tr>
+              <tr>
+                <td><b>1979</b></td>
+                <td>Bryan Sykes</td>
+                <td>Colin Dinwoodie</td>
+                <td>Francis Landor</td>
+                <td>Nick Rhodes</td>
+                <td>Martin Atkinson</td>
+                <td>Robin Hobbs</td>
+              </tr>
+              <tr>
+                <td><b>1980</b></td>
+                <td>Francis Landor</td>
+                <td>Nick Rhodes</td>
+                <td>Martin Atkinson (6) </td>
+                <td>P Hardcastle (8) </td>
+                <td>Marty Burn</td>
+                <td>Stephen Hobson</td>
+              </tr>
+              <tr>
+                <td><b>1981</b></td>
+                <td>Marty Burn</td>
+                <td>Chris Crowcroft</td>
+                <td>Peter West</td>
+                <td>Rick Jones</td>
+                <td>Miles Holford</td>
+                <td>Phil Boddington</td>
+              </tr>
+              <tr>
+                <td><b>1982</b></td>
+                <td>Marty Burn</td>
+                <td>Peter West</td>
+                <td>Phil Boddington</td>
+                <td>Jon Watson</td>
+                <td>Dave Preston</td>
+                <td>Richard Taylor</td>
+              </tr>
+              <tr>
+                <td><b>1983</b></td>
+                <td>Adam Berry (3) </td>
+                <td>Robert Andrews (8) </td>
+                <td>Nigel Harper (8) </td>
+                <td>Jon Watson (8) </td>
+                <td>John Black (8) </td>
+                <td>Ian Plummer (8) </td>
+              </tr>
+              <tr>
+                <td><b>1984</b></td>
+                <td>Adam Berry (1) </td>
+                <td>Ian Plummer (4.5) </td>
+                <td>Tim Russell (5.5) </td>
+                <td>John Black (6) </td>
+                <td>Toby Brereton (6) </td>
+                <td>Mark Wormald (8) </td>
+              </tr>
+              <tr>
+                <td><b>1985</b></td>
+                <td>David Peterson (0.5) </td>
+                <td>Adam Berry (1) </td>
+                <td>Tim Russell (4) </td>
+                <td>John Black (6) </td>
+                <td>David Cohen (6) </td>
+                <td>Mark Wormald (6) </td>
+              </tr>
+              <tr>
+                <td><b>1986</b></td>
+                <td>David Peterson (0.5) </td>
+                <td>Adam Berry (1) </td>
+                <td>Mark Wormald (3) </td>
+                <td>Nick Luff (6) </td>
+                <td>David Cohen (6) </td>
+                <td>Andrew Sedcole (6) </td>
+              </tr>
+              <tr>
+                <td><b>1987</b></td>
+                <td>Nick Luff (5)</td>
+                <td>David Peterson (0.5) </td>
+                <td>Mark Wormald (2)</td>
+                <td>David Orchard (7) </td>
+                <td>Jon Calver (6)</td>
+                <td>&nbsp;John Watts (6) </td>
+              </tr>
+              <tr>
+                <td><b>1988</b></td>
+                <td>Mark Wormald (2) </td>
+                <td>David Orchard (4) </td>
+                <td>Mike Ainley-Walker (5.5) </td>
+                <td>Nigel Williams (6) </td>
+                <td>Stephen Heyes (6) </td>
+                <td>Richard Colthurst</td>
+              </tr>
+              <tr>
+                <td><b>1989</b></td>
+                <td>Nigel Williams (4.5) </td>
+                <td>Mike Ainley-Walker (5) </td>
+                <td>Peter Turner (6) </td>
+                <td>Paul Harbord (7) </td>
+                <td>Tim Marr (7) </td>
+                <td>Tony Whyte (7) </td>
+              </tr>
+              <tr>
+                <td><b>1990</b></td>
+                <td>Nigel Williams</td>
+                <td>Mike Ainley-Walker</td>
+                <td>Peter Turner</td>
+                <td>Tony Whyte</td>
+                <td>Robin Brown (4.5) </td>
+                <td>Michael O'Shaughnessy</td>
+              </tr>
+              <tr>
+                <td><b>1991</b></td>
+                <td>Tony Whyte</td>
+                <td>Andrew Grimbaldeston</td>
+                <td>Steve Gardner</td>
+                <td>Kevin Cooper</td>
+                <td>Andrew Byford</td>
+                <td>Mark </td>
+              </tr>
+              <tr>
+                <td><b>1992</b></td>
+                <td>Philip Rees</td>
+                <td>Christopher Farthing</td>
+                <td>Christopher Patmore</td>
+                <td>Michael Porter</td>
+                <td>Timothy Prosser</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td><b>1993</b></td>
+                <td>Chris Farthing</td>
+                <td>Chris Patmore</td>
+                <td>Patrick Hort</td>
+                <td>David Burns</td>
+                <td>Dominic Wreford</td>
+                <td>Phil Rees</td>
+              </tr>
+              <tr>
+                <td><b>1994</b></td>
+                <td>Chris Farthing</td>
+                <td>Phil Camp (3) </td>
+                <td>David Burns</td>
+                <td>Mike Porter</td>
+                <td>Dominic Wreford</td>
+                <td>Tim Prosser</td>
+              </tr>
+              <tr>
+                <td><b>1995</b></td>
+                <td>Chris Farthing (-1) </td>
+                <td>Phil Rees (3) </td>
+                <td>David Burns (4.5) </td>
+                <td>Mike Porter (5) </td>
+                <td>Tim Prosser (9) </td>
+                <td>Ian Fratter (10) </td>
+              </tr>
+              <tr>
+                <td><b>1996</b></td>
+                <td>Iain Fratter (5) </td>
+                <td>Phil Rees (2)</td>
+                <td>Samir Patel (7) </td>
+                <td>David Burns (4) </td>
+                <td>Doug Burns (10) </td>
+                <td>Rupert Parsons (12) </td>
+              </tr>
+              <tr>
+                <td><b>1997</b></td>
+                <td>Doug Burns (6) </td>
+                <td>Nick Stebbing</td>
+                <td>Russel Manning</td>
+                <td>Jonathan Repp</td>
+                <td>Gabrielle Higgins (16) </td>
+                <td>Rupert Parson</td>
+              </tr>
+              <tr>
+                <td><b>1998</b></td>
+                <td>Russell Manning (10) </td>
+                <td>Rupert Parson (12) </td>
+                <td>Gabrielle Higgins (14) </td>
+                <td>Jonathan Repp (11) </td>
+                <td>Guy Bradbury (14) </td>
+                <td>Robert Bates (19) </td>
+              </tr>
+              <tr>
+                <td><b>1999</b></td>
+                <td>Gabrielle Higgins (10) </td>
+                <td>Rupert Parson (12) </td>
+                <td>Guy Towlson (18)</td>
+                <td>John Taylor (18) </td>
+                <td>Nic Farhi (22) </td>
+                <td>Jenny Williams (22) <br>
+                  Alan Denton (22) </td>
+              </tr>
+              <tr>
+                <td><b>2000</b></td>
+                <td>Jenny Williams (5) </td>
+                <td>Gabrielle Higgins (8) </td>
+                <td>Guy Towlson (8) </td>
+                <td>John Taylor (11) </td>
+                <td>Oliver Homer (8) </td>
+                <td>Nic Farhi (16) <br>
+                  Jack Bertram (10)</td>
+              </tr>
+              <tr>
+                <td><b>2001</b></td>
+                <td>Guy Towlson (6) </td>
+                <td>John Taylor (9) </td>
+                <td>Jonny Willson (9) </td>
+                <td>Mark Gooding (12) </td>
+                <td>Stuart Romeril (12) </td>
+                <td>Jonathan Jordan (18) <br>
+                  Simon Procter (18) </td>
+              </tr>
+              <tr>
+                <td><b>2002</b></td>
+                <td>Guy Towlson (4.5) </td>
+                <td>Mark Gooding (6) </td>
+                <td>Stuart Romeril (5) </td>
+                <td>Jonny Willson (8) </td>
+                <td>Simon Procter (12) </td>
+                <td>Mark Snow (12) </td>
+              </tr>
+              <tr>
+                <td><b>2003</b></td>
+                <td>Jonathan Kirby (-1.5) </td>
+                <td>Stuart Romeril (3) </td>
+                <td>Mark Gooding (4) </td>
+                <td>Simon Procter (6) </td>
+                <td>Mark Snow (7) </td>
+                <td>David Follows (10) </td>
+              </tr>
+              <tr>
+                <td><b>2004</b></td>
+                <td>Jonathan Kirby (-2) </td>
+                <td>Mark Gooding (2) </td>
+                <td>Mark Snow (7) </td>
+                <td>David Follows (8) <br>
+                  John Hope (14) </td>
+                <td>Sam Mooring (10) <br>
+                  Anton Evseev (16) </td>
+                <td>Alex Gray (14) <br>
+                  Chris Hansen (18) </td>
+              </tr>
+              <tr>
+                <td><b>2005</b></td>
+                <td>Jonathan Kirby (-2) </td>
+                <td>Mark Snow (6) </td>
+                <td>Andrew Cottrell (6) </td>
+                <td>Sam Mooring (7) </td>
+                <td>Chris Hansen (12) <br>
+                  Roger Cotes (12) </td>
+                <td>Anton Evseev (12) <br>
+                  Michael Solomon (14) </td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2006</span></td>
+                <td>Samuel Mooring</td>
+                <td>Luther Sullivan</td>
+                <td>Richard Thomson</td>
+                <td>Robert Wilkinson</td>
+                <td>Anton Evseev</td>
+                <td>Roger Cotes</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2008</span></td>
+                <td>Robert Wilkinson (4)</td>
+                <td>Thomas Whiteley (4.5)</td>
+                <td>Harry Fisher (7)</td>
+                <td>John Wells (12)</td>
+                <td>John Frew (12)<br>
+                  Yuri Gulla (20)</td>
+                <td>Harry Slater (12)<br>
+                  Oliver Cohen (20)</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2009</span></td>
+                <td>Robert Wilkinson (0)</td>
+                <td>Harry Fisher (6)</td>
+                <td>Mark Baker (12)</td>
+                <td>Yuri Gulla (14)</td>
+                <td>Oliver Cohen (14)</td>
+                <td>Matthew Smith(20)</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2010</span></td>
+                <td>Thomas Whiteley (3.5)</td>
+                <td>Alex Evans (12)</td>
+                <td>Yuri Gulla (12)</td>
+                <td>Will Alderton (14)<br>
+                  James Ramsay (14)</td>
+                <td>Luke Valori (14) <br>
+                  Andrew Donner (16)</td>
+                <td>Jonathan Lindsell <br>
+                  Ben Mason</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2011</span></td>
+                <td>Will Gee (-1)</td>
+                <td>Harry Fisher (3)</td>
+                <td>Nigel Urban (3.5)</td>
+                <td>Luke Valori (9)</td>
+                <td>John Gale (10) <br>
+                  Simon Picot (16)</td>
+                <td>Jonathan Lindsell <br>
+                  Matt Smith</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2012</span></td>
+                <td>Will Gee (-1)</td>
+                <td>John Gale (7)</td>
+                <td>Richard Sykes (9)</td>
+                <td>Luke Valori (10)</td>
+                <td>Simon Picot (12) </td>
+                <td>Ben Mason (14) <br>
+                  James Keiller</td>
+              </tr>
+              <tr>
+                <td><span style="font-weight: bold;">2013</span></td>
+                <td>Will Gee (-1)</td>
+                <td>Harry Fisher (0)</td>
+                <td>Joel Taylor (3)</td>
+                <td>Richard Sykes (5)</td>
+                <td>Martin Lester (10)<br>
+                  Jamie Morrison (12) </td>
+                <td>Jordan Waters (14) <br>
+                  Jamie Townsend (18)</td>
+              </tr>
+              <tr>
+                <td><strong>2014</strong></td>
+                <td>Harry Fisher (-1)</td>
+                <td>Martin Lester (8)</td>
+                <td> Jordan Waters (10)</td>
+                <td>Fred Woodcock (12)</td>
+                <td>James Flannery (20)<br></td>
+                <td>Rajiv Gogna (20)</td>
+              </tr>
+              <tr>
+                <td><strong>2015</strong></td>
+                <td>Martin Lester (4.5) </td>
+                <td>Richard&nbsp;    Sykes (5)</td>
+                <td>Jordan Waters (7)</td>
+                <td>Mark van Loon (9)</td>
+                <td>Daniel Gott (12)</td>
+                <td>Alex Bishop (18)<br>
+                  Theo Silkstone-Carter (18)</td>
+              </tr>
+              <tr>
+                <td><strong>2016</strong></td>
+                <td>Jordan Waters (5)</td>
+                <td>Mark van Loon (7)</td>
+                <td>James Scoon (12)</td>
+                <td>Alex Bishop (14)</td>
+                <td>Harry Williams (14)</td>
+                <td>Leif Bersweden (14)</td>
+              </tr>
+              <tr>
+                <td><strong>2017</strong></td>
+                <td>Jordan Waters (4.5)</td>
+                <td>Alex Bishop (9)</td>
+                <td>Mohammad KaramiNejadRanjbar (18)</td>
+                <td>Will Nathan (18)</td>
+                <td>Joshua Bull (18)</td>
+                <td>Jasper Theodor Kauth (20)</td>
+              </tr>
+              <tr>
+                <td><strong>2018</strong></td>
+                <td>Mark van Loon (0)</td>
+                <td>Thomas Peak (5)</td>
+                <td>John-Francis Martin (8)</td>
+                <td>Kirandeep Saini (8)</td>
+                <td>Will Nathan (10)</td>
+                <td>Joshua Bull (12)</td>
+              </tr>
+              <tr>
+                <td><strong>2019</strong></td>
+                <td>Mark van Loon (-0.5)</td>
+                <td>Mark Baker (7)</td>
+                <td>Tom Harmer (9)</td>
+                <td>Harry Anderton (18)</td>
+                <td>Ollie Gardner (18)</td>
+                <td>Dan McKavanagh (18)</td>
+              </tr>
+              <tr>
+                <td><strong>2020</strong></td>
+                <td><div align="center">Covid</div></td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td><strong>2021</strong></td>
+                <td>Mark Baker (5)</td>
+                <td>Harry Anderton (14)</td>
+                <td>Osian Williams (14)</td>
+                <td>Nicholas Orr (16)</td>
+                <td>Joshua Cowls (20)</td>
+                <td>Joshua Thomas (20)</td>
+              </tr>
+              <tr>
+                <td><strong>2022</strong></td>
+                <td>Teddy Wilmot-Sitwell (8)</td>
+                <td>Thomas Mewes&nbsp; (14)</td>
+                <td>Harry Forsyth&nbsp;(14)</td>
+                <td>Joshua Taylor&nbsp;(16)</td>
+                <td>Christopher Summers&nbsp; (16)</td>
+                <td>Gregory Simond&nbsp;(22*)</td>
+              </tr>
+              <tr>
+                <td><strong>2023</strong></td>
+                <td>Thomas Mewes (12)&nbsp;</td>
+                <td>Charlie Sharpe (16)</td>
+                <td>Gregory Simond (20)</td>
+                <td>Gus Smith (22)</td>
+                <td>Dan Millard</td>
+                <td>Tom Cairns</td>
+              </tr>
+              <tr>
+                <td><strong>2024</strong></td>
+                <td>Charlie Sharpe (8)</td>
+                <td>Gregory Simond (20)</td>
+                <td>Oli Brewster (24)</td>
+                <td>Josh Jackson (24)</td>
+                <td>Colin Mullins (24)</td>
+                <td>Sam Reynolds (26)</td>
+              </tr>
+              <tr>
+                <td><strong>2025</strong></td>
+                <td>Charlie Sharpe (8)</td>
+                <td>Archie Bermingham (24)</td>
+                <td>Teo D'Agostino (24)</td>
+                <td>Adrian Fernandes (28)</td>
+                <td>Ed Harrison (28)</td>
+                <td>Alannah Chadwick (28)<br>
+                  Hugo Bird (28)<br></td>
+              </tr>
+              <tr>
+                <td><strong>2026</strong></td>
+                <td>Charlie Sharpe (5)</td>
+                <td>Teo D'Agostino (20)</td>
+                <td>Jonathan Dearlove (24)</td>
+                <td>Alex Gruen (24)</td>
+                <td><span role="presentation">Swisa Pongpech</span> (28)</td>
+                <td>Nihar Gokhale (28)</td>
+              </tr>
+            </tbody>
+          </table>
+          
+          <center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+<!-- InstanceEnd -->
+</body>
+</html>

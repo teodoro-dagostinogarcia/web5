@@ -1,0 +1,256 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html><!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Association  Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/~croquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/~croquet/stylesheet.css" rel="stylesheet" type="text/css">
+</head>
+
+
+
+<body background="/~croquet/Background1.gif">
+
+<center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="1000px">
+
+
+
+
+
+
+<!--  Get banner and top links bar from source file -->
+
+<!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+
+
+  <tbody>
+
+    <tr valign="top">
+
+
+      <td bgcolor="#dddddd">
+<!-- Get side navigation bar from file -->
+
+<div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+
+      </td>
+
+
+
+
+      <td colspan="2" class="bodytext" bgcolor="#FFFFFF">
+  <!-- InstanceBeginEditable name="contents" -->
+
+
+    <h1>Early References to Oxford University Croquet Club
+    
+  </h1>
+  <h2>Minute book of the Curators of the University Parks, 1867-82. </h2>
+    <p>(Ref WPB/20/3)</p>
+    <p><b><font size="+1">24 December 1877.</font></b> The Rector of Lincoln and 
+      Mr Johnson attended as a delegation from the Oxford University Croquet and 
+      Lawn Tennis club. They stated &quot;that the club had existed as a croquet 
+      club for 12 or 14 years and had played at the back of the Museum. That it 
+      was not exclusive being open to graduate members of the University but not 
+      to undergraduates. That lawn tennis had now been added to croquet and that 
+      the present ground was too confined to accommodate the number of graduates 
+      who wish to join the club and play; that they had in vain tried to find 
+      a ground near to Oxford, that they therefore asked to be allowed the use 
+      of a plot of ground in the Park measuring about 100' x 54'; that they merely 
+      wanted the turf levelled and the expense of this and other contingencies 
+      would be borne by the club.&quot; On this the Curators resolved &quot;that 
+      on the understanding that the University Croquet and Lawn Tennis club is 
+      not exclusive, but that any graduate member of the University is eligible, 
+      the club be allowed the use of a certain portion of the Park until further 
+      notice on the following conditions:- </p>
+    <ol>
+      <li> That the ground be selected by the Curators.</li>
+      <li> That the extent of it be about 100' x 50'.</li>
+      <li>That all expenses of maintaining and repairing the ground be borne by 
+        the club.</li>
+      <li>That all work connected with the ground be executed under the direction 
+        of the Park Curators.</li>
+    </ol>
+    <h2>Minute book of the Curators of the University Parks, 1882-1908 </h2>
+    <p>(Ref WPB/20/4).</p>
+    <p><b><font size="+1">1st November 1883.</font></b> That Mr Case be allowed 
+      to make three or four lawn tennis courts at his own expense in the space 
+      between the museum and the observatory and sublet them to members of the 
+      University lawn tennis club from year to year only.</p>
+    <p><font size="+1"><b>2nd May 1902.</b></font> Leave was given, on the application 
+      of Mr W. W. Hoar MA, Merton College, to the Oxford University lawn tennis 
+      club (graduates) to lend and relay an additional piece of ground, one acre 
+      in extent, to the south of their present ground and to move the gates in 
+      the railing near the line avenue (?) Further to the East... and to pay the 
+      Curators a yearly rent of &pound;2.</p>
+    <p>The ordnance survey map of 1877, 25,344 to 1 inch, shows the University 
+      observatory in the open park (sic), roughly 150 yards north of the University 
+      museum. Trees and planting took up part of the space.</p>
+    <h2><b>M.G. Brock and M.E. Curthoys: History of the University of Oxford</b> 
+      section 7 (2) 2000, OUP.</h2>
+    <p>Parks purchased in 1853.<br>
+      Scheme for gardens 1863. <br>
+      Museum constructed 1855-60. <br>
+      Observatory built 1874-5.<br>
+      Jackson Cricket Pavilion 1880.</p>
+    <h2>Prof. Peter Dickinson (current President, OUC&amp;LTC) writes </h2>
+    <p>&quot;I have looked at the Oxford Times on microfilm in the country library. 
+      (It is hard to read because the print is so small, or so the microfilm machine 
+      is not really user-friendly).</p>
+    <p>There is coverage of University affairs (Encenia etc) and sport (rowing, 
+      cricket). It is conceivable that in those ages of print there is a reference 
+      to be OUC&amp;LTC. But unless text become available on this so that it can 
+      be searched, I cannot see that our particular needle is findable in the 
+      haystack.</p>
+    <p>Tradesmen's directories go back to 1860 so, and contain much information, 
+      but nothing on University sport. (Good collection of Oxonena in the county 
+      library).&quot;<br>
+    </p><center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+
+
+    </tr>
+
+
+
+
+
+
+
+  
+  </tbody>
+</table>
+
+
+
+</center>
+
+
+
+<!-- InstanceEnd -->
+</body>
+</html>

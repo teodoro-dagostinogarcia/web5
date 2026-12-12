@@ -19,9 +19,12 @@ SITE_URL = "https://teodoro-dagostinogarcia.github.io/web5/"
 EXCLUDED = {"404.html", "search.html", "coaching/index.html", "college/join.html"}
 CLUB = json.loads((ROOT / "data/club.json").read_text(encoding="utf-8"))
 IMAGES = json.loads((ROOT / "data/images.json").read_text(encoding="utf-8")) if (ROOT / "data/images.json").exists() else {}
+VARSITY = json.loads((ROOT / "data/varsity.json").read_text(encoding="utf-8"))
 
 
 def page_family(url):
+    if url == "coaching/demomatch.html":
+        return "archive"
     if url == "index.html":
         return "home"
     if url in {"404.html", "search.html"}:
@@ -66,6 +69,8 @@ def render_component(template, url):
     prefix = "../" * (len(Path(url).parts) - 1)
     section = section_for(url)
     rendered = template.replace("{{root}}", prefix).rstrip()
+    logos = ''.join('<a class="sponsor-link" href="' + prefix + 'partnerships.html" aria-label="Our partnership with ' + html_escape(sponsor["name"], quote=True) + '"><img src="' + prefix + html_escape(sponsor["logo"], quote=True) + '" alt="' + html_escape(sponsor["name"], quote=True) + '" width="' + str(sponsor["width"]) + '" height="' + str(sponsor["height"]) + '" loading="lazy" data-logo="true"></a>' for sponsor in CLUB["sponsors"])
+    rendered = rendered.replace("{{sponsor_logos}}", logos)
     rows = "".join('<tr><th scope="row">' + escape(fee["category"]) + '</th><td>' +
                    escape(fee["period"]) + '</td><td>£' + str(fee["price"]) + '</td></tr>'
                    for fee in CLUB["membership"]["fees"])
@@ -73,6 +78,7 @@ def render_component(template, url):
         "email": CLUB["email"], "booking_url": CLUB["booking_url"],
         "applications_open": CLUB["membership"]["applications_open"],
         "key_deposit": str(CLUB["membership"]["key_deposit"]),
+        "season_opens": CLUB["season"]["opens"], "club_night": CLUB["season"]["club_night"],
     }
     for key, value in replacements.items():
         rendered = rendered.replace("{{" + key + "}}", escape(value))
@@ -88,11 +94,74 @@ def render_component(template, url):
     return rendered
 
 
+def render_varsity(name, url):
+    prefix = "../" * (len(Path(url).parts) - 1)
+    def link(target, label):
+        href = target if urlsplit(target).scheme else prefix + target
+        return '<a href="' + html_escape(href, quote=True) + '">' + html_escape(label) + '</a>'
+    def related(row):
+        links = []
+        year = str(row["year"])
+        if row["players"] and name != "varsity_teams":
+            links.append(link("varsity/oxfordteam.html#year" + year, "Oxford team"))
+        if row["photographs"]:
+            links.append(link("varsity/photos.html#year" + year, "Photographs"))
+        if row["report"] and name != "varsity_reports":
+            label = "Report — Anglia Croquet" if "angliacroquet.uk" in row["report"] else "Match report"
+            links.append(link(row["report"], label))
+        if name != "varsity_results":
+            links.append(link("varsity/varsity_results.html#year" + year, "Result"))
+        if row.get("source"):
+            links.append(link(row["source"], "Contemporary source"))
+        return " · ".join(links) or "No further record available"
+    if name == "varsity_reports":
+        return '<ul class="resource-list">' + ''.join('<li><strong>' + str(row["year"]) + '</strong> — ' +
+            link(row["report"], "Anglia Croquet report" if "angliacroquet.uk" in row["report"] else "Club match report") +
+            '<p class="archive-related">' + related(row) + '</p></li>' for row in VARSITY if row["report"]) + '</ul>'
+    heads = ["Year", "Winning side", "Score", "Related records"] if name == "varsity_results" else ["Year", "Oxford players (recorded handicaps)", "Related records"]
+    rows = []
+    for row in VARSITY:
+        if name == "varsity_teams" and not row["players"]:
+            continue
+        year = str(row["year"])
+        cells = [html_escape(row["winner"] or "Not recorded"), html_escape(row["score"] or "Not recorded")] if name == "varsity_results" else ['<br>'.join(html_escape(p) for p in row["players"])]
+        if row.get("note") and name == "varsity_results":
+            cells[-1] += '<p class="record-note">' + html_escape(row["note"]) + '</p>'
+        rows.append('<tr id="year' + year + '"><th scope="row">' + year + '</th>' + ''.join('<td>' + c + '</td>' for c in cells) + '<td>' + related(row) + '</td></tr>')
+    caption = "Recorded Varsity match results" if name == "varsity_results" else "Recorded Oxford Varsity teams"
+    return '<div class="table-scroll" role="region" aria-label="' + caption + ': horizontal scrolling available" tabindex="0"><table><caption>' + caption + '</caption><thead><tr>' + ''.join('<th scope="col">' + h + '</th>' for h in heads) + '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div>'
+
+
 def render_page(source, url, templates):
-    for field in ("key_deposit", "applications_open"):
+    values = {**CLUB["membership"], "season_opens": CLUB["season"]["opens"], "club_night": CLUB["season"]["club_night"]}
+    for field in ("key_deposit", "applications_open", "season_opens", "club_night"):
         source = re.sub(r'<!-- CLUB:' + field + r' -->.*?<!-- /CLUB:' + field + r' -->',
                         lambda _, field=field: '<!-- CLUB:' + field + ' -->' +
-                        html_escape(str(CLUB["membership"][field])) + '<!-- /CLUB:' + field + ' -->', source, flags=re.S)
+                        html_escape(str(values[field])) + '<!-- /CLUB:' + field + ' -->', source, flags=re.S)
+    for name in ("varsity_results", "varsity_teams", "varsity_reports"):
+        start, end = '<!-- BEGIN SHARED ' + name.upper() + ' -->', '<!-- END SHARED ' + name.upper() + ' -->'
+        if start in source:
+            source = re.sub(re.escape(start) + '.*?' + re.escape(end), lambda _, name=name: start + '\n' + render_varsity(name, url) + '\n' + end, source, flags=re.S)
+    if url == "varsity/photos.html":
+        by_year = {str(row["year"]): row for row in VARSITY}
+        def photo_records(match):
+            opening, section = match[1], match[2]
+            marker = re.search(r'id="year(\d{4})"', section)
+            if not marker:
+                return match[0]
+            year = marker[1]
+            section = re.sub(r'<p class="archive-related"[^>]*>.*?</p>', '', section, flags=re.S)
+            row = by_year.get(year)
+            if not row:
+                return match[0]
+            links = ['<a href="varsity_results.html#year' + year + '">Result</a>']
+            if row["players"]:
+                links.append('<a href="oxfordteam.html#year' + year + '">Oxford team and handicaps</a>')
+            if row["report"]:
+                target = row["report"] if urlsplit(row["report"]).scheme else '../' + row["report"]
+                links.append('<a href="' + html_escape(target, quote=True) + '">' + ('Anglia Croquet report' if 'angliacroquet.uk' in target else 'Match report') + '</a>')
+            return opening + section + '<p class="archive-related">' + ' · '.join(links) + '</p></section>'
+        source = re.sub(r'(<section class="archive-year"[^>]*>)(.*?)</section>', photo_records, source, flags=re.S)
     source = re.sub(r'<body\b[^>]*>',
                     lambda match: re.sub(r'\sdata-page-type="[^"]*"', '', match[0])[:-1] +
                     f' data-page-type="{page_family(url)}">', source, count=1)

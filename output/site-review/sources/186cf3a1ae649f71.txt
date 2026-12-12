@@ -1,0 +1,225 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Association Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/%7Ecroquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+    
+    <!--  Get banner and top links bar from source file --> 
+    
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+    
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file --> 
+          
+          <div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" -->
+          <p align="center"><img src="/~croquet/images/dawsons.jpg" width="790" height="233"></p>
+          <h1 align="center"><a name="c"></a>Membership</h1>
+          <p>
+          <h2>General Information </h2>
+          <p>The Club uses the two full-size courts in The University Parks.
+            The courts open for play on the Saturday of 0th Week Trinity term.
+            There is an online booking system for the courts, which members are granted access to upon registering.
+            No equipment may be taken away from the courts except for use in official Club matches.</p>
+          <p>The croquet club-hut contains all the equipment required and all you need are            
+            flat-soled shoes to prevent damage to the courts. The hut is also stocked
+            with coaching material and has a
+            large notice board advertising events, equipment,
+            etc.</p>
+          <p>All members should read the <a href="/%7Ecroquet/oucc/byelaws.shtml">Croquet Byelaws</a>.</p>
+          <p>Once you are accepted as a member you will receive your membership card, key
+            if requested, lawn booking login, and information about the season's activities in the Club.</p>
+          <p>Members can use the courts at any time,
+            except when there are matches or coaching taking place.
+            (Tuesday &amp; Thursdays, 5-6 p.m. weeks 1-4) - see the <a href="../fixtures/index.shtml">fixture calendar</a> for further details.</p>
+          <h2>Membership Options</h2>
+          <p>There are two options for membership: Trinity term membership and the whole of the summer (including Trinity term).
+            Members who sign up by the end of Michaelmas term get an early bird discount.</p>
+          <p>Any member can also pay a deposit and receive a key to access the hut outside of club nights. The deposit is currently &pound;6 and is additional to the membership fee.</p>
+          <table border="1" align="center" cellpadding="5em" cellspacing="0">
+            <tbody>
+              <tr>
+                <th>Membership type</th>
+                <th>Standard</th>
+              </tr>
+              <tr>
+                <td>A. OU Student Trinity term</td>
+                <td><div align="center">&pound;12</div></td>
+              </tr>
+              <tr>
+                <td>B. OU Student All summer</td>
+                <td><div align="center">&pound;24</div></td>
+              </tr>
+              <tr>
+                <td>C. OU member, non-student</td>
+                <td><div align="center">&pound;36</div></td>
+              </tr>
+              <tr>
+                <td>D. Non-OU member &amp; alumni</td>
+                <td><div align="center">&pound;56</div></td>
+              </tr>
+            </tbody>
+          </table>
+          <p>The full season is from First Week - 30th September. 1st week changes with the religious calendar year by year.</p>
+          <p><a name="non"></a> <strong>NON-OXFORD UNIVERSITY MEMBERS &amp; ALUMNI</strong></p>
+          <p>            The Club welcomes experienced non-University and alumni croquet players. This arises because the
+            Club is unable to coach novices other than at the start of the season (that free coaching is open to non-University people!) <b>The University also puts a restraint on the number of non-University members, including alumni, a club may contain </b>(currently 20%). However, no distinction is made between players once they are members,
+            and everyone is encouraged to participate fully in the Club. Please
+          contact the <a href="committee.shtml">Secretary</a>, if you are interested in joining the Club. Ignore the form below.</p>
+          <h2>Club bank details</h2>
+          <b>Account name:</b> Oxford University Croquet Club <br/>
+          <b>Account no:</b> 50541048 <br/>
+          <b>Sort code:</b> 54-21-23
+          <h2> Application form </h2>
+          <iframe src="https://docs.google.com/forms/d/1K4Vz1cHSZfNyxDiWgl6L3g901Pjn2zggWiaSLLHibcY/viewform?embedded=true" width="640" height="2721" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>        
+<!-- <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSewazlsKHMPt5rKtCx2CTdrW8vEfZ5r-1WM-RelqMse1xAWtA/viewform?embedded=true" width="640" height="2721" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>        -->     
+ <!--         <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSevW-gEeWTsB5NzsTShdy9v4aqs0AHqwRcpDZvPUFMbVIJxcg/viewform?embedded=true" width="640" height="2721" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe> -->
+          </ul>
+          <p>Please contact the <a href="committee.shtml">Secretary</a> for any queries.
+          <h2>Further Information</h2>
+          If you would like any further information please get in touch with a member          
+          of the <a href="committee.shtml">Committee</a>.
+          </p>
+          
+          <center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+ 
+          
+          <!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+<!-- InstanceEnd -->
+</body>
+</html>

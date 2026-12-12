@@ -1,0 +1,2883 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" --><head>
+<!-- InstanceBeginEditable name="doctitle" -->
+
+
+
+  
+  <title>Oxford University Croquet Club - Cuppers Draw</title>
+<!-- InstanceEndEditable -->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+
+
+
+  <link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+  <style type="text/css">
+<!--
+.style1 {font-family: "Trebuchet MS"}
+-->
+  </style>
+  <style type="text/css">
+<!--
+.style2 {font-size: 10pt}
+-->
+  </style>
+  <style type="text/css">
+<!--
+.style3 {color: #FF0000}
+-->
+  </style>
+  <!-- InstanceEndEditable -->
+  
+  
+  
+  
+  <link href="/~croquet/stylesheet.css" rel="stylesheet" type="text/css">
+</head>
+<body background="/~croquet/Background1.gif">
+
+<center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="1000px">
+
+
+<!-- Get banner and top links bar from source file -->
+
+<!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+ 
+<tbody>
+
+    <tr valign="top">
+
+      <td bgcolor="#dddddd" width="190px">
+<!-- Get side navigation bar from file -->
+
+<div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+</td>
+
+      <td colspan="2" class="bodytext" >
+ <!-- InstanceBeginEditable name="contents" -->
+      
+    
+      
+      
+      
+      <h1>Cuppers Draw 2012</h1>
+
+
+      <p>The Croquet Association, the national governing body for the sport in England and Wales, is pleased to sponsor the Croquet Cuppers and delighted that so many have taken part. Many members of Oxford University Croquet Club have gone on to play in the higher levels of competition including several who have represented their countries in international teams.</p><p>
+
+To find the nearest croquet club to your home, where you will be able to get more coaching and competitive play, go to <a href="http://www.croquet.org.uk/clubs/">www.croquet.org.uk/clubs/</a>. 
+
+<center><img src="../../images/ca%20logo.png" alt = "ca logo"></center>
+
+</p>
+
+
+
+<p>The 2012 seeded teams, based on last years competition, are (in order from 1st seed to 8th seed): St Edmund Hall 1, Trinity MCR 1, Keble 1,
+Pembroke 1 , Oriel 1, New 2 , ST Benet's 1 , Exeter 1</p> 
+
+
+
+<p>To find your team, search by pressing ctrl-F (or cmd-F on a mac) and enter the email of your team captain.</p>
+
+<p>The 2012 winners were Keble MCR 1 Congratulations. </p>
+<p><strong>
+
+
+</strong> </p>
+
+
+
+
+
+
+
+
+<ul class="dtable"><li class="atitle"> Round 1 </li>
+<li class="atop">Teddy Hall 1: theocarter@mac.com</li>
+<li class="abottom">Blank</li>
+<li class="atop">New 8: joseph.durso@new.ox.ac.uk</li>
+<li class="abottom">Pmb 22: jack.harrison@pmb.ox.ac.uk</li>
+<li class="atop">Magd 21: matilda.ferree@magd.ox.ac.uk</li>
+<li class="abottom">Harris M 4: henry.chong@hmc.ox.ac.uk</li>
+<li class="atop">Wadham 20: tobias.barker@wadh.ox.ac.uk</li>
+<li class="abottom">Pmb 16: hayley.evans@pmb.ox.ac.uk</li>
+<li class="atop">St Catz 13: jack.mckenna@stcatz.ox.ac.uk</li>
+<li class="abottom">Mag 6: nathaniel.whitfield@magd.ox.ac.uk </li>
+<li class="atop">Keble 19: sarah.poulten@keble.ox.ac.uk</li>
+<li class="abottom">Wadham 3: jack.webb@wadh.ox.ac.uk</li>
+<li class="atop">Harris M 1: samuel.harwin@hmc.ox.ac.uk</li>
+<li class="abottom">Catz 25: georgina.colquhoun@stcatz.ox.ac.uk</li>
+<li class="atop">Keble MCR 7: tatiana.cutts@keble.ox.ac.uk</li>
+<li class="abottom">Pmb 9: douglas.sloan@pmb.ox.ac.uk</li>
+<li class="atop">Somerville  4: alexandra.dutson@some.ox.ac.uk</li>
+<li class="abottom">Exeter 15: elise.bailey@exeter.ox.ac.uk</li>
+<li class="atop">Somerville  6: hugo.wallis@some.ox.ac.uk</li>
+<li class="abottom">Oriel 3: dylan.jones@oriel.ox.ac.uk</li>
+<li class="atop">Exeter 5: rohan.dey@exeter.ox.ac.uk</li>
+<li class="abottom">Green 2: rodolfo.catena@gtc.ox.ac.uk</li>
+<li class="atop">St Catz 10: matthew.fisher@stcatz.ox.ac.uk</li>
+<li class="abottom">Brasenose 4: nicholas.roberts@bnc.ox.ac.uk</li>
+<li class="atop">Queens 17: parav.pandya@queens.ox.ac.uk</li>
+<li class="abottom">ChCh 14: thomas.chambers@chch.ox.ac.uk</li>
+<li class="atop">Trinity 18: florence.walton@trinity.ox.ac.uk</li>
+<li class="abottom">Magd JCR 3: Duncan.Graves@magd.ox.ac.uk</li>
+<li class="atop">Pmb 3: stefanie.vreeken@pmb.ox.ac.uk</li>
+<li class="abottom">Oriel 5: max.thomas@oriel.ox.ac.uk</li>
+<li class="atop">ChCh 4: rebecca.giesler@chch.ox.ac.uk</li>
+<li class="abottom">Trinity 3: peter.forsyth@trinity.ox.ac.uk</li>
+<li class="atop">Teddy Hall 11: alex.blakes@seh.ox.ac.uk</li>
+<li class="abottom">St Peters 6: rory.horswell@spc.ox.ac.uk</li>
+<li class="atop">Brasenose 15: holly.emms@bnc.ox.ac.uk</li>
+<li class="abottom">Pmb 12: melissa.haddleton@pmb.ox.ac.uk</li>
+<li class="atop">Oriel 4: joseph.evans@oriel.ox.ac.uk</li>
+<li class="abottom">Worc 28: ruth.munglani@worc.ox.ac.uk</li>
+<li class="atop">Exeter 2: fredrik.holmgren@exeter.ox.ac.uk</li>
+<li class="abottom">Magd MCR 2: rhea.longley@magd.ox.ac.uk</li>
+<li class="atop">St Johns 4: tom.doak@sjc.ox.ac.uk</li>
+<li class="abottom">New 7: jacob.shah@new.ox.ac.uk</li>
+<li class="atop">Wadham 19: antony.houghton@wadh.ox.ac.uk</li>
+<li class="abottom">Hertford 4: fiona.johnston@hertford.ox.ac.uk</li>
+<li class="atop">Trinity MCR 3: hannah.cox@trinity.ox.ac.uk</li>
+<li class="abottom">Trinity 4: edward.birkett@trinity.ox.ac.uk</li>
+<li class="atop">Wadham 13: christopher.nicholls@wadh.ox.ac.uk</li>
+<li class="abottom">Worc 18: katherine.truslove@worc.ox.ac.uk</li>
+<li class="atop">St Cross 2: lisa.lodwick@arch.ox.ac.uk</li>
+<li class="abottom">Univ 1: james.townsend@univ.ox.ac.uk</li>
+<li class="atop">Mans 10: beth.collett@mansfield.ox.ac.uk</li>
+<li class="abottom">Worc 14: alexander.morrice@worc.ox.ac.uk</li>
+<li class="atop">Somerville  1: dominic.stanford@some.ox.ac.uk</li>
+<li class="abottom">Mans 4: priyanaz.chatterji@mansfield.ox.ac.uk</li>
+<li class="atop">St Johns 2: samuel.ward@sjc.ox.ac.uk</li>
+<li class="abottom">Lincoln 7: anthony.jones@lincoln.ox.ac.uk</li>
+<li class="atop">Lincoln 5: lucy.hancock@lincoln.ox.ac.uk</li>
+<li class="abottom">Pmb 2: elliott.carande@pmb.ox.ac.uk</li>
+<li class="atop">Magd JCR 1: Jonathan.turnbull@magd.ox.ac.uk</li>
+<li class="abottom">Magd JCR 27: daniel.hayes@magd.ox.ac.uk</li>
+<li class="atop">Worc 5: thomas.roger@worc.ox.ac.uk</li>
+<li class="abottom">Trinity 10: olivia.cundy@trinity.ox.ac.uk</li>
+<li class="atop">Pmb 27: dyedra.just@pmb.ox.ac.uk</li>
+<li class="abottom">Univ 3: hector.penny@univ.ox.ac.uk</li>
+<li class="atop">Oriel 1: christopher.young2@oriel.ox.ac.uk</li>
+<li class="abottom">Blank</li>
+<li class="atop">St Peters 7: hannah.wright2@spc.ox.ac.uk</li>
+<li class="abottom">Merton 5: jody.reimer@merton.ox.ac.uk</li>
+<li class="atop">Oriel 17: callum.arnold@oriel.ox.ac.uk</li>
+<li class="abottom">Worc 12: angus.barry@worc.ox.ac.uk</li>
+<li class="atop">St Catz 1: rebecca.wage@stcatz.ox.ac.uk</li>
+<li class="abottom">St Benets 4: oliver.botes@stb.ox.ac.uk</li>
+<li class="atop">Brasenose 6: tamison.oconnor@bnc.ox.ac.uk</li>
+<li class="abottom">Pmb 35: emlyn.mooney@pmb.ox.ac.uk</li>
+<li class="atop">Trinity 15: alexander.stevenson@trinity.ox.ac.uk</li>
+<li class="abottom">Oriel 7: alexandra.wilson2@oriel.ox.ac.uk</li>
+<li class="atop">New 9: ailsa.leen@new.ox.ac.uk</li>
+<li class="abottom">Pmb 26: matthew.smith@pmb.ox.ac.uk</li>
+<li class="atop">Keble JCR 14: beatrice.xu@keble.ox.ac.uk</li>
+<li class="abottom">ChCh 6: samuel.wood@chch.ox.ac.uk</li>
+<li class="atop">Keble JCR 11: angus.fudge@keble.ox.ac.uk</li>
+<li class="abottom">Worc 13: duncan.edwards@worc.ox.ac.uk</li>
+<li class="atop">Brasenose 5: lucy.currie@bnc.ox.ac.uk</li>
+<li class="abottom">St Hughs 1: miles.lawrence@st-hughs.ox.ac.uk</li>
+<li class="atop">Merton 12: matt.booth@merton.ox.ac.uk</li>
+<li class="abottom">Regents 4: samuel.hodge@regents.ox.ac.uk</li>
+<li class="atop">Pmb 33: mark.forshaw@pmb.ox.ac.uk</li>
+<li class="abottom">Pmb 11: william.rowlands@pmb.ox.ac.uk</li>
+<li class="atop">Magd JCR 25: juliet.ollard@magd.ox.ac.uk</li>
+<li class="abottom">St Catz 16: rebecca.wyatt@stcatz.ox.ac.uk</li>
+<li class="atop">Brasenose 2: charlotte.jordan@bnc.ox.ac.uk</li>
+<li class="abottom">Worc 21: eleanor.bridger-wilkinson@worc.ox.ac.uk</li>
+<li class="atop">Balliol JCR 8: yuval.fertig@balliol.ox.ac.uk</li>
+<li class="abottom">Lincoln 4: joseph.crompton@lincoln.ox.ac.uk</li>
+<li class="atop">Wadham 1: thomas.payne@wadh.ox.ac.uk</li>
+<li class="abottom">New 19: charlotte.nixon@new.ox.ac.uk</li>
+<li class="atop">St Catz 20: benjamin.jeffrey@stcatz.ox.ac.uk</li>
+<li class="abottom">Jesus 2: ashleigh.tilley@jesus.ox.ac.uk</li>
+<li class="atop">Teddy Hall 12: stanley.pinsent@seh.ox.ac.uk</li>
+<li class="abottom">New 28: alexander.ockenden@new.ox.ac.uk</li>
+<li class="atop">Keble JCR 3: lara.sirimanne@keble.ox.ac.uk</li>
+<li class="abottom">Oriel 14: katie.ebner-landy@oriel.ox.ac.uk</li>
+<li class="atop">Keble MCR 3: zachary.guss@keble.ox.ac.uk</li>
+<li class="abottom">Green 1: daniel.regan@gtc.ox.ac.uk</li>
+<li class="atop">Brasenose 9: ketan.ahuja@bnc.ox.ac.uk</li>
+<li class="abottom">Jesus 9: catherine.gresty@jesus.ox.ac.uk</li>
+<li class="atop">Mans 6: franziska.kirschner@mansfield.ox.ac.uk</li>
+<li class="abottom">Wadham 16: william.fitzgerald@wadh.ox.ac.uk</li>
+<li class="atop">Univ 2: toby.fisher@univ.ox.ac.uk</li>
+<li class="abottom">Jesus 13: sophie.blake@jesus.ox.ac.uk</li>
+<li class="atop">New 24: thomas.cappleman@new.ox.ac.uk</li>
+<li class="abottom">Balliol MCR 7: aime.lopez-aguilar@balliol.ox.ac.uk</li>
+<li class="atop">Univ 7: robert.king@univ.ox.ac.uk</li>
+<li class="abottom">Pmb 17: jeremy.nowak@pmb.ox.ac.uk</li>
+<li class="atop">St Catz 9: katherine.pears@stcatz.ox.ac.uk</li>
+<li class="abottom">Keble JCR 7: laura.gill@keble.ox.ac.uk</li>
+<li class="atop">Univ MCR 1: faye.ashworth@univ.ox.ac.uk</li>
+<li class="abottom">Balliol MCR 6: laurie.laybourn@balliol.ox.ac.uk</li>
+<li class="atop">St Catz 21: jocelyn.turton@stcatz.ox.ac.uk</li>
+<li class="abottom">Wolfson 3: Jacqueline.ratner@wolfson.ox.ac.uk</li>
+<li class="atop">Lincoln 8: michael.walker@lincoln.ox.ac.uk</li>
+<li class="abottom">Regents 1: hannah.robertson@regents.ox.ac.uk</li>
+<li class="atop">Worc 22: adam.bridgen@worc.ox.ac.uk</li>
+<li class="abottom">Balliol JCR 3: jonathan.davidson@balliol.ox.ac.uk</li>
+<li class="atop">Pmb 36: matthew.tunna@pmb.ox.ac.uk</li>
+<li class="abottom">Magd JCR 14: hugh.stevens@magd.ox.ac.uk</li>
+<li class="atop">Keble JCR 4: katherine.skingsley@keble.ox.ac.uk</li>
+<li class="abottom">Wadham 18: maxwell.thomas-mcgenity@wadh.ox.ac.uk</li>
+<li class="atop">Keble JCR 1: edward.hellier@keble.ox.ac.uk</li>
+<li class="abottom">Blank</li>
+<li class="atop">Mans 5: harinder.dhesi@mansfield.ox.ac.uk</li>
+<li class="abottom">Wadham 6: niccolo.torrigiani@wadh.ox.ac.uk</li>
+<li class="atop">Keble MCR 8: sarah.roe@keble.ox.ac.uk</li>
+<li class="abottom">Queens 5: michelle.van@queens.ox.ac.uk</li>
+<li class="atop">Corpus 4: blessing.inyang@ccc.ox.ac.uk</li>
+<li class="abottom">New 12: josephine.rabinowitz@new.ox.ac.uk</li>
+<li class="atop">Trinity 14: adam.carter@trinity.ox.ac.uk</li>
+<li class="abottom">Balliol JCR 2: isaac.rose@balliol.ox.ac.uk</li>
+<li class="atop">New 11: steven.donlon@new.ox.ac.uk</li>
+<li class="abottom">Corpus 2: kezia.lock@ccc.ox.ac.uk</li>
+<li class="atop">Hertford 5: omer.sheikhmohamed@hertford.ox.ac.uk</li>
+<li class="abottom">Harris M 2: andrew.horsewood@hmc.ox.ac.uk</li>
+<li class="atop">Merton 2: robert.price@merton.ox.ac.uk</li>
+<li class="abottom">Exeter 10: james.craven@exeter.ox.ac.uk</li>
+<li class="atop">ChCh 8: sabian.chauhan@chch.ox.ac.uk</li>
+<li class="abottom">Balliol MCR 11: matthew.wright@balliol.ox.ac.uk</li>
+<li class="atop">Teddy Hall 9: haaris.ahmed@seh.ox.ac.uk</li>
+<li class="abottom">Jesus 3: alfred.fielder@jesus.ox.ac.uk</li>
+<li class="atop">Trinity 12: conor.kennedy@trinity.ox.ac.uk</li>
+<li class="abottom">Teddy Hall 10: adam.wozniak@seh.ox.ac.uk</li>
+<li class="atop">Pmb 6: callum.jackson@pmb.ox.ac.uk</li>
+<li class="abottom">Worc 26: rosa.hurdidge@worc.ox.ac.uk</li>
+<li class="atop">Mans 9: samuel.firman@mansfield.ox.ac.uk</li>
+<li class="abottom">Worc 8: eugene.atkinson@worc.ox.ac.uk</li>
+<li class="atop">Worc 27: emily.firmston@worc.ox.ac.uk</li>
+<li class="abottom">Mans 13: helen.yang@materials.ox.ac.uk</li>
+<li class="atop">Brasenose 14: tom.beardsworth@bnc.ox.ac.uk</li>
+<li class="abottom">St Annes 2</li>
+<li class="atop">Trinity 13: marini.thorne@trinity.ox.ac.uk</li>
+<li class="abottom">Somerville  5: michael.brett@some.ox.ac.uk</li>
+<li class="atop">Pmb 4: jack.andrews@pmb.ox.ac.uk</li>
+<li class="abottom">Magd JCR 4: lucy.waddicor-hnizdur@magd.ox.ac.uk</li>
+<li class="atop">Univ 12: kathryn.smith@univ.ox.ac.uk</li>
+<li class="abottom">Queens 4: rebecca.bibb@queens.ox.ac.uk</li>
+<li class="atop">LMH 1: paul.bennett@lmh.ox.ac.uk</li>
+<li class="abottom">Keble JCR 16: joe.jordan@keble.ox.ac.uk</li>
+<li class="atop">ChCh 10: georgia.lotter@hotmail.com</li>
+<li class="abottom">St Benets 2: matthew.pigott@stb.ox.ac.uk</li>
+<li class="atop">Magd JCR 22: thomas.adamson-green@magd.ox.ac.uk</li>
+<li class="abottom">Exeter 11: katharine.dusenbury@exeter.ox.ac.uk</li>
+<li class="atop">Merton 9: luke.hughes@merton.ox.ac.uk</li>
+<li class="abottom">Mans 23: aled.davies@mansfield.ox.ac.uk</li>
+<li class="atop">Balliol JCR 7: rosemary.bettle@balliol.ox.ac.uk</li>
+<li class="abottom">Jesus 8: jonathon.woodward@jesus.ox.ac.uk</li>
+<li class="atop">Teddy Hall 4: alistair.reed@seh.ox.ac.uk</li>
+<li class="abottom">Balliol MCR 8: hannah.joll@balliol.ox.ac.uk</li>
+<li class="atop">Oriel 15: poppy.jeffries@oriel.ox.ac.uk</li>
+<li class="abottom">Exeter 3: chris.morgan@exeter.ox.ac.uk</li>
+<li class="atop">Mans 3: george.hasell-mccosh@mansfield.ox.ac.uk</li>
+<li class="abottom">Hertford 1: miranda.essex@hertford.ox.ac.uk</li>
+<li class="atop">Queens 6: milo.comerford@queens.ox.ac.uk</li>
+<li class="abottom">Somerville  2: michael.davies@some.ox.ac.uk</li>
+<li class="atop">Lincoln 1: william.fletcher@lincoln.ox.ac.uk</li>
+<li class="abottom">Univ MCR 2: tristen.naylor@univ.ox.ac.uk</li>
+<li class="atop">Regents 3: kirsty.borthwick@regents.ox.ac.uk</li>
+<li class="abottom">Oriel 6: henry.jefferies@oriel.ox.ac.uk</li>
+<li class="atop">Univ 4: philip.brooks@univ.ox.ac.uk</li>
+<li class="abottom">St Hildas 1: harry.browne@st-hildas.ox.ac.uk</li>
+<li class="atop">St Hughs 3: antonia.trent@st-hughs.ox.ac.uk</li>
+<li class="abottom">St Catz 6: olivia.peacock@stcatz.ox.ac.uk</li>
+<li class="atop">Keble JCR 2: edward.knight@keble.ox.ac.uk</li>
+<li class="abottom">Wadham 2: bijan.rafraf@wadh.ox.ac.uk</li>
+<li class="atop">New 2: william.mycroft@new.ox.ac.uk</li>
+<li class="abottom">Blank</li>
+<li class="atop">Univ 5: christopher.colman@univ.ox.ac.uk</li>
+<li class="abottom">Oriel 16: emily-jane.randall@oriel.ox.ac.uk</li>
+<li class="atop">Balliol JCR 6: ragulan.vigneswaran@balliol.ox.ac.uk</li>
+<li class="abottom">Queens 15: sean.robinson@queens.ox.ac.uk</li>
+<li class="atop">Jesus 15: joshua.berkley@jesus.ox.ac.uk</li>
+<li class="abottom">Balliol MCR 13: oscar.schonfeld@balliol.ox.ac.uk</li>
+<li class="atop">Worc 30: chloe.cesar@worc.ox.ac.uk</li>
+<li class="abottom">Somerville  7: thomas.mortimer@some.ox.ac.uk</li>
+<li class="atop">Jesus 7: eleanor.armstrong@jesus.ox.ac.uk</li>
+<li class="abottom">Balliol JCR 1: benjamin.marshall@balliol.ox.ac.uk</li>
+<li class="atop">Trinity 7: lorna.averies@trinity.ox.ac.uk</li>
+<li class="abottom">Trinity MCR 2: andrew.whitby@trinity.ox.ac.uk</li>
+<li class="atop">Worc 7: liam.steward-george@worc.ox.ac.uk</li>
+<li class="abottom">Wadham 11: edward.taroghion@wadh.ox.ac.uk</li>
+<li class="atop">St Peters 1: hugo.gordon@spc.ox.ac.uk</li>
+<li class="abottom">Queens 18: audra.fediurek@queens.ox.ac.uk</li>
+<li class="atop">Oriel 13: anatole.sloan@oriel.ox.ac.uk</li>
+<li class="abottom">Somerville  8: samuel.talalay@some.ox.ac.uk</li>
+<li class="atop">Merton 8: matylda.maciejewska@merton.ox.ac.uk</li>
+<li class="abottom">Jesus 4: lowri.ifor@jesus.ox.ac.uk</li>
+<li class="atop">Worc 23: anna.dominey@worc.ox.ac.uk</li>
+<li class="abottom">New 18: isabel.sunnucks@new.ox.ac.uk</li>
+<li class="atop">Queens 1: luke.sewell@queens.ox.ac.uk</li>
+<li class="abottom">St Hildas 3: jonathan.griffiths@st-hildas.ox.ac.uk</li>
+<li class="atop">Oriel 9: nika.jones@oriel.ox.ac.uk</li>
+<li class="abottom">ChCh 2: kevin.tan@chch.ox.ac.uk</li>
+<li class="atop">Keble JCR 5: cornel.hrisca-munn@keble.ox.ac.uk</li>
+<li class="abottom">Jesus 12: lauren.nimmo@jesus.ox.ac.uk</li>
+<li class="atop">Balliol JCR 10: serena.barker-singh@balliol.ox.ac.uk</li>
+<li class="abottom">Worc 17: rosalind.martin@worc.ox.ac.uk</li>
+<li class="atop">Wadham 17: alistair.johnson@wadh.ox.ac.uk</li>
+<li class="abottom">Worc 29: alexander.hunt@worc.ox.ac.uk</li>
+<li class="atop">Harris M 3: poppy.waskett@hmc.ox.ac.uk</li>
+<li class="abottom">Mans 26: samuel.knight@mansfield.ox.ac.uk</li>
+<li class="atop">St Cross 1: carrie.wright@rlaha.ox.ac.uk</li>
+<li class="abottom">Pmb 13: marco.mancuso-marcello@pmb.ox.ac.uk</li>
+<li class="atop">New 25: lachlan.mackinnon@new.ox.ac.uk</li>
+<li class="abottom">St Johns 5: oliver.vasey@sjc.ox.ac.uk</li>
+<li class="atop">Keble JCR 8: martha.baskerville@keble.ox.ac.uk</li>
+<li class="abottom">New 14: anna.trompetas@new.ox.ac.uk</li>
+<li class="atop">Univ 10: marguerite.vernes@univ.ox.ac</li>
+<li class="abottom">Worc 9: harry.hall@worc.ox.ac.uk</li>
+<li class="atop">Worc 6: jim.fouracre@plants.ox.ac.uk</li>
+<li class="abottom">Pmb 15: samuel.dumigan@pmb.ox.ac.uk</li>
+<li class="atop">Magd JCR 15: amelia.ross@magd.ox.ac.uk</li>
+<li class="abottom">Balliol MCR 2: katrina.longo@balliol.ox.ac.uk</li>
+<li class="atop">Magd JCR 7: Philip.garner@magd.ox.ac.uk</li>
+<li class="abottom">Magd JCR 18: timothy.leddy@magd.ox.ac.uk</li>
+<li class="atop">Worc 32: emily.frost@worc.ox.ac.uk</li>
+<li class="abottom">Trinity 6: magdalena.kowalczuk@trinity.ox.ac.uk</li>
+<li class="atop">Queens 9: naomi.aylwin@queens.ox.ac.uk</li>
+<li class="abottom">Balliol MCR 12: andrew.paverd@balliol.ox.ac.uk</li>
+<li class="atop">St Catz 12: marcus.stevenson@stcatz.ox.ac.uk</li>
+<li class="abottom">ChCh 11: fraiser.eccles@chch.ox.ac.uk</li>
+<li class="atop">Wolfson 2: john.mcmanigle@wolfson.ox.ac.uk</li>
+<li class="abottom">Magd JCR 20: jane.cundliffe@magd.ox.ac.uk</li>
+<li class="atop">Mans 20: james.fisher@mansfield.ox.ac.uk</li>
+<li class="abottom">Univ MCR 3: ben.barnett@univ.ox.ac.uk</li>
+<li class="atop">Mans 17: rebecca.loxton@mansfield.ox.ac.uk</li>
+<li class="abottom">St Catz 4: jmacula@macalester.edu</li>
+<li class="atop">Worc 3: william.valori@worc.ox.ac.uk</li>
+<li class="abottom">Lincoln 3: jennifer.metcalfe@lincoln.ox.ac.uk</li>
+<li class="atop">Trinity MCR 1: luke.valori@trinity.ox.ac.uk</li>
+<li class="abottom">Blank</li>
+<li class="atop">Mans 11: joseph.morris@mansfield.ox.ac.uk</li>
+<li class="abottom">Keble JCR 13: sascha.eady@keble.ox.ac.uk</li>
+<li class="atop">andrew.mewton@hmc.ox.ac.uk</li>
+<li class="abottom">Queens 11: christian.burgess@queens.ox.ac.uk</li>
+<li class="atop">St Catz 15: ben.thomas@stcatz.ox.ac.uk</li>
+<li class="abottom">Pmb 37: samuel.wills@pmb.ox.ac.uk</li>
+<li class="atop">Pmb 28: william.erlain@pmb.ox.ac.uk</li>
+<li class="abottom">Univ 11: adam.brand@univ.ox.ac.uk</li>
+<li class="atop">New 3: edward.hermes@new.ox.ac.uk</li>
+<li class="abottom">Pmb 34: emmelle.wilson-raymond@pmb.ox.ac.uk</li>
+<li class="atop">Pmb 5: yassine.noui@pmb.ox.ac.uk</li>
+<li class="abottom">ChCh 1: rowan.callinan@chch.ox.ac.uk</li>
+<li class="atop">Oriel 2: simon.dungate@oriel.ox.ac.uk</li>
+<li class="abottom">ChCh 3: oliver.gleeson@chch.ox.ac.uk</li>
+<li class="atop">New 23: matthew.jenkins@new.ox.ac.uk</li>
+<li class="abottom">Magd JCR 26: benjamin.durrant@magd.ox.ac.uk</li>
+<li class="atop">Worc 24: david.huggins@worc.ox.ac.uk</li>
+<li class="abottom">Keble JCR 17: james.spencer@keble.ox.ac.uk</li>
+<li class="atop">Exeter 13: zane.martin@exeter.ox.ac.uk</li>
+<li class="abottom">Teddy Hall 5: emily.carson@seh.ox.ac.uk</li>
+<li class="atop">Regents 2: ashley.cooke@regents.ox.ac.uk</li>
+<li class="abottom">Jesus 11: khushaal.ved@jesus.ox.ac.uk</li>
+<li class="atop">Trinity 2: adam.bertelsen@trinity.ox.ac.uk</li>
+<li class="abottom">Brasenose 1: fleming.puckett@yahoo.com</li>
+<li class="atop">Brasenose 16: jeanne.delebarre@bnc.ox.ac.uk</li>
+<li class="abottom">Queens 12: sophie.hughes@queens.ox.ac.uk</li>
+<li class="atop">Exeter 20: sam.perkins@exeter.ox.ac.uk</li>
+<li class="abottom">Keble MCR 2: ruairidh.battleday@keble.ox.ac.uk</li>
+<li class="atop">New 27: christopher.menzies-wilson@new.ox.ac.uk</li>
+<li class="abottom">Balliol JCR 5: alastair.travis@balliol.ox.ac.uk</li>
+<li class="atop">Worc 2: james.raynor@worc.ox.ac.uk</li>
+<li class="abottom">Oriel 8: elizabeth.duncan@oriel.ox.ac.uk</li>
+<li class="atop">Wadham 8: charlotte.garner@wadh.ox.ac.uk</li>
+<li class="abottom">Jesus 14: gruffudd.owen@jesus.ox.ac.uk</li>
+<li class="atop">New 16: laura.vandererve@new.ox.ac.uk</li>
+<li class="abottom">Wadham 4: emma.elliston@wadh.ox.ac.uk</li>
+<li class="atop">Brasenose 18: vps5@georgetown.edu</li>
+<li class="abottom">Teddy Hall 2: andrew.fleming@seh.ox.ac.uk</li>
+<li class="atop">Pmb 31: emily.allison@pmb.ox.ac.uk</li>
+<li class="abottom">Balliol JCR 9: thomas.simpkins@balliol.ox.ac.uk</li>
+<li class="atop">Exeter 7: richard.collett-white@exeter.ox.ac.uk</li>
+<li class="abottom">St Catz 11: zakiy.manji@stcatz.ox.ac.uk</li>
+<li class="atop">Balliol MCR 10: indrek.pernik@balliol.ox.ac.uk</li>
+<li class="abottom">New 20: samuel.cooper@new.ox.ac.uk</li>
+<li class="atop">Trinity 5: robert.gray@trinity.ox.ac.uk</li>
+<li class="abottom">Worc 15: robert.leonard@worc.ox.ac.uk</li>
+<li class="atop">Wadham 15: jessye.lennie@wadh.ox.ac.uk</li>
+<li class="abottom">Jesus 10: guy.brindley@jesus.ox.ac.uk</li>
+<li class="atop">Blank</li>
+<li class="abottom">St Peters 9: piers.kennedy@spc.ox.ac.uk</li>
+<li class="atop">Pmb 21: louisa.ellis@pmb.ox.ac.uk</li>
+<li class="abottom">Magd JCR 12: robert.mangan@magd.ox.ac.uk</li>
+<li class="atop">St Catz 23: james.black@stcatz.ox.ac.uk</li>
+<li class="abottom">New 10: hugo@robots.ox.ac.uk</li>
+<li class="atop">St Catz 22: pablo.simko@stcatz.ox.ac.uk</li>
+<li class="abottom">Jesus 5: oliver.capehorn@jesus.ox.ac.uk</li>
+<li class="atop">Keble JCR 18: alexander.king@keble.ox.ac.uk</li>
+<li class="abottom">Hertford 3: emma.pritchard@hertford.ox.ac.uk</li>
+<li class="atop">Wadham 12: geetanjali.normandale@wadh.ox.ac.uk</li>
+<li class="abottom">Pmb 18: jenny.sanford@pmb.ox.ac.uk</li>
+<li class="atop">Magd JCR 11: quentin.spencer-harper@magd.ox.ac.uk</li>
+<li class="abottom">Magd JCR 17: samuel.lowe@magd.ox.ac.uk</li>
+<li class="atop">St Benets 1: daniel.draper@stb.ox.ac.uk</li>
+<li class="abottom">Blank</li>
+<li class="atop">Keble MCR 4: lark.greenwald@keble.ox.ac.uk</li>
+<li class="abottom">New 1: adam.chekroud@new.ox.ac.uk</li>
+<li class="atop">Corpus 1: samuel.robberts@ccc.ox.ac.uk</li>
+<li class="abottom">Magd JCR 8: henry.watson@magd.ox.ac.uk</li>
+<li class="atop">Wolfson 1: christopher.trisos@wolfson.ox.ac.uk</li>
+<li class="abottom">Pmb 7: samuel.elwin@pmb.ox.ac.uk</li>
+<li class="atop">Keble JCR 10: mia.baise@keble.ox.ac.uk</li>
+<li class="abottom">Trinity 20: richard.lobo@trinity.ox.ac.uk</li>
+<li class="atop">New 21: victoria.clayton@new.ox.ac.uk</li>
+<li class="abottom">St Catz 17: sagar.shah@stcatz.ox.ac.uk</li>
+<li class="atop">Exeter 4: david.donaghy@exeter.ox.ac.uk</li>
+<li class="abottom">Magd JCR 13: mohammad.wadud@magd.ox.ac.uk</li>
+<li class="atop">Balliol MCR 14: william.musker@balliol.ox.ac.uk</li>
+<li class="abottom">Queens 3: carl.jones@queens.ox.ac.uk</li>
+<li class="atop">Mans 2: rehan.deen@mansfield.ox.ac.uk</li>
+<li class="abottom">St Hughs 2: michael.holloway@st-hughs.ox.ac.uk</li>
+<li class="atop">Blank</li>
+<li class="abottom">Keble JCR 20: seamus.ohagan@keble.ox.ac.uk</li>
+<li class="atop">New 26: ilya.levantis@new.ox.ac.uk</li>
+<li class="abottom">Keble JCR 21: michael.leung@keble.ox.ac.uk</li>
+<li class="atop">Oriel 11: maria.bergquist@oriel.ox.ac.uk</li>
+<li class="abottom">St Peters 2: oliver.bristowe@spc.ox.ac.uk</li>
+<li class="atop">LMH 2: anna.thompson@lmh.ox.ac.uk</li>
+<li class="abottom">St Benets 3: orme.clarke@stb.ox.ac.uk</li>
+<li class="atop">Merton 6: matthew.lloyd@merton.ox.ac.uk</li>
+<li class="abottom">ChCh 13: george.huntley@chch.ox.ac.uk</li>
+<li class="atop">Brasenose 13: gareth.mellon@sbs.ox.ac.uk</li>
+<li class="abottom">St Catz 8: matthew.reynolds@stcatz.ox.ac.uk</li>
+<li class="atop">Worc 33: sarah.payne@worc.ox.ac.uk</li>
+<li class="abottom">Merton 11: samuel.dickinson@merton.ox.ac.uk</li>
+<li class="atop">Wadham 7: sean.bullock@wadh.ox.ac.uk</li>
+<li class="abottom">Teddy Hall 7: felix.brown@seh.ox.ac.uk</li>
+<li class="atop">Worc 16: hannah.goodier@worc.ox.ac.uk</li>
+<li class="abottom">Queens 16: henry.beg@queens.ox.ac.uk</li>
+<li class="atop">Trinity 8: thomas.robertson@trinity.ox.ac.uk</li>
+<li class="abottom">Corpus 3: sophie.baggott@ccc.ox.ac.uk</li>
+<li class="atop">St Peters 8: mark.whitgift@spc.ox.ac.uk</li>
+<li class="abottom">Mans 25: caroline.voldstad@mansfield.ox.ac.uk</li>
+<li class="atop">Mans 21: timothy.smith@mansfield.ox.ac.uk</li>
+<li class="abottom">St Catz 5: may.anderson91@googlemail.com</li>
+<li class="atop">Merton 7: emma.loftus@merton.ox.ac.uk</li>
+<li class="abottom">Trinity 11: nathan.mulcock@trinity.ox.ac.uk</li>
+<li class="atop">Balliol JCR 11: paul.moroz@balliol.ox.ac.uk</li>
+<li class="abottom">Univ 8: joseph.saxby@univ.ox.ac.uk</li>
+<li class="atop">Worc 1: jerome.wicker@worc.ox.ac.uk</li>
+<li class="abottom">Keble MCR 1: daniel.guinness@keble.ox.ac.uk</li>
+<li class="atop">Mans 19: james.burnett@mansfield.ox.ac.uk</li>
+<li class="abottom">St Annes 1</li>
+<li class="atop">Magd MCR 1: andrew.arceci@magd.ox.ac.uk</li>
+<li class="abottom">Trinity 1: joseph.robinson@trinity.ox.ac.uk</li>
+<li class="atop">Balliol MCR 5: ramtinamin@gmail.com</li>
+<li class="abottom">Magd JCR 2: joseph.lea@magd.ox.ac.uk</li>
+<li class="atop">ChCh 12: oliver.schofield@chch.ox.ac.uk</li>
+<li class="abottom">Magd JCR 19: jakob.berry@magd.ox.ac.uk</li>
+<li class="atop">Queens 14: eugene.hind@queens.ox.ac.uk</li>
+<li class="abottom">Brasenose 7: samh21@hotmail.co.uk</li>
+<li class="atop">Pmb 32: tyrone.steele@pmb.ox.ac.uk</li>
+<li class="abottom">New 17: rosalind.polya@new.ox.ac.uk</li>
+<li class="atop">Trinity 19: priya.manwaring@trinity.ox.ac.uk</li>
+<li class="abottom">St Peters 3: catherine.born@spc.ox.ac.uk</li>
+<li class="atop">Trinity 17: christopher.holcroft@trinity.ox.ac.uk</li>
+<li class="abottom">ChCh 9: lawrence.houldsworth@chch.ox.ac.uk</li>
+<li class="atop">Pmb 1: andris.rudzitis@pmb.ox.ac.uk</li>
+<li class="abottom">Blank</li>
+<li class="atop">St Catz 3: linda.greaves@stcatz.ox.ac.uk</li>
+<li class="abottom">Ruskin 2: oliver.collins@balliol.ox.ac.uk</li>
+<li class="atop">Keble MCR 6: sonia.salimon@keble.ox.ac.uk</li>
+<li class="abottom">Worc 10: james.price@worc.ox.ac.uk</li>
+<li class="atop">Pmb 24: charlotte.mostertz@pmb.ox.ac.uk</li>
+<li class="abottom">Exeter 9: rebecca.frew@exeter.ox.ac.uk</li>
+<li class="atop">Worc 11: ian.chan@worc.ox.ac.uk</li>
+<li class="abottom">St Johns 1: stuart.rowland@sjc.ox.ac.uk</li>
+<li class="atop">St Peters 10: michael.peet@spc.ox.ac.uk</li>
+<li class="abottom">Pmb 10: chloe.huckstep@pmb.ox.ac.uk</li>
+<li class="atop">St Catz 19: daniel.owen@stcatz.ox.ac.uk</li>
+<li class="abottom">St Johns 3: thomas.ough@sjc.ox.ac.uk</li>
+<li class="atop">Merton 4: martin.lester@maths.ox.ac.uk</li>
+<li class="abottom">Brasenose 19: james.wills@bnc.ox.ac.uk</li>
+<li class="atop">Exeter 6: jake.jacobs@exeter.ox.ac.uk</li>
+<li class="abottom">Keble JCR 9: daniel.ginger@keble.ox.ac.uk</li>
+<li class="atop">New 5: henry.taylor@new.ox.ac.uk</li>
+<li class="abottom">Magd JCR 5: daniel.greenwood@magd.ox.ac.uk</li>
+<li class="atop">Worc 31: andrew.davies@worc.ox.ac.uk</li>
+<li class="abottom">Oriel 12: helen.belgranooperto@oriel.ox.ac.uk</li>
+<li class="atop">Keble JCR 22: cwhite.0392@gmail.com</li>
+<li class="abottom">St Catz 24: jack.graham@stcatz.ox.ac.uk</li>
+<li class="atop">St Catz 18: rosemary.bridson@stcatz.ox.ac.uk</li>
+<li class="abottom">Wadham 21: chloe.duke@wadh.ox.ac.uk</li>
+<li class="atop">St Catz 7: scott.tully@stcatz.ox.ac.uk</li>
+<li class="abottom">Worc 20: lucy.payne@worc.ox.ac.uk</li>
+<li class="atop">Keble JCR 12: amrita.ahmed@keble.ox.ac.uk</li>
+<li class="abottom">Pmb 19: danielle.kijewski@pmb.ox.ac.uk</li>
+<li class="atop">Exeter 19: michael.dunne@exeter.ox.ac.uk</li>
+<li class="abottom">Univ 9: paulina.ivanova@univ.ox.ac.uk</li>
+<li class="atop">Worc 25: keir.pearson@worc.ox.ac.uk</li>
+<li class="abottom">Mans 1: andrew.seaton@mansfield.ox.ac.uk</li>
+<li class="atop">St Hildas 4: callyane.desroches@st-hildas.ox.ac.uk</li>
+<li class="abottom">Exeter 12: emily.mcallister@exeter.ox.ac.uk</li>
+<li class="atop">Mans 16: samantha.hoffmann@mansfield.ox.ac.uk</li>
+<li class="abottom">Magd JCR 23: sophie.roper@magd.ox.ac.uk</li>
+<li class="atop">Worc 4: charles.davies@worc.ox.ac.uk</li>
+<li class="abottom">ChCh 5: charles.bridge@chch.ox.ac.uk</li>
+<li class="atop">St Catz 26: joanna.harrall@stcatz.ox.ac.uk</li>
+<li class="abottom">St Peters 4: keir.edwards@spc.ox.ac.uk</li>
+<li class="atop">Lincoln 6: jack.eaton@lincoln.ox.ac.uk</li>
+<li class="abottom">Merton 1: ben.challen@merton.ox.ac.uk</li>
+<li class="atop">Brasenose 10: tom.kent@bnc.ox.ac.uk</li>
+<li class="abottom">Magd JCR 16: alyssa.stansbury@magd.ox.ac.uk</li>
+<li class="atop">Brasenose 12: edward.bonnell@bnc.ox.ac.uk</li>
+<li class="abottom">Trinity 21: benjamin.dive@trinity.ox.ac.uk</li>
+<li class="atop">Keble JCR 6: calypso.blaj@keble.ox.ac.uk</li>
+<li class="abottom">Balliol MCR 3: elizabeth.howe@balliol.ox.ac.uk</li>
+<li class="atop">Wadham 10: katherine.williams@wadh.ox.ac.uk</li>
+<li class="abottom">Hertford 2: alexandra.floyd@hertford.ox.ac.uk</li>
+<li class="atop">Trinity 9: charles.hirst@trinity.ox.ac.uk</li>
+<li class="abottom">Exeter 17: nicholas.altham@exeter.ox.ac.uk</li>
+<li class="atop">Exeter 8: simi.nijher@exeter.ox.ac.uk</li>
+<li class="abottom">Pmb 8: jonathan.page@pmb.ox.ac.uk</li>
+<li class="atop">Merton 10: khalil.davis@merton.ox.ac.uk</li>
+<li class="abottom">New 22: laura.kennedy@new.ox.ac.uk</li>
+<li class="atop">St Johns 6: fergus.butler-gallie@sjc.ox.ac.uk</li>
+<li class="abottom">New 6: elizabeth.mcmullan@new.ox.ac.uk</li>
+<li class="atop">Balliol JCR 4: will.tummon@balliol.ox.ac.uk</li>
+<li class="abottom">Pmb 23: claire.cocks@pmb.ox.ac.uk</li>
+<li class="atop">Mans 15: myles.coleman@mansfield.ox.ac.uk</li>
+<li class="abottom">Teddy Hall 3: richard.collins@seh.ox.ac.uk</li>
+<li class="atop">Exeter 1: tim.davies@exeter.ox.ac.uk</li>
+<li class="abottom">Blank</li>
+<li class="atop">Magd JCR 9: hamish.hunter@magd.ox.ac.uk</li>
+<li class="abottom">Brasenose 8: james.arnot@bnc.ox.ac.uk</li>
+<li class="atop">Pmb 14: james.hamel@pmb.ox.ac.uk</li>
+<li class="abottom">Merton 3: andrew.oflaherty@merton.ox.ac.uk</li>
+<li class="atop">Lincoln 2: edward.richards@lincoln.ox.ac.uk</li>
+<li class="abottom">Balliol MCR 1: urban.michael@gmail.com</li>
+<li class="atop">Keble JCR 23: andrew.paine@keble.ox.ac.uk</li>
+<li class="abottom">Brasenose 3: richard.sykes@bnc.ox.ac.uk</li>
+<li class="atop">LMH 3: issah.abdul-moomin@lmh.ox.ac.uk</li>
+<li class="abottom">Queens 8: denis.kent@queens.ox.ac.uk</li>
+<li class="atop">St Hildas 2: heather.mayer@st-hildas.ox.ac.uk</li>
+<li class="abottom">Harris M 5: julian.albert@hmc.ox.ac.uk</li>
+<li class="atop">New 4: robert.hunt@new.ox.ac.uk</li>
+<li class="abottom">Queens 10: thomas.watts@queens.ox.ac.uk</li>
+<li class="atop">Mans 7: rhiannon.jones@mansfield.ox.ac.uk</li>
+<li class="abottom">St Catz 14: molly.brown@stcatz.ox.ac.uk</li>
+<li class="atop">St Catz 2: douglas.trindade@stcatz.ox.ac.uk</li>
+<li class="abottom">Keble MCR 5: frank.boker@keble.ox.ac.uk</li>
+<li class="atop">Harris M 7: lois.sage@hmc.ox.ac.uk</li>
+<li class="abottom">St Benets 5: orme.clarke@stb.ox.ac.uk
+</li>
+<li class="atop">Teddy Hall 8: oliver.madgwick@seh.ox.ac.uk</li>
+<li class="abottom">Univ 6: ruth.hattersley@univ.ox.ac.uk</li>
+<li class="atop">Mans 8: enrica.biasi@mansfield.ox.ac.uk</li>
+<li class="abottom">Worc 19: patrick.scott@worc.ox.ac.uk</li>
+<li class="atop">Mans 27: bryce.mitsunaga@mansfield.ox.ac.uk</li>
+<li class="abottom">Magd JCR 10: alastair.sharp@magd.ox.ac.uk</li>
+<li class="atop">Mans 14: sophie.wilson@mansfield.ox.ac.uk</li>
+<li class="abottom">Queens 2: fred.woodcock@queens.ox.ac.uk</li>
+<li class="atop">Mans 18: joseph.dequay@mansfield.ox.ac.uk</li>
+<li class="abottom">Oriel 10: ross.finnie@oriel.ox.ac.uk</li>
+<li class="atop">Keble JCR 15: sarah.worsley@keble.ox.ac.uk</li>
+<li class="abottom">Mans 24: katri.piiparinen@mansfield.ox.ac.uk</li>
+<li class="atop">New 13: mischa.frankl-duval@new.ox.ac.uk</li>
+<li class="abottom">Pmb 20: louise.bond@pmb.ox.ac.uk</li>
+<li class="atop">Mans 12: amy.smith@mansfield.ox.ac.uk</li>
+<li class="abottom">Balliol MCR 9: barrydewitt@gmail.com</li>
+<li class="atop">ChCh 7: william.badham@chch.ox.ac.uk</li>
+<li class="abottom">Hertford 6: katie.agius@hertford.ox.ac.uk</li>
+<li class="atop">Balliol MCR 4: georgina.lang@balliol.ox.ac.uk</li>
+<li class="abottom">Wadham 5: nicholas.salmon@wadh.ox.ac.uk</li>
+<li class="atop">Teddy Hall 6: margery.infield@seh.ox.ac.uk</li>
+<li class="abottom">Wadham 14: rachel.januszewski@wadh.ox.ac.uk</li>
+<li class="atop">Ruskin 1: joel.scott-halkes@lmh.ox.ac.uk</li>
+<li class="abottom">Pmb 30: daniel.pennington@pmb.ox.ac.uk</li>
+<li class="atop">Somerville  3: olivia.moorby@some.ox.ac.uk</li>
+<li class="abottom">Brasenose 11: thomas.burton@bnc.ox.ac.uk</li>
+<li class="atop">Mans 22: samuel.nemzer@mansfield.ox.ac.uk</li>
+<li class="abottom">Jesus 1: toby.mather@jesus.ox.ac.uk</li>
+<li class="atop">St Peters 5: nakulkumar.patel@spc.ox.ac.uk</li>
+<li class="abottom">Magd JCR 24: leslie.bailey@magd.ox.ac.uk</li>
+<li class="atop">Exeter 18: catherine.gillespie@exeter.ox.ac.uk</li>
+<li class="abottom">Exeter 16: thomas.coy@exeter.ox.ac.uk</li>
+<li class="atop">Exeter 14: philip.kennedy@exeter.ox.ac.uk</li>
+<li class="abottom">Pmb 25: kayleigh.hubbard@pmb.ox.ac.uk</li>
+<li class="atop">Wadham 9: ed.klinger@wadh.ox.ac.uk</li>
+<li class="abottom">Pmb 29: abigail.scarlett@pmb.ox.ac.uk</li>
+<li class="atop">New 15: catherine.meenan@new.ox.ac.uk</li>
+<li class="abottom">Worc 34: robert.leonard@worc.ox.ac.uk</li>
+<li class="atop">Regents 5: harrison.denner@regents.ox.ac.uk</li>
+<li class="abottom">Queens 13: charles.baynham@queens.ox.ac.uk</li>
+<li class="atop">Queens 7: robert.griffiths@queens.ox.ac.uk</li>
+<li class="abottom">Merton 13: richard.millar@merton.ox.ac.uk</li>
+
+
+
+
+
+
+
+		
+</ul>
+
+<ul class="dtable"><li class="btitle"> Round 2 </li>
+<li class="btop">SEH 1</li>
+
+<li class="bbottom">New 8</li>
+
+<li class="btop">Harris M 4</li>
+
+<li class="bbottom">Pmb 16</li>
+
+<li class="btop">Magd JCR 6</li>
+
+<li class="bbottom">Wadham 3</li>
+
+<li class="btop">Harris M 1</li>
+
+<li class="bbottom">Pmb 9</li>
+
+<li class="btop">Exeter 15</li>
+
+<li class="bbottom">Oriel 3</li>
+
+<li class="btop">Green 2</li>
+
+<li class="bbottom">St Catz 10</li>
+
+<li class="btop">Queens 17</li>
+
+<li class="bbottom">Magd JCR 3</li>
+
+<li class="btop">Pmb 3</li>
+
+<li class="bbottom">ChCh 4</li>
+
+<li class="btop">St Peters 6</li>
+
+<li class="bbottom">Brase 15</li>
+
+<li class="btop">Worc 28</li>
+
+<li class="bbottom">Exeter 2</li>
+
+<li class="btop">New 7</li>
+
+<li class="bbottom">Hertford 4</li>
+
+<li class="btop">Trinity 4</li>
+
+<li class="bbottom">wadham 13</li>
+
+<li class="btop">Univ 1</li>
+
+<li class="bbottom">Worc 14</li>
+
+<li class="btop">Some  1</li>
+
+<li class="bbottom">Lincoln 7</li>
+
+<li class="btop">Pmb 2</li>
+
+<li class="bbottom">Magd JCR 1</li>
+
+<li class="btop">Worc 5</li>
+
+<li class="bbottom">Univ 3</li>
+
+<li class="btop">Oriel 1</li>
+
+<li class="bbottom">Merton 5</li>
+
+<li class="btop">Worc 12</li>
+
+<li class="bbottom">St Bennets 4</li>
+
+<li class="btop">Pmb 35</li>
+
+<li class="bbottom">Oriel 7</li>
+
+<li class="btop">New 9</li>
+
+<li class="bbottom">ChCh 6</li>
+
+<li class="btop">Worc 13</li>
+
+<li class="bbottom">St Hughs 1</li>
+
+<li class="btop">Regents 4</li>
+
+<li class="bbottom">Pmb 11</li>
+
+<li class="btop">Magd JCR 25</li>
+
+<li class="bbottom">Brasenose 2</li>
+
+<li class="btop">Balliol JCR 8</li>
+
+<li class="bbottom">Wadham 1</li>
+
+<li class="btop">Jesus 2</li>
+
+<li class="bbottom">New 28</li>
+
+<li class="btop">Keble J 3</li>
+
+<li class="bbottom">Green 1</li>
+
+<li class="btop">Jesus 9</li>
+
+<li class="bbottom">Wadham 16</li>
+
+<li class="btop">Jesus 13</li>
+
+<li class="bbottom">New 24</li>
+
+<li class="btop">Univ 7</li>
+
+<li class="bbottom">St Catz 9</li>
+
+<li class="btop">Univ MCR 1</li>
+
+<li class="bbottom">Wolfson 3</li>
+
+<li class="btop">Regents 1</li>
+
+<li class="bbottom">Balliol J 3</li>
+
+<li class="btop">Magd J 14</li>
+
+<li class="bbottom">Wadham 18</li>
+
+<li class="btop">Keble JCR 1</li>
+
+<li class="bbottom">Wadham 6</li>
+
+<li class="btop">Queens 5</li>
+
+<li class="bbottom">Corpus 4</li>
+
+<li class="btop">Trinity 14</li>
+
+<li class="bbottom">Corpus 2</li>
+
+<li class="btop">Harris M 2</li>
+
+<li class="bbottom">Merton 2</li>
+
+<li class="btop">ChCh 8</li>
+
+<li class="bbottom">Jesus 3</li>
+
+<li class="btop">Teddy Hall 10</li>
+
+<li class="bbottom">Worc 26</li>
+
+<li class="btop">Mans 9</li>
+
+<li class="bbottom">Mans 13</li>
+
+<li class="btop">Brasenose 14</li>
+
+<li class="bbottom">Somerville  5</li>
+
+<li class="btop">Pmb 4</li>
+
+<li class="bbottom">Queens 4</li>
+
+<li class="btop">LMH 1</li>
+
+<li class="bbottom">ChCh 10</li>
+
+<li class="btop">Exeter 11</li>
+
+<li class="bbottom">Merton 9</li>
+
+<li class="btop">Balliol J 7</li>
+
+<li class="bbottom">Balliol M 8</li>
+
+<li class="btop">Exeter 3</li>
+
+<li class="bbottom">Mans 3</li>
+
+<li class="btop">Queens 6</li>
+
+<li class="bbottom">Lincoln 1</li>
+
+<li class="btop">Oriel 6</li>
+
+<li class="bbottom">St Hildas 1</li>
+
+<li class="btop">St Hughs 3</li>
+
+<li class="bbottom">Wadham 2</li>
+
+<li class="btop">New 2</li>
+
+<li class="bbottom">Oriel 16</li>
+
+<li class="btop">Queens 15</li>
+
+<li class="bbottom">Jesus 15</li>
+
+<li class="btop">Som  7</li>
+
+<li class="bbottom">Balliol J 1</li>
+
+<li class="btop">Trinity M 2</li>
+
+<li class="bbottom">Wadham 11</li>
+
+<li class="btop">Queens 18</li>
+
+<li class="bbottom">Som  8</li>
+
+<li class="btop">Jesus 4</li>
+
+<li class="bbottom">Worc 23</li>
+
+<li class="btop">Queens 1</li>
+
+<li class="bbottom">Ch Ch 2</li>
+
+<li class="btop">Jesus 12</li>
+
+<li class="bbottom">Worc 17</li>
+
+<li class="btop">Wadham 17</li>
+
+<li class="bbottom">Mans 26</li>
+
+<li class="btop">Pmb 13</li>
+
+<li class="bbottom">New 25</li>
+
+<li class="btop">Keble J 8</li>
+
+<li class="bbottom">Univ 10</li>
+
+<li class="btop">Worc 6</li>
+
+<li class="bbottom">Balliol M 2</li>
+
+<li class="btop">Magd 7</li>
+
+<li class="bbottom">Trinity 6</li>
+
+<li class="btop">Balliol MCR 12</li>
+
+<li class="bbottom">St Catz 12</li>
+
+<li class="btop">Wolfson 2</li>
+
+<li class="bbottom">Mans 20</li>
+
+<li class="btop">St Catz 4</li>
+
+<li class="bbottom">Worc 3</li>
+
+<li class="btop">Trinity MCR 1</li>
+
+<li class="bbottom">Mans 11</li>
+
+<li class="btop">Queens 11</li>
+
+<li class="bbottom">Pmb 37</li>
+
+<li class="btop">Univ 11</li>
+
+<li class="bbottom">New 3</li>
+
+<li class="btop">ChCh 1</li>
+
+<li class="bbottom">Oriel 2</li>
+
+<li class="btop">New 23</li>
+
+<li class="bbottom">Keble JCR 17</li>
+
+<li class="btop">SEH 5</li>
+
+<li class="bbottom">Jesus 11</li>
+
+<li class="btop">Trinity 2</li>
+
+<li class="bbottom">Queens 12</li>
+
+<li class="btop">Keble MCR 2</li>
+
+<li class="bbottom">Balliol J 5</li>
+
+<li class="btop">Worc 2</li>
+
+<li class="bbottom">Wadham 8</li>
+
+<li class="btop">Wadham 4</li>
+
+<li class="bbottom">Teddy Hall 2</li>
+
+<li class="btop">Pmb 31</li>
+
+<li class="bbottom">St Catz 11</li>
+
+<li class="btop">Balliol M 10</li>
+
+<li class="bbottom">Trinity 5</li>
+
+<li class="btop">Jesus 10</li>
+
+<li class="bbottom">St Peters 9</li>
+
+<li class="btop">Pmb 21</li>
+
+<li class="bbottom">New 10</li>
+
+<li class="btop">Jesus 5</li>
+
+<li class="bbottom">Hertford 3</li>
+
+<li class="btop">Wadham 12</li>
+
+<li class="bbottom">Magd J 11</li>
+
+<li class="btop">St Benets 1</li>
+
+<li class="bbottom">New 1</li>
+
+<li class="btop">Magd JCR 8</li>
+
+<li class="bbottom">Wolfson 1</li>
+
+<li class="btop">Trinity 20</li>
+
+<li class="bbottom">St Catz 17</li>
+
+<li class="btop">Exeter 4</li>
+
+<li class="bbottom">Balliol MCR 14</li>
+
+<li class="btop">Mans 2</li>
+
+<li class="bbottom">Keble JCR 20</li>
+
+<li class="btop">Keble J 21</li>
+
+<li class="bbottom">St Peters 2</li>
+
+<li class="btop">LMH 2</li>
+
+<li class="bbottom">ChCh 13</li>
+
+<li class="btop">St Catz 8</li>
+
+<li class="bbottom">Worc 33</li>
+
+<li class="btop">SEH 7</li>
+
+<li class="bbottom">Queens 16</li>
+
+<li class="btop">Trinity 8</li>
+
+<li class="bbottom">St Peters 8</li>
+
+<li class="btop">Mans 21</li>
+
+<li class="bbottom">Trinity 11</li>
+
+<li class="btop">Univ 8</li>
+
+<li class="bbottom">Keble MCR 1</li>
+
+<li class="btop">Mans 19</li>
+
+<li class="bbottom">Trinity 1</li>
+
+<li class="btop">Magd J 2</li>
+
+<li class="bbottom">ChCh 12</li>
+
+<li class="btop">Brasenose 7</li>
+
+<li class="bbottom">New 17</li>
+
+<li class="btop">Trinity 19</li>
+
+<li class="bbottom">Trin 17</li>
+
+<li class="btop">Pmb 1</li>
+
+<li class="bbottom">Ruskin 2</li>
+
+<li class="btop">Keble MCR 6</li>
+
+<li class="bbottom">Exeter 9</li>
+
+<li class="btop">Worc 11</li>
+
+<li class="bbottom">St Peters 10</li>
+
+<li class="btop">St Johns 3</li>
+
+<li class="bbottom">Merton 4</li>
+
+<li class="btop">Keble J 9</li>
+
+<li class="bbottom">Magd J 5</li>
+
+<li class="btop">Worc 31</li>
+
+<li class="bbottom">Keble J 22</li>
+
+<li class="btop">Wadham 21</li>
+
+<li class="bbottom">St Catz 7</li>
+
+<li class="btop">Pmb 19</li>
+
+<li class="bbottom">Exeter 19</li>
+
+<li class="btop">Worc 25</li>
+
+<li class="bbottom">St Hildas 4</li>
+
+<li class="btop">Magd J 23</li>
+
+<li class="bbottom">Worc 4</li>
+
+<li class="btop">St Peters 4</li>
+
+<li class="bbottom">Merton 1</li>
+
+<li class="btop">Brase 10</li>
+
+<li class="bbottom">Brasenose 12</li>
+
+<li class="btop">Balliol MCR 3</li>
+
+<li class="bbottom">Wadham 10</li>
+
+<li class="btop">Trinity 9</li>
+
+<li class="bbottom">Exeter 8</li>
+
+<li class="btop">Merton 10</li>
+
+<li class="bbottom">New 6</li>
+
+<li class="btop">Balliol J 4</li>
+
+<li class="bbottom">SEH 3</li>
+
+<li class="btop">Exeter 1</li>
+
+<li class="bbottom">Magd JCR 9</li>
+
+<li class="btop">Pmb 14</li>
+
+<li class="bbottom">Balliol MCR 1</li>
+
+<li class="btop">Brase 3</li>
+
+<li class="bbottom">Queens 8</li>
+
+<li class="btop">St Hildas 2</li>
+
+<li class="bbottom">New 4</li>
+
+<li class="btop">St Catz 14</li>
+
+<li class="bbottom">St Catz 2</li>
+
+<li class="btop">STB 5</li>
+
+<li class="bbottom">SEH 8</li>
+
+<li class="btop">Worc 19</li>
+
+<li class="bbottom">Mans 27</li>
+
+<li class="btop">Queens 2</li>
+
+<li class="bbottom">Mans 18</li>
+
+<li class="btop">Mans 24</li>
+
+<li class="bbottom">Pmb 20</li>
+
+<li class="btop">Balliol M 9</li>
+
+<li class="bbottom">ChCh 7</li>
+
+<li class="btop">Balliol MCR 4</li>
+
+<li class="bbottom">Wadham 14</li>
+
+<li class="btop">Pmb 30</li>
+
+<li class="bbottom">Some  3</li>
+
+<li class="btop">Jesus 1</li>
+
+<li class="bbottom">St Peters 5</li>
+
+<li class="btop">Exeter 16</li>
+
+<li class="bbottom">Pmb 25</li>
+
+<li class="btop">Wadham 9</li>
+
+<li class="bbottom">New 15</li>
+
+<li class="btop">Regents 5</li>
+
+<li class="bbottom">Merton 13</li>
+</ul>
+
+<ul class="dtable"><li class="btitle"> Round 3 </li>
+<li class="ctop">SEH 1</li>
+
+
+
+<li class="cbottom">Harris M 4</li>
+
+
+
+<li class="ctop">Wadham 3</li>
+
+
+
+<li class="cbottom">Harris M 1</li>
+
+
+
+<li class="ctop">Oriel 3</li>
+
+
+
+<li class="cbottom">Green 2</li>
+
+
+
+<li class="ctop">Madg J 3</li>
+
+
+
+<li class="cbottom">ChCh 4</li>
+
+
+
+<li class="ctop">St Peters 6</li>
+
+
+
+<li class="cbottom">Exeter 2</li>
+
+
+
+<li class="ctop">New 7</li>
+
+
+
+<li class="cbottom">Trinity 4</li>
+
+
+
+<li class="ctop">Univ 1</li>
+
+
+
+<li class="cbottom">Some  1</li>
+
+
+
+<li class="ctop">Pmb 2</li>
+
+
+
+<li class="cbottom">Worc 5</li>
+
+
+
+<li class="ctop">Oriel 1</li>
+
+
+
+<li class="cbottom">Worc 12</li>
+
+
+
+<li class="ctop">Pmb 35</li>
+
+
+
+<li class="cbottom">New 9</li>
+
+
+
+<li class="ctop">Worc 13</li>
+
+
+
+<li class="cbottom">Pmb 11</li>
+
+
+
+<li class="ctop">Brasenose 2</li>
+
+
+
+<li class="cbottom">Balliol JCR 8</li>
+
+
+
+<li class="ctop">Jesus 2</li>
+
+
+
+<li class="cbottom">Green 1</li>
+
+
+
+<li class="ctop">Wadham 16</li>
+
+
+
+<li class="cbottom">New 24</li>
+
+
+
+<li class="ctop">Univ 7</li>
+
+
+
+<li class="cbottom">Univ MCR 1</li>
+
+
+
+<li class="ctop">Balliol J 3</li>
+
+
+
+<li class="cbottom">Madg J 14</li>
+
+
+
+<li class="ctop">Keble JCR 1</li>
+
+
+
+<li class="cbottom">Corpus 4</li>
+
+
+
+<li class="ctop">Corpus 2</li>
+
+
+
+<li class="cbottom">Merton 2</li>
+
+
+
+<li class="ctop">ChCh 8</li>
+
+
+
+<li class="cbottom">SEH 10</li>
+
+
+
+<li class="ctop">Mans 9</li>
+
+
+
+<li class="cbottom">Somerville  5</li>
+
+
+
+<li class="ctop">Pmb 4</li>
+
+
+
+<li class="cbottom">LMH 1</li>
+
+
+
+<li class="ctop">Merton 9</li>
+
+
+
+<li class="cbottom">Balliol M 8</li>
+
+
+
+<li class="ctop">Mans 3</li>
+
+
+
+<li class="cbottom">Lincoln 1</li>
+
+
+
+<li class="ctop">St Hildas 1</li>
+
+
+
+<li class="cbottom">Wadham 2</li>
+
+
+
+<li class="ctop">New 2</li>
+
+
+
+<li class="cbottom">Jesus 15</li>
+
+
+
+<li class="ctop">Balliol J 1</li>
+
+
+
+<li class="cbottom">Trinity M 2</li>
+
+
+
+<li class="ctop">Som 8</li>
+
+
+
+<li class="cbottom">Worc 23</li>
+
+
+
+<li class="ctop">Queens 1</li>
+
+
+
+<li class="cbottom">Worc 17</li>
+
+
+
+<li class="ctop">Mans 26</li>
+
+
+
+<li class="cbottom">Pmb 13</li>
+
+
+
+<li class="ctop">Univ 10</li>
+
+
+
+<li class="cbottom">Worc 6</li>
+
+
+
+<li class="ctop">Magd 7</li>
+
+
+
+<li class="cbottom">Balliol MCR 12</li>
+
+
+
+<li class="ctop">Wolfson 2</li>
+
+
+
+<li class="cbottom">Worc 3</li>
+
+
+
+<li class="ctop">Trinity MCR 1</li>
+
+
+
+<li class="cbottom">Queens 11</li>
+
+
+
+<li class="ctop">New 3</li>
+
+
+
+<li class="cbottom">Oriel 2</li>
+
+
+
+<li class="ctop">Keble JCR 17</li>
+
+
+
+<li class="cbottom">Jesus 11</li>
+
+
+
+<li class="ctop">Trinity 2</li>
+
+
+
+<li class="cbottom">Keble MCR 2</li>
+
+
+
+<li class="ctop">Worc 2</li>
+
+
+
+<li class="cbottom">Teddy Hall 2</li>
+
+
+
+<li class="ctop">St Catz 11</li>
+
+
+
+<li class="cbottom">Trinity 5</li>
+
+
+
+<li class="ctop">St Peters 9</li>
+
+
+
+<li class="cbottom">New 10</li>
+
+
+
+<li class="ctop">Jesus 5</li>
+
+
+
+<li class="cbottom">Wadham 12</li>
+
+
+
+<li class="ctop">STB 1</li>
+
+
+
+<li class="cbottom">Wolfson 1</li>
+
+
+
+<li class="ctop">Trinity 20</li>
+
+
+
+<li class="cbottom">Balliol MCR 14</li>
+
+
+
+<li class="ctop">Keble JCR 20</li>
+
+
+
+<li class="cbottom">St Peters 2</li>
+
+
+
+<li class="ctop">ChCh 13</li>
+
+
+
+<li class="cbottom">Worc 33</li>
+
+
+
+<li class="ctop">SEH 7</li>
+
+
+
+<li class="cbottom">St Peters 8</li>
+
+
+
+<li class="ctop">Trinity 11</li>
+
+
+
+<li class="cbottom">Keble MCR 1</li>
+
+
+
+<li class="ctop">Trinity 1</li>
+
+
+
+<li class="cbottom">Magd J 2</li>
+
+
+
+<li class="ctop">New 17</li>
+
+
+
+<li class="cbottom">Trin 19</li>
+
+
+
+<li class="ctop">Pmb 1</li>
+
+
+
+<li class="cbottom">Exeter 9</li>
+
+
+
+<li class="ctop">Worc 11</li>
+
+
+
+<li class="cbottom">Merton 4</li>
+
+
+
+<li class="ctop">Madg J 5</li>
+
+
+
+<li class="cbottom">Worc 31</li>
+
+
+
+<li class="ctop">Wadham 21</li>
+
+
+
+<li class="cbottom">Exeter 19</li>
+
+
+
+<li class="ctop">St Hildas 4</li>
+
+
+
+<li class="cbottom">Worc 4</li>
+
+
+
+<li class="ctop">Merton 1</li>
+
+
+
+<li class="cbottom">Brasenose 12</li>
+
+
+
+<li class="ctop">Wadham 10</li>
+
+
+
+<li class="cbottom">Trinity 9</li>
+
+
+
+<li class="ctop">New 6</li>
+
+
+
+<li class="cbottom">SEH 3</li>
+
+
+
+<li class="ctop">Exeter 1</li>
+
+
+
+<li class="cbottom">Pmb 14</li>
+
+
+
+<li class="ctop">Brase 3</li>
+
+
+
+<li class="cbottom">New 4</li>
+
+
+
+<li class="ctop">St Catz 2</li>
+
+
+
+<li class="cbottom">STB 5</li>
+
+
+
+<li class="ctop">Mans 27</li>
+
+
+
+<li class="cbottom">Queens 2</li>
+
+
+
+<li class="ctop">Mans 24</li>
+
+
+
+<li class="cbottom">ChCh 7</li>
+
+
+
+<li class="ctop">Wadham 14</li>
+
+
+
+<li class="cbottom">Pmb 30</li>
+
+
+
+<li class="ctop">St Peters 5</li>
+
+
+
+<li class="cbottom">Exeter 16</li>
+
+
+
+<li class="ctop">Wadham 9</li>
+
+
+
+<li class="cbottom">Merton 13</li>
+</ul>
+
+<ul class="dtable"><li class="btitle"> Round 4 </li>
+<li class="dtop">Harris M 4</li>
+
+
+
+
+
+
+
+<li class="dbottom">Harris M 1</li>
+
+
+
+
+
+
+
+<li class="dtop">Oriel 3</li>
+
+
+
+
+
+
+
+<li class="dbottom">Madg J 3</li>
+
+
+
+
+
+
+
+<li class="dtop">St Peters 6</li>
+
+
+
+
+
+
+
+<li class="dbottom">Trinity 4</li>
+
+
+
+
+
+
+
+<li class="dtop">Univ 1</li>
+
+
+
+
+
+
+
+<li class="dbottom">Worc 5</li>
+
+
+
+
+
+
+
+<li class="dtop">Oriel 1</li>
+
+
+
+
+
+
+
+<li class="dbottom">Pmb 35</li>
+
+
+
+
+
+
+
+<li class="dtop">Pmb 11</li>
+
+
+
+
+
+
+
+<li class="dbottom">Balliol JCR 8</li>
+
+
+
+
+
+
+
+<li class="dtop">Green 1</li>
+
+
+
+
+
+
+
+<li class="dbottom">Wadham 16</li>
+
+
+
+
+
+
+
+<li class="dtop">Univ MCR 1</li>
+
+
+
+
+
+
+
+<li class="dbottom">Madg J 14</li>
+
+
+
+
+
+
+
+<li class="dtop">Keble JCR 1</li>
+
+
+
+
+
+
+
+<li class="dbottom">Merton 2</li>
+
+
+
+
+
+
+
+<li class="dtop">ChCh 8</li>
+
+
+
+
+
+
+
+<li class="dbottom">Mans 9</li>
+
+
+
+
+
+
+
+<li class="dtop">LMH 1</li>
+
+
+
+
+
+
+
+<li class="dbottom">Merton 9</li>
+
+
+
+
+
+
+
+<li class="dtop">Mans 3</li>
+
+
+
+
+
+
+
+<li class="dbottom">St Hildas 1</li>
+
+
+
+
+
+
+
+<li class="dtop">New 2</li>
+
+
+
+
+
+
+
+<li class="dbottom">Trinity M 2</li>
+
+
+
+
+
+
+
+<li class="dtop">Som 8</li>
+
+
+
+
+
+
+
+<li class="dbottom">Queens 1</li>
+
+
+
+
+
+
+
+<li class="dtop">Mans 26</li>
+
+
+
+
+
+
+
+<li class="dbottom">Worc 6</li>
+
+
+
+
+
+
+
+<li class="dtop">Balliol MCR 12</li>
+
+
+
+
+
+
+
+<li class="dbottom">Worc 3</li>
+
+
+
+
+
+
+
+<li class="dtop">Trinity MCR 1</li>
+
+
+
+
+
+
+
+<li class="dbottom">Oriel 2</li>
+
+
+
+
+
+
+
+<li class="dtop">Jesus 11</li>
+
+
+
+
+
+
+
+<li class="dbottom">Trinity 2</li>
+
+
+
+
+
+
+
+<li class="dtop">Worc 2</li>
+
+
+
+
+
+
+
+<li class="dbottom">Trinity 5</li>
+
+
+
+
+
+
+
+<li class="dtop">New 10</li>
+
+
+
+
+
+
+
+<li class="dbottom">Wadham 12</li>
+
+
+
+
+
+
+
+<li class="dtop">STB 1</li>
+
+
+
+
+
+
+
+<li class="dbottom">Trinity 20</li>
+
+
+
+
+
+
+
+<li class="dtop">St Peters 2</li>
+
+
+
+
+
+
+
+<li class="dbottom">ChCh 13</li>
+
+
+
+
+
+
+
+<li class="dtop">St Peters 8</li>
+
+
+
+
+
+
+
+<li class="dbottom">Keble MCR 1</li>
+
+
+
+
+
+
+
+<li class="dtop">Trinity 1</li>
+
+
+
+
+
+
+
+<li class="dbottom">Trin 19</li>
+
+
+
+
+
+
+
+<li class="dtop">Pmb 1</li>
+
+
+
+
+
+
+
+<li class="dbottom">Merton 4</li>
+
+
+
+
+
+
+
+<li class="dtop">Worc 31</li>
+
+
+
+
+
+
+
+<li class="dbottom">Wadham 21</li>
+
+
+
+
+
+
+
+<li class="dtop">Worc 4</li>
+
+
+
+
+
+
+
+<li class="dbottom">Brasenose 12</li>
+
+
+
+
+
+
+
+<li class="dtop">Trinity 9</li>
+
+
+
+
+
+
+
+<li class="dbottom">SEH 3</li>
+
+
+
+
+
+
+
+<li class="dtop">Exeter 1</li>
+
+
+
+
+
+
+
+<li class="dbottom">New 4</li>
+
+
+
+
+
+
+
+<li class="dtop">STB 5</li>
+
+
+
+
+
+
+
+<li class="dbottom">Queens 2</li>
+
+
+
+
+
+
+
+<li class="dtop">ChCh 7</li>
+
+
+
+
+
+
+
+<li class="dbottom">Pmb 30</li>
+
+
+
+
+
+
+
+<li class="dtop">St Peters 5</li>
+
+
+
+
+
+
+
+<li class="dbottom">Merton 13</li>
+
+
+</ul>
+
+<ul class="dtable"><li class="btitle"> Round 5 </li>
+<li class="etop">Harris M 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Oriel 3</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">Trinity 4</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Univ 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">Oriel 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Balliol JCR 8</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">Green 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Madg J 14</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">Keble JCR 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Mans 9</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">LMH 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">St Hildas 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">Trinity M 2</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Queens 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">Worc 6</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Worc 3</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">Trinity MCR 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Trinity 2</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">Worc 2</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Wadham 12</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">STB 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">St Peters 2</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">Keble MCR 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Trinity 1</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">Merton 4</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Worc 31</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">Brasenose 12</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Trinity 9</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">New 4</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">STB 5</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="etop">ChCh 7</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="ebottom">Merton 13</li>
+
+
+
+</ul>
+
+<ul class="dtable"><li class="btitle"> Round 6 </li>
+<li class="ftop">Oriel 3 </li><li class="fbottom">Trinity 4  </li>
+<li class="ftop">Oriel 1 </li><li class="fbottom">Magd J 14  </li>
+<li class="ftop">Mans 9 </li><li class="fbottom">St Hildas 1 </li>
+<li class="ftop">Queens 1 </li><li class="fbottom">Worc 3 </li>
+<li class="ftop">Trinity MCR 1</li><li class="fbottom">Worc 2  </li>
+<li class="ftop">STB 1 </li><li class="fbottom">Keble MCR 1 </li>
+<li class="ftop">Merton 4 </li><li class="fbottom">Brasenose 12 </li>
+<li class="ftop">STB 5 </li>
+<li class="fbottom">ChCh 7 </li>
+
+
+
+</ul>
+
+<ul class="dtable">
+
+<li class="btitle"> Round 7 </li>
+
+
+<li class="gtop">Oriel 3 </li>
+
+
+<li class="gbottom"> Magd J 14 </li>
+
+
+<li class="gtop">Mans 9</li>
+
+
+<li class="gbottom">Queens 1</li>
+
+
+<li class="gtop">Trinity MCR 1</li>
+
+
+<li class="gbottom">Keble MCR 1</li>
+
+
+<li class="gtop">Brasenose 12</li>
+
+
+<li class="gbottom">STB 5</li>
+</ul>
+
+
+
+<ul class="dtable"><li class="btitle"> Round 8 </li>
+
+
+<li class="htop">Oriel 3</li>
+<li class="hbottom"> Mans 9</li>
+
+
+<li class="htop">Keble MCR 1</li>
+<li class="hbottom"> Brasenose 12 </li>
+
+
+</ul>
+
+<ul class="dtable"><li class="btitle"> Round 9 </li>
+
+
+<li class="itop"> Mans 9</li>
+<li class="ibottom">Keble MCR 1  </li>
+
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+
+
+<center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+
+
+    </tr>
+
+
+
+
+
+
+
+  
+  </tbody>
+</table>
+
+
+
+</center>
+
+
+
+<!-- InstanceEnd -->
+</body>
+</html>

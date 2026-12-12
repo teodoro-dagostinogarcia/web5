@@ -1,0 +1,268 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" --><head>
+<!-- InstanceBeginEditable name="doctitle" -->
+
+
+
+  <title>Oxford University Association  Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+  <link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable -->
+
+  <link href="/%7Ecroquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body background="/~croquet/Background_light_grey.jpg">
+
+<center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="1000px">
+
+
+
+
+
+
+<!--  Get banner and top links bar from source file -->
+
+<!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+
+
+  <tbody>
+
+    <tr valign="top">
+
+
+      <td bgcolor="#dddddd">
+<!-- Get side navigation bar from file -->
+
+<div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+
+      </td>
+
+
+
+
+      <td colspan="2" class="bodytext" bgcolor="#FFFFFF">
+    <!-- InstanceBeginEditable name="contents" -->
+
+
+      <h1>How to Play</h1>
+
+      <p>This page contains information about how to learn the basics of the game, where to go to see the OUACC <a href="/%7Ecroquet/coaching/demomatch.shtml">demonstration</a>
+match, and how to receive free OUACC coaching. For information about
+suitable equipment to buy for ordinary college and personal use, and
+details of a potential discount follow <a href="/%7Ecroquet/college/equipment.shtml"> this link</a>.</p>
+
+      <h2>Learning the game</h2>
+
+       <a href="http://www.oxfordcroquet.com/coach/simplified/"><img src="../images/lawn.gif" width="250" height="300" style="float:left;" hspace="15" vspace="0"> </a>
+
+      <p>
+      To find information on the web about learning the game and
+tactics of croquet OUACC recommends the website the book "Know the Game
+Croquet". This should be available in all good college libraries!! For beginners we recommend looking at the <a target="_top" href="http://www.oxfordcroquet.com/coach/simplified/"><b>simplified laws</b></a> article on Dr Ian Plummer's <a href="http://www.oxfordcroquet.com" target="_blank">Oxford Croquet website</a>.  This website houses a huge number of articles wherein you can find out just about anything you want to know regarding croquet.  We strongly recommend checking out the <a target="_top" href="http://www.oxfordcroquet.com/coach/index.asp">coaching section</a> for those eager to improve their tactics.</p>
+
+
+      <p> The Croquet England site also has <a href="https://www.croquetengland.org.uk/play-association-croquet/" target="_blank">a basic set of laws</a>
+and a full set of laws. The full laws are intricate and it is difficult
+to get the gist of the game from them alone. However, they will resolve
+almost all disputes!</p>
+
+      <br style="clear:both" />
+
+      <h2 name="coach">Coaching</h2>
+
+
+      <p>At the start of Trinity term the Oxford University Association Croquet Club offers a <a href="/%7Ecroquet/coaching/demomatch.shtml">Demonstration Match</a> and Free Coaching evenings during the first four weeks of Trinity  term: </p>
+
+      <table cellpadding="5" width="100%">
+
+        <tbody>
+          <tr valign="top">
+
+            <td align="center"><strong><a href="demomatch.shtml">Demonstration Match</a> - TBC<br>
+
+  at the OUACC Lawns in the University Parks</strong></td>
+
+            <td align="center"><strong>Free Coaching - 5-6pm Tuesday and Thursday evenings, Weeks 1-4<br>
+
+  at the OUACC Lawns in the University Parks.</strong></td>
+
+          </tr>
+        </tbody>
+      </table>
+
+
+      <p>The coaching is in the form of four lessons (one a week) that cover the material in the beginners' coaching. The coaching sessions are repeated on Thursday evening 5-6 p.m. <strong><span style="color:red">You do not have to be a member of the University Croquet Club to attend these sessions</span></strong>, but you must wear flat-soled shoes. All required equipment is supplied, however you are welcome to bring your mallet if you have one.</p>
+
+      <h2>Joining OUACC</h2>
+
+
+      <p>The best way to learn croquet is through playing it, either with friends, or through playing real matches. <a href="/%7Ecroquet/oucc/join.shtml">Membership of OUACC</a>
+provides access to the best lawns in Oxford, use of Club equipment, and
+entry into both internal Club competitions and the many inter-club
+fixtures that take place during the season. </p>
+
+
+      <h2>Joining Croquet England</h2>
+
+
+      <p>Joining the <a href="https://www.croquetengland.org.uk" target="_blank">Croquet England</a> (CqE), the national governing body, entitles you to play in the dozens of
+tournaments that are held at clubs all around the country. Full Student
+membership of the CqE is only &pound;9/&pound;16. For more details contact the manager of the CqE, by telephone 01242 242318 (during
+office hours) or email <a href="mailto:office@croquetengland.org.uk">office@croquetengland.org.uk</a><a href="mailto:office@croquetengland.org.uk"></a>. <strong>Club members</strong> playing competitively can become <strong>free</strong> 'Standard Croquet Association Members' - the OUACC has a small number of free memberships. Please contact the <a href="../oucc/committee.shtml">Secretary</a>.</p>
+
+
+
+
+
+
+
+
+<center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+
+
+    </tr>
+
+
+
+
+
+
+
+
+  </tbody>
+</table>
+
+
+
+</center>
+
+
+
+<!-- InstanceEnd -->
+</body>
+</html>

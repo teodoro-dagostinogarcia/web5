@@ -1,0 +1,125 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OUACC - Introductory email</title>
+<style>
+* { margin: 0; padding: 0; border-collapse: collapse; font-family: Arial, Helvetica, sans-serif; font-size 10px;
+}
+#container { background-color: #fcfff4; width: 640px; }
+#mytable { width: 100%; background-color: #fcfff4; border: #000000 1px solid; }
+.fifty { width: 50%; background-color: #FFFFFF; }
+.vspacer { height: 15px; background-color: #519160; filter: none !important;}
+.title { color: #FF9900; font-weight: bold; font-size: 18px; }
+.link { text-align: center; background-color: #EEEEEE; font-weight: bold; }
+p { margin: 10px; }
+.alert { color: #FF66FF; font-weight: bold; }
+.fg_white { color: white; }
+#footer { color: #FFFFFF; background-color: #bfcf91; text-align: center; }
+.copyright { font-size: 8px; color: #444444; margin: 0 2px 2px 2px; }
+</style>
+</head>
+
+<body>
+<p align="center">Display email <a href="http://users.ox.ac.uk/~croquet/mailshot/wk0/index.htm">in your browser</a></p>
+<table width="100%">
+  <tr>
+    <td></td>
+    <td width="642">
+      <div id="container">
+        <table id="mytable">
+          <tr>
+            <td colspan="2"><a href="http://users.ox.ac.uk/~croquet"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/banner.jpg" width="640" height="97" alt="Oxford University Association Croquet Club banner"></a></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td colspan="2"></td>
+          </tr>
+          <tr>
+            <td colspan="2" ><p>Thank you for expressing an interest in playing  croquet at Oxford. </p>
+              <p>Croquet starts in earnest in Trinity term with the college  and University lawns opening and <a href="http://users.ox.ac.uk/~croquet/college/cuppersintro.shtml" target="_blank">Croquet  Cuppers</a> starting. The deadline for entering Cuppers teams is now Friday 21<sup>st</sup> April.<img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/apes.png" alt="Croquet - a thinking person's sport" width="264" height="123" align="right" ></p>
+              <p> Croquet combines strategy and precision and is a bit  like snooker on grass or a combination of chess and golf. It can be enjoyed by  all ages and sexes on an equal basis.</p>
+              <p><strong>Read  on and discover more…</strong></p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/beginners.jpg" alt="OUACC - Beginners' Coaching Session" width="320"></td>
+            <td class="fifty"><p class=title>Not Played Croquet Before?</p>
+              <p> Learn how to play. Come to our<span class="alert"> <strong>FREE</strong></span><strong> Beginners' Coaching </strong>at the magnificent University Croquet Lawns.
+              
+              <p>Each week we will give free interactive  'tutorials' on Tuesdays (repeated on Thursdays) at <strong>5 p.m. </strong>during <strong>weeks 1-4</strong>. Choose which suits you.
+              
+              <p class="alert">Put it in your diary!!</p>
+              <p> We provide the equipment required and  all you need are flat-soled shoes.</p>
+              <p class="link"> <a href="http://users.ox.ac.uk/~croquet/coaching/howtoplay.shtml" target="_blank">FIND OUT MORE</a></p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p>The University Croquet Club lawns are in the  University Parks behind the Science Area. Click map opposite.</p>
+              <p> The University Croquet Club is one  of the oldest in the country being founded in 1867.</p>
+              <p><a href="http://users.ox.ac.uk/~croquet/oucc/join.shtml" target="_blank"><strong>Joining the Club</strong></a> is easy - students may join for Trinity term (£12) or for the entire Summer  (£24). You can obtain you own key for the equipment hut for a £5 deposit.</p>
+              <p class="link"><a href="http://users.ox.ac.uk/~croquet/oucc/join.shtml" target="_blank">FIND OUT MORE</a></p></td>
+            <td class="fifty"><a href="http://users.ox.ac.uk/~croquet/oucc/directions.shtml" target="_blank"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/map.jpg" alt="OUACC - Lawn Location" width="320"></a></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/cuppers-team.jpg" alt="Courtesy https://elodiedoesoxford.com/2015/05/03/a-very-oxford-week/" width="320"></td>
+            <td class="fifty"><p class="title">Croquet Cuppers! </p>
+              <p> Just time to get your Cuppers team entries in - see <a href="http://users.ox.ac.uk/~croquet/college/cuppersintro.shtml" target="_blank">here</a>.</p>
+              <p> With over 2000 participants, Croquet Cuppers 2016 was  one of the biggest sporting events in Oxford University! </p>
+              <p>Once again, the <a href="https://www.croquet.org.uk" target="_blank">Croquet Association</a> has generously provided prize money - there will be  champagne for the best teams and lots of other prizes for the high performers! </p>
+              <p class="link"><a href="http://users.ox.ac.uk/~croquet/college/cuppersintro.shtml" target="_blank" >FIND OUT MORE</a></p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p class="title">How do you Play? </p>
+              <p> As well as our renowned <strong>FREE Beginners Coaching </strong>sessions, members can get individual coaching from  experienced players and our top grade coach.</p>
+              <p>See the simple <a href="http://www.oxfordcroquet.com/coach/synopsis/index.asp" target="_blank"><strong>Synopsis of the Game</strong></a> for those wanting to find out the basics!</p>
+              <p><em><strong>Did you know?</strong></em> <em>The maximum number of strokes in a croquet turn is 91.</em></p>
+              <p> In addition there are on-line articles  and croquet books on:</p>
+              <p><a href="http://www.oxfordcroquet.com/" target="_blank">http://www.oxfordcroquet.com </a></p></td>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/roll-shot.jpg" alt="OxCr - Roll-Shot" width="320"></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><div align="center"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/footonball.png" alt="Foot on ball - BANNED!" width="206"></div></td>
+            <td class="fifty"><p class="title">Random Croquet Facts </p>
+              <p> The modern game started in Ireland in  the 1830s and was taken to England during the 1850s.</p>
+              <p> Over the next 30 years standard rules  were established and national competitions commenced. </p>
+              <p>It  is curious to note that the <a href="http://www.oxfordcroquet.com/faq/foot/index.asp" target="_blank"><strong>putting of your foot on the ball</strong></a> during the croquet stroke was <span class="alert">outlawed in 1870</span>, yet it still persists  in 'home-brewed' rules of croquet to this day.</p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p class="title">College Kit Crap? </p>
+              <p> Now is the time to badger your college or JCR to  replace broken, missing or inferior croquet kit.</p>
+              <p> Whilst odd spares can be bought from the likes of Elmer  Cottons, more durable items can be bought from selected suppliers.  See the recommendations:</p>
+              <p> <a href="http://users.ox.ac.uk/~croquet/college/equipment.shtml" target="_blank">OUACC recommendations</a>, and </p>
+              <p><a href="http://www.oxfordcroquet.com/equip/index.asp" target="_blank">Oxford Croquet advice</a>.</p></td>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/brokenmallets.jpg" alt="Broken college mallets" width="320"></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2" id="footer"><p>This email  has been sent by the <a href="http://users.ox.ac.uk/~croquet/">Oxford  University Association Croquet Club</a>.</p>
+              <p> If  you have any questions please contact us: <a href="mailto:croquet.club@studentclubs.ox.ac.uk">croquet.club@studentclubs.ox.ac.uk</a></p><p class="copyright">Copyright &copy;2017 Dr Ian Plummer</p></td>
+          </tr>
+        </table>
+      </div></td>
+    <td></td>
+  </tr>
+</table>
+</body>
+</html>

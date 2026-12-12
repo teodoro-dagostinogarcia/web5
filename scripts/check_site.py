@@ -8,6 +8,7 @@ import json
 import re
 import sys
 import hashlib
+from html import unescape
 
 sys.dont_write_bytecode = True
 from update_site import ROOT, site_pages
@@ -123,6 +124,39 @@ def main():
         for variant in item["variants"]:
             if not (ROOT / variant["url"]).exists():
                 problems.append(f"Missing responsive image for {key}: {variant['url']}")
+    for name, record in json.loads((ROOT / "data/archive-integrity.json").read_text(encoding="utf-8")).items():
+        source = (ROOT / name).read_text(encoding="utf-8")
+        table = re.search(r'<table class="' + re.escape(record["table_class"]) + r'">.*?</table>', source, re.S)
+        if not table:
+            problems.append(f"{name}: protected archive table is missing")
+            continue
+        cells = [" ".join(unescape(re.sub(r"<[^>]+>", " ", cell)).split())
+                 for cell in re.findall(r"<t[dh]\b[^>]*>(.*?)</t[dh]>", table[0], re.S)]
+        digest = hashlib.sha256("\n".join(cells).encode()).hexdigest()
+        if len(re.findall(r"<tr\b", table[0])) != record["rows"] or digest != record["cell_text_sha256"]:
+            problems.append(f"{name}: archived draw rows or cell text changed; verify against the recorded source")
+    records = json.loads((ROOT / "data/varsity.json").read_text(encoding="utf-8"))
+    if len({row["year"] for row in records}) != len(records):
+        problems.append("Duplicate year in Varsity records")
+    for row in records:
+        year = str(row["year"])
+        for name in ["varsity/varsity_results.html"] + (["varsity/oxfordteam.html"] if row["players"] else []):
+            if "year" + year not in pages[ROOT / name].ids:
+                problems.append(f"{name}: missing year record {year}")
+        if row["photographs"] and "year" + year not in photos.ids:
+            problems.append(f"Varsity records: photograph anchor is missing for {year}")
+        report = row["report"] or ""
+        match = re.search(r"varsity_(\d{2})\.html", report)
+        if match and int(year) % 100 != int(match[1]):
+            problems.append(f"Varsity records: report year disagrees for {year}")
+    for name, expected in {
+        "fixtures/reports/student-championships.html": [2017, 2018, 2021, 2023, 2024, 2025],
+        "college/reports/previous-finals.html": [2018, 2021, 2022, 2023, 2024],
+        "varsity/reports/homepage-records.html": [2017, 2018, 2021, 2022, 2023, 2024, 2025],
+    }.items():
+        page = pages.get(ROOT / name)
+        if not page or any("year" + str(year) not in page.ids for year in expected):
+            problems.append(f"{name}: a restored historical account is missing")
     index = json.loads((ROOT / "search-index.json").read_text(encoding="utf-8"))
     if len({item["url"] for item in index}) != len(index):
         problems.append("Duplicate search index URLs")

@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Mailshots</title>
+</head>
+
+
+<body>
+<h1>Mailshots</h1>
+<p>&nbsp;</p>
+<ul>
+  <li>
+    <h2><a href="wk0/index.htm">Week 0</a></h2>
+  </li>
+  <li>
+    <h2><a href="wk1/index.htm">Week 1</a></h2>
+  </li>
+  <li>
+    <h2><a href="wk2/index.htm">Week 2</a></h2>
+  </li>
+  <li>
+    <h2><a href="wk3/index.htm">Week 3</a></h2>
+  </li>
+  <li>
+    <h2><a href="wk4/index.htm">Week 4</a></h2>
+  </li>
+</ul>
+</body>
+</html>

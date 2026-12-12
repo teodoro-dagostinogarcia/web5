@@ -1,0 +1,474 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Association Croquet Club - Welcome!</title>
+<style type="text/css">
+.caption { font-size: 12px; font-family: Arial, Helvetica, sans-serif; }
+</style>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/%7Ecroquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+    
+    <!--  Get banner and top links bar from source file --> 
+    
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+    
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file --> 
+          
+          <div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" --> 
+          <!--<h1 colspan="2" align="center">Welcome to OUACC</h1>-->
+          <p align="center"><img src="images/welcome_banner_photo.jpg" width="790" height="287"></p>
+          
+ <!--     <h2 align="center"><a name="be"></a>Free Beginners' Coaching - Trinity Term</h2>
+          <blockquote>
+            <p>Learn how to play croquet for free at the University courts - you do not need to be a member. Ideal for <a href="https://users.ox.ac.uk/~croquet/college/cuppersintro.shtml">cuppers</a> preparation!</p>
+            <p>For the<strong> first 4 weeks</strong> of Trinity term we hold <span style="color:#F00"><strong>free</strong></span> coaching sessions on Tuesday and 
+              Thursday evenings (starting at 5 p.m. for approximately an hour, 28th April - 21st May). <strong><span style="color:#F00">You do not need to be a member</span></strong> to attend these and beginners are particularly encouraged to come along. Committee members and more experienced players will be available to coach all standards of player. 
+              All the equipment is provided, but please wear flat-soled shoes. </p> 
+            <p><strong>CLUB LOCATION</strong>: You can find us <a href="https://users.ox.ac.uk/~croquet/oucc/directions.shtml">here</a>.</p>
+
+          </blockquote>  -->
+<h2 align="center"><a name="be"></a>Free Beginners' Coaching for non-members has finished</h2>
+ <p>If you are interested in an introduction to the Club's facilities and croquet, please get in touch with <a href="mailto:croquet.club@studentclubs.ox.ac.uk">the Committee</a> or the Club's <a href="mailto:ian.plummer@balliol.ox.ac.uk">coach</a>.</p>     
+          <!--          <h1>Other Links</h1>         -->
+          <p align="center"> <a href="/%7Ecroquet/oucc/join.shtml"><img src="images/join_find_out.png" width="350" height="100" alt="Find out more about joining our club"/></a> <a href="https://croquetbooking.com/book/index.php?view=day&area=1&room=1&site=53" ><img src="images/members_lawn_booking.png" width="350" height="100" alt="Members lawn booking"> </a> </p>
+          <!----------------------------------> 
+          <!--
+          <p align="center">
+            <a href="https://croquetbooking.com/book/index.php?view=day&page_date=2021-05-12&area=1&room=1&site=53" >
+             
+             <a href="https://www.ousportshop.com/sports-clubs/croquet"><img src="images/ou_shop.png" width="350" height="100" alt="OU sports shop"> </a>
+          </p>
+         -->
+          
+          <h1 align="center"><a  name="c"></a>Welcome</h1>
+          <p>The historic University Association Croquet Club exists to promote croquet within the University 
+            at all levels. 
+            Whether you would like a social pastime or the challenge of competitive 
+            croquet - we are here to accommodate you.</p>
+          <p>Our facilities are top class; our members have access to two full-sized croquet 
+            courts in the scenic University Parks 
+            (<a href="/%7Ecroquet/oucc/directions.shtml">how to find us</a>), which are equipped to championship 
+            standard. 
+            Members can have their own key to the croquet hut ensuring that 
+            they have access to the courts and equipment. 
+            All required equipment is supplied 
+            and players only need bring flat-soled shoes. </p>
+          <p>The Club welcomes players of all standards whether you are an absolute beginner 
+            or experienced player. 
+            As well as providing the facilities for a gentle game 
+            of croquet in the pleasant surroundings of the University Parks, 
+            we also offer coaching and arrange <a href="/%7Ecroquet/fixtures">fixtures</a> to suit all skill levels. Fixtures are 
+            great fun - the Club travels 
+            extensively to play other clubs in this country and 
+            abroad. </p>
+          <p>Games can be played where the weaker player is given extra turns to even the odds 
+            of winning. 
+            Consequently under handicap play 
+            you can be playing against a world-class player and both sides have a good game. 
+            
+            The Club has official referees and <a href="/%7Ecroquet/coaching/handicapping.shtml">handicappers</a> who also assist in the coaching. Eight previous members of the Club competed in the last croquet world championships.</p>
+          <h1 align="center">More Information</h1>
+          <h2>Club Evenings</h2>
+          <p>Wednesday evenings in Trinity Term and the summer vacation (5 p.m. 
+            onwards) are Club evenings when there is a high likelihood of 
+            meeting other players 
+            and committee members at the courts. This continues throughout the summer vacation.</p>
+          <h2>Subscriptions</h2>
+          <p>Membership is open to both University and non-University members from <font size="-1">&pound;12.00</font>.  
+            Our courts are open until the end of September. We have two categories of court fees ("term-time" <font size="-1">&pound;12.00</font> and "all summer" <font size="-1">&pound;24.00</font>) 
+            to allow for the fact that undergraduates are not around over the summer. The deposit for a hut key is currently <font size="-1">&pound;6</font>. 
+            Please click <a href="http://users.ox.ac.uk/~croquet/oucc/join.shtml">for more information about joining</a>.</p>
+          <h2>Blues Status</h2>
+          <p>Croquet is designated as a <b>HALF BLUE SPORT</b>, and players with appropriate handicaps at the Varsity Match are recommended for Half Blues - the threshold is 8 or below for both men and women.
+            As in all sports, players of exceptional ability may be recommended for Full Blues. You can also see the <a href="/%7Ecroquet/varsity/halfblue.shtml">list</a> of half blues awarded in the past. <a name="stuchamp"></a></p>
+          <h2>Fixtures</h2>
+          <p>The Club's fixtures range from A-class to beginners' fixtures and all members 
+            are encouraged to play. 
+            If you would like to play in any of these fixtures please 
+            let the <a href="/%7Ecroquet/oucc/committee.shtml">Captain</a> know and 
+            we'll see if we can get you in a team. </p>
+          <h1 align="center"><a  name="c"></a>Club News </h1>
+          <h2>Student Championships 2025</h2>
+          <p>Again Oxford welcomed students from Cambridge, Manchester and Bocconi universities for the Croquet England 2025 Student Championships. Games started at 8 am and finished at 8:30 pm! The Oxford pair, Charlie Sharpe and Teodoro D'Agostino won the Edmund Reeve doubles trophy and Charlie also won the singles claiming the Dudley Hamilton-Miller trophy.</p>
+                    <table border="0" align="center" cellpadding="0">
+            <tr>
+              <td><p align="center"><a href="images/2025_stu_champs/2025-stu-champs.jpg"><img src="images/2025_stu_champs/2025-stu-champs-sm.jpg" width="700" height="375" alt="2025 Student Championships"></a><br>
+                  <strong>Student Championships 2025<br>
+                  </strong><em>Click on image for larger version </em></p>
+                <p align="center"><span lang="en-GB">Adrian Fernandes (Ox),  Jack Sydenham (Cam), James Faulkner (Cam),Charlie  Sharpe (Ox), Teodoro D'Agostino (Ox), Ptolemy Chapman (Manc),  Seth Butterfield (Manc) and Hannah Smith (Bocconi).</span></p></td>
+            </tr>
+          </table>
+          <h2>Varsity 2025</h2>
+          <p>Oxford claimed a superb 6&ndash;3 victory in the 2025 Varsity match, with   every game going right down to the wire. Huge credit to the whole team -    special congratulations to Adrian and Edward, who, in their first   ever Varsity match, won both their singles and doubles!</p>
+          <p align="center"><img src="varsity/pictures/2025Ox.jpg" width="700" height="449" alt="2025 Varsity team"></p>
+          <p align="center"><strong>Varsity 2025</strong><br>
+          Alannah Chadwick, Hugo Bird, Ed Harrison, Charlie Sharpe,  Adrian Fernandes, Archie Bermingham, Teo D'Agostino.</p>
+          <h2>Student Championships 2024</h2>
+          <p>Oxford welcomed students from Cambridge, Manchester, ICL, BPP and Bocconi (Milan). <a href="https://www.croquet.org.uk/?p=press/news&NewsID=8568" target="_blank">Report here</a>.</p>
+          <table border="0" align="center" cellpadding="0">
+            <tr>
+              <td><p align="center"><a href="images/2024_stu_champs/stu champs 24 players_lg .jpg"><img src="images/2024_stu_champs/stu champs 24 players_sm .jpg" width="700" height="258" alt="2024 Student Championships" title="Photo: Dr Ian Plummer"></a><br>
+                  <strong>Student Championships 2024<br>
+                  </strong><em>Click on image for larger version </em></p>
+                <p align="center"><span lang="en-GB">Pradeep  Debata (Cam), Nicola  Felicini (Cam), Jack Sydenham (Cam), Jerome Gasson (Cam),Charlie  Sharpe (Ox), <strong>Patricia Duke-Cox (CqE President)</strong>, Ben Risebrow (Cam),   Teddy Wilmot-Sitewll (BPPU), Jasper Singh (Ox),  Hannah Smith (Bocconi),  Ariana Muraru (Bocconi), Josh Jackson (Ox). <em>Absent Julius Gasson (ICL), Seth Butterfield (Manc).</em></span></p></td>
+            </tr>
+          </table>
+          <h2>Varsity 2024</h2>
+          <p>We came second! See <a href="https://www.angliacroquet.uk/2024/varsity/varsity_match.php" target="_blank">here</a> for report. Many thanks to the Hurlingham Club for entertaining the teams once again and a special thanks to Michel Rowan for his kind sponsorship of our team.</p>
+          <table border="0" align="center" cellpadding="0">
+            <tr>
+              <td><p align="center"><a href="images/2024_varsity/2024-varsity.jpg"><img src="images/2024_varsity/2024-varsity.jpg" width="700" height="260" alt="2024 Varsity Players"  title="Photo: Dr Ian Plummer"></a><br>
+                  <strong>Varsity 2024<br>
+                  </strong><em>Click on image for larger version </em></p>
+                <p align="center"> <strong>Cambridge:</strong> Ben Risebrow, Dan Heathcote, Joseph Steane, Jerome Gasson (Capt.), James Faulkner, Jack Sydenham. <strong>Oxford:</strong> Charlie Sharpe (Capt.), Oliver Brewster, Colin Mullins, Josh Jackson, Sam Reynolds, Greg Symond.</p></td>
+            </tr>
+          </table>
+          <h2>Cuppers 2024</h2>
+          <p>Winners - Teddy Hall. Report to follow. We are extremely grateful to <a href="https://www.croquetengland.org.uk/" target="_blank">Croquet England</a> for sponsoring the Oxford University Croquet Cuppers. </p>
+          <table border="0" align="center" cellpadding="0">
+            <tr>
+              <td><p align="center"><a href="images/2024_cuppers/bnc+seh(winners).jpg"><img src="images/2024_cuppers/bnc+seh(winners).jpg" width="700" height="435" alt="Cuppers finalists BNC and SEH"  title="Photo: Dr Ian Plummer"></a><br>
+                  <strong>Cuppers Finalists
+                  2024</strong><strong><br>
+                  </strong><em>Click on image for larger version </em><br>
+                  <strong>BNC</strong>: Tom Mewes, Greg Symond, Max Cowan, Gus Smith.<strong> WINNERS SEH:<br>
+                  </strong>Charlie Sharpe, Daisy Bressington, Ed Blackman, Jasper Singh (wearing invisibility cloak).</td>
+                </p>
+            </tr>
+          </table>
+          <h2>Student Championships 2023</h2>
+          <p>Exeter University had a clean sweep at the        Student        Championships hosted by the Oxford University Association Croquet        Club.</p>
+          <p>Aston Wade retained the Dudley Hamilton-Miller        trophy for the Singles and with his partner, Kieran Moore, also        won        the Edmund Reeve Cup for the doubles. The prizes were awarded by        the CA President, Patricia Duke-Cox. All games were level        advanced.</p>
+          <p>We welcomed students from Cambridge, Manchester        and Reading plus, of course, Oxford. Full report to follow.</p>
+          <table border="0" align="center" cellpadding="0">
+            <tr>
+              <td><p align="center"><img src="images/2023_stu_champs/2023-stu-champs.jpg" width="700" height="286" alt="2023 Varsity Players"  title="Photo: Dr Ian Plummer"><br>
+                  <strong>Student Championships 2023</strong></p>
+                <p align="center">Kieran Moore (Ex), Seth Butterfield (Manc), Aston Wade (Ex), Sophie McGlen (Reading), <strong>Patricia Duke-Cox CA President</strong>, Jerome Gasson (Cam), Tom Mewes (Ox), Julius Gasson (Cam), Edward Teather (Man). <em>Absent Ptolemy Chapman (Manc)</em>.</p></td>
+            </tr>
+          </table>
+          <h2>Varsity Match 2023</h2>
+          <p>Cambridge wins 7-2! What went wrong? In part this was due to the Oxford coach coaching four of the Cambridge team, who happen to live in Oxford, over last summer vacation. As always it was a fiercely contested but friendly match in the beautiful surroundings of the Hurlingham Club, London, who most kindly hosted us. A full report can be found <a href="https://www.angliacroquet.uk/2023/varsity/varsity_match.php" target="_blank">here</a>.</p>
+          <table border="0" align="center" cellpadding="0">
+            <tr>
+              <td><p align="center"><img src="images/2023_varsity/2023-varsity.jpg" width="700" height="246" alt="2023 Varsity Players"  title="Photo: Dr Ian Plummer"><br>
+                  <strong>Varsity 2023</strong></p>
+                <p align="center"> <strong>Cambridge:</strong> Julius Gasson, Felix O'Rahilly, Joseph Steane, Harry Palmer, Jerome Gasson, Finn Sutcliffe (Capt.) Richard Hilditch (Referee). <strong>Oxford:</strong> Charlie Sharpe, Tom Mewes (Capt.) Gus Smith, Greg Simond, Dan Millard, Thomas Cairns</p></td>
+            </tr>
+          </table>
+          <h2>Cuppers 2023</h2>
+          <p>Cuppers attracted over 200 teams of four playing home and away level doubles. The <a href="http://www.oxfordcroquet.com/manage/ko/display_ko.asp?t=OUACC+Cuppers+2023" target="_blank">huge knockout</a> was ably handled by Gus Smith, the Cuppers Secretary. Successful teams in the quarter finals and beyond had the option to play on the OUACC full-size courts in the University Parks.</p>
+          <p>The final was between last year's winners Brasenose and Hertford, with Hertford carrying off the trophy, or would have if it had been returned from 2021!</p>
+          <table border="0" align="center" cellpadding="0">
+            <tr>
+              <td><p align="center"><img src="images/2023_cuppers/BNC-AS-Hertford-cupper_sms.jpg" width="700" height="412" alt="2023 Cuppers Finalists" title="Photo: Dr Ian Plummer"><br>
+                  <strong>Cuppers Finalists
+                  2023</strong>
+                
+                <p align="center">Gus Smith awards '<em>a trophy</em>' to Ollie Brewster, Hertford<br>
+                  <strong>BNC</strong>: Tom Mewes, Wladek Janczuk, Dan Millard, (Dan Cox  - absent), <strong>Cuppers Secretary:</strong> Gus Smith, <strong><br>
+                  Hertford</strong>: Ollie Brewster, Matthew Howard, Chris Carnegie, Alex Fish </td>
+                </p>
+            </tr>
+          </table>
+          
+          <!--        <h2>Student Championships 2021</h2>
+    <p></p> -->
+          
+          <h2>Varsity Match 2022</h2>
+          <p>Oxford wins 6-3! Oxford wins the varsity match again, after a beautiful day at the Hurlingham Club in London.</p>
+          <p><a href="https://angliacroquet.uk/2022/varsity/varsity_match.php" target="_blank"><strong>See here for a full report</strong></a> courtesy of Simon Hathrell at Anglia Croquet.</p>
+          <table border="0" align="center">
+            <tr>
+              <td><p align="center"><a href="varsity/pictures/2022OxCam.jpg"><img src="varsity/pictures/2022OxCam.jpg"  width="723" alt="The 2022 Oxford and Cambridge teams
+Photo: Simon Yun-Farmbroughs"></a></p>
+                <p align= "center"> <b>Varsity 2022</b> - the Oxford and Cambridge teams<br>
+                  <em>Photo: 
+                  Simon Yun-Farmbrough</em></p></td>
+            </tr>
+          </table>
+          <h2>Croquet Cuppers 2022</h2>
+          <table width="305" border="0"  align="right">
+            <tr>
+              <td><p><a href="images/2022_cuppers/cuppers-2022a.jpg"><img src="images/2022_cuppers/cuppers-2022a.jpg" width="300" alt="2022 Cuppers finalists. Photo: Ian Plummer" title="2022 Cuppers finalists. Photo: Ian Plummer"></a></p></td>
+            </tr>
+          </table>
+          <p>Around 800 participants from 34 colleges have competed in this year’s Oxford University Croquet Cuppers! There was a great deal of variety in the skill and tactical knowledge of the tournament entrants. A particular challenge, especially for the most experienced players, was navigating the unpredictable terrain of the terrible college croquet lawns. Nevertheless, the play improved rapidly as the tournament went on, and so did the courts, with the final and semi-finals (and optionally the quarter-finals) being played on the full-sized university courts with more sturdy hoops. At this stage, the most practised teams started getting the clearest upper hand.</p>
+          <p>And so, we reached the final: Brasenose vs Brasenose! The cuppers players at Brasenose have been practicing hard, leading to a spectacular intra-college showdown at university parks, with many spectators sipping Pimms’ in the blazing sun.</p>
+          <p>Special thanks must go to those who made the event possible. The cuppers director, Will Allfrey, and our club coach, Ian Plummer, worked hard to make the competition run smoothly and at a high standard of play. We must also thank our sponsors who provided the treasure trove of rewards for the winners (and a bottle or two for the runners up): the Oxford Wine Company, the Oxford Artisan Distillery, and the Croquet Association. The Croquet Association has been, as always, particularly supportive and we are always keen to work together and encourage student croquet.</p>
+          <p><strong><a href="college/reports/2022/index.shtml">See here for a full report.</a></strong></p>
+          <h2>Student Championships 2021</h2>
+          <p>The AC Student Championships have been played! The winner of the singles was the extremely talented Aston Wade of The University of Exeter, and the doubles was won by the University of Oxford team, Harry Anderton and Nick Orr.</p>
+          <p>This year we had 4 entries into the doubles tournament: two from the University of Cambridge, one from the Imperial College London and one from the University of Oxford, and 8 entries into the singles, with students coming from The University of Cambridge, of Oxford, of Exeter and Imperial College London. The entrants were a real mix, taking a diverse spread of different courses, from Medieval History to Finance-and-Accounting to Physics. We also had a range of ages, with both postgraduates just finishing off their theses and first year undergraduates playing.</p>
+          <p>We started playing on Saturday morning, as well as tucking in to the bananas, crisps and Pimms and lemonade on the sidelines. Between games players were able to socialise, talk about tactics and even get a bit of coaching from more experienced players.</p>
+          <p>After the games had all finished, we had a small presentation of the trophies, with the president of the CA, Quiller Barrett, present to say a few words.</p>
+          <h2>Varsity Match 2021</h2>
+          <p>Oxford wins 7-2!  Despite having to substitute two of the team at the last moment we were victorious.</p>
+          <p><a href="https://www.angliacroquet.uk/2021/varsity/varsity_match.php" target="_blank"><strong>See here for a full report</strong></a> courtesy of Simon Hathrell at Anglia Croquet.</p>
+          <h2>Croquet Cuppers 2021</h2>
+          <table width="305" border="0"  align="right">
+            <tr>
+              <td><p><img src="images/2021_cuppers/cuppers-2021.jpg" width="300" height="236" alt="2021 Cuppers finalists. Photo: Ian Plummer" title="2021 Cuppers finalists. Photo: Ian Plummer"></p></td>
+            </tr>
+          </table>
+          <p>Oxford University croquet cuppers resumed amongst a raft of constraints. College croquet lawns were covered in marquees providing temporary, safe, dining areas and visitors, even from other colleges, were barred. There was no way we could hold our usual massive 512 team event. Instead of this, we ran a smaller event for thirty-two teams of four players hosted on the OUACC’s courts. </p>
+          <p><strong><a href="college/reports/2021/index.shtml">See here for a full report.</a></strong></p>
+          <p>The final was Brasenose vs Magdalen. It was a gruelling game with good play from both teams. After the first game, Magdalen had gained themselves a three-hoop lead to take into the second. Brasenose put up a huge effort but could not quite get a break going for themselves. Magdalen however kept playing their game calmly and accurately, furthering their lead and taking home the cuppers trophy and some beers and champagne for their efforts.  We hope to be back to the full cuppers format next year.</p>
+          <h2><a name="c"></a>Student Championships 2018</h2>
+          <p> On the sunny weekend of 1-2 September 2018 Oxford hosted the association croquet student championships. 
+            Students from Oxford, Bath, Plymouth and Exeter universities sent down their representatives. 
+            For the first time in years Cambridge was missing, possibly as they were still licking the wounds of their defeat in the Varsity match.
+            The doubles competition was won by Oxford students Kirandeep Saini and Mark Baker, who beat the Exeter duo Ian Mak and Ross Moore and the Plymouth pair James Woolas and Alfie ball.
+            In the final of the singles competition Oxford's own Mark van Loon was defeated by Dan Gott, former Oxford student turned defector for Bath. </p>
+          <p> The prizes were presented by former AC world champion and current CA vice-president Stephen Mulliner, who brought his well known wit and charm to the occasion. 
+            Hopefully, many of this year's competitors will be back next year to compete again!</p>
+          <div align="center">
+            <table>
+              <tr>
+                <td valign="top"><div align="center">
+                    <p><a href="stu-champs/stu-champ-singles-2018.jpg"><img src="stu-champs/stu-champ-singles-2018.jpg" width="320" alt="Dan Gott 2018 Student AC Champion"></a></p>
+                    <p> Singles champion Dan Gott (Bath) receiving <br>
+                      his trophy from Stephen Mulliner. </p>
+                    <p>&nbsp;</p>
+                  </div></td>
+                <td valign="top"><div align="center">
+                    <p><a href="stu-champs/stu-champ-doubles-2018.jpg"><img src="stu-champs/stu-champ-doubles-2018.jpg" width="460"  alt="Kiran Saini &amp; Mark Baker"></a></p>
+                    <p>Oxford took home the doubles title once again. <br>
+                      (LTR: Mark Baker, Kirandeep Saini, Stephen Mulliner)</p>
+                  </div></td>
+              </tr>
+              <tr>
+                <td colspan="2"><div align="center">
+                    <p><a href="stu-champs/stu-champ-2018-action.jpg"><img src="stu-champs/stu-champ-2018-action.jpg" width="723" alt="Ross Moore and Ian Mak"></a></p>
+                    <p> Ross Moore and Ian Mak (Exeter) in their match against James Woolas and Alfie Ball (Plymouth).</p>
+                  </div></td>
+              </tr>
+            </table>
+          </div>
+          <h2><a name="c"></a>Varsity Match 2018</h2>
+          <p>Oxford reclaimed its title in the Varsity Match with a 6-3 win against Cambridge. See <a href="http://www.angliacroquet.uk/2018/varsity/varsity_match.php" target="_blank">here</a> for a full match report. The format of the day is six singles games in the morning, and three doubles games in the afternoon, allowing for 6 or more Varsity Players during the day.</p>
+          <table border="0" align="center">
+            <tr>
+              <td><p align="center"><a href="varsity/pictures/2018OxCam.jpg"><img src="varsity/pictures/2018OxCam.jpg"  width="723" alt="The Oxford and Cambridge teams"></a></p>
+                <p align= "center"> <b>Varsity 2018</b> - the Oxford and Cambridge teams</p></td>
+            </tr>
+          </table>
+          <table border="0" align="right">
+            <tr>
+              <td><p align="center"><a href="college/archive/cuppers-lincoln1-2018.jpg"><img src="college/archive/cuppers-lincoln1-2018.jpg" alt = "Cuppers winners 2016" width="449" title="Photo: Timothy Foot"></a></p>
+                <p align="center" class="caption"><strong>Cuppers Champions 2018 - Lincoln College</strong><br/>
+                  Sam Smith, Tom Greenwood, Will Nathan (capt.), Tom Peak <br>
+                  Sponsored by <a href="http://www.croquet.org.uk" target="_blank">The Croquet Association</a>. (Photo: T.J. Foot)</p></td>
+            </tr>
+          </table>
+          <h2><a name="c"></a>Croquet Cuppers 2018</h2>
+          <p>Congratulations to Lincoln College who have won the 2018 Croquet Cuppers tournament. They defeated Brasenose in the Final and won champagne and chocolates. Congratulations also to Angus Baird of Brasenose, who made a wonderful 5-hoop break and won our "man of the match" award, kindly sponsored by The Oxford Artisan Distillery. We are grateful to the Croquet Association for their sponsorship of the tournament, which once again attracted hundreds of teams and was the biggest sporting event held in Oxford University. </p>
+          <h2>Varsity Match 2017</h2>
+          <p>Oxford lost to a stronger Cambridge team (2-7) at the Hurlingham Club in London in early June.
+            The format of the day is six singles games in the morning, and three doubles games in the afternoon,
+            allowing for 6 or more Varsity Players during the day. </p>
+          
+          <!--          <table border="0" align="right">
+            <tr>
+              <td><p align="center"><img src="images/beginners_session.jpg" alt = "beginners" width="449"></p>
+                <p align="center" class="caption"><strong>First Beginners Training Session of Trinity 2015</strong></p></td>
+            </tr>
+          </table> -->
+          
+          <h2>Student Championships 2017</h2>
+          <p>We welcomed players from Cambridge, Exeter, Oxford, Plymouth and Sheffield.</p>
+          <div align="center">
+            <table>
+              <tr>
+                <td valign="top"><div align="center">
+                    <p><a href="images/craig_winfield_singles_winner.jpg"><img src="images/craig_winfield_singles_winner.jpg" width="215" height="500" alt="Craig Winfield 2017 Student AC Champion"></a></p>
+                    <p> Craig Winfield (Cambridge) beat Mark van Loon <br>
+                      (Oxford) 2-0 in the final of the Singles. </p>
+                    <p>&nbsp;</p>
+                  </div></td>
+                <td valign="top"><div align="center">
+                    <p><a href="images/doubles_winners.jpg"><img src="images/doubles_winners.jpg" width="326" height="500" alt="Mark van Loon &amp; Will Nathan"></a></p>
+                    <p>Oxford 1 (Mark van Loon and Will Nathan) beat Oxford 2 <br>
+                      (Mo KaramiNejadRanjbar  and Josh Bull) in the final of the doubles.</p>
+                  </div></td>
+              </tr>
+              <tr>
+                <td colspan="2"><div align="center">
+                    <p><a href="images/d2017_doubles.jpg"><img src="images/d2017_doubles.jpg" width="723" height="500" alt="Exeter and Oxford players at the Oxford Lawns"></a></p>
+                    <p>Alexander Clunies-Ross (Exeter), James Woolas (Plymouth), Ian Mak (Exeter) at the Oxford University courts</p>
+                  </div></td>
+              </tr>
+            </table>
+            <p>Facebook: <a href="https://www.facebook.com/OUCroquet" target="_blank">OUCroquet</a><br>
+              Instagram: <a href="https://www.instagram.com/oucroquet/" target="_blank">oucroquet</a> </p>
+          </div>
+          
+          <!--          <h2><a name="sc"></a>The Student Championships 2016 </h2>
+          <p>Oxford University hosted the 2016 Student Championships</p>
+          <p>The two-day event consisted of both a singles and doubles  knockout tournament played level advanced. With entries from the Oxford  University Association Croquet Club, the Cambridge University Association  Croquet Club and Trinity College Dublin Croquet Club there were a total of 12  participants, four from each university.</p>
+          <p> With a bye given to the four returning semi-finalists from  2015, a four-stage knockout tournament for the Student Open Championship saw an  Oxford vs Trinity College Dublin final match of Jordan Waters vs John Francis  Martin. The Dudley Hamilton-Miller Trophy was awarded to Jordan after a very  close final with a result of +1 on time. The Students&rsquo; Team championship  consisted of a three-stage knockout tournament due to limited time and the  Edmund Reeve Trophy was awarded to the Cambridge team consisting of Cesar Miranda-Reyes&nbsp;and Craig Winfield who emerged the winners of  their match against the Oxford team consisting of Mark van Loon and Harry  Williams.</p>
+          <p> Despite the consistent rainfall, this was a fantastic event  and great to see students travel far from Oxford (Cambridge and Ireland) to  make it to the tournament.</p>
+          <em>Jordan Waters</em>
+         
+          <table border="0" align="center">
+            <tr>
+              <td align="center"><p><img src="stu-champs/stu-champ-singles-2016.jpg" width="350" alt="Student Champion 2016"  title="Photo: Dr Ian Plummer"></p>
+                <p class="caption">Jordan  Waters, Oxford University, &nbsp;receives the  <br>
+              Dudley Hamilton-Miller Trophy for the  University Singles</p></td>
+              <td><p>&nbsp;</p></td>
+              <td align="center"><p><img src="stu-champs/stu-champ-team-2016a.jpg" width="350" alt="Student Team Champions 2016"  title="Photo: Dr Ian Plummer"></p>
+                <p class="caption">Cesar Miranda-Reyes and Craig Winfield,  Cambridge University, winners <br>
+                  of the
+Edmund Reeve Trophy for the Universities Team  Event.<br>
+                </p></td>
+            </tr>
+          </table>
+          <p>The <a href="/%7Ecroquet/fixtures/studentchamps.shtml">Student Championships</a> are open to all 
+            full-time students either as individuals or as university teams. 
+            Student players from abroad are welcomed. This is a <a href="http://www.croquet.org.uk" target="_blank">Croquet Association</a> organised event.</p> --> 
+          
+          <!--
+          <h2><a name="sfc"></a>2016 Southern Croquet Federation Winners</h2>
+          <p>For the fourth year in a row we won the<a href="http://southern-croquet.org.uk/" target="_blank"> Southern Federation</a> League. This involves local clubs ranging from Oxford down to Ryde on the Isle of White. It was these two teams which met for the final in October at the Winchester Croquet Club.</p>
+          <p align="center"><img src="images/southern_federation_2015.jpg" width="500" height="375" alt="2015 Southern Federation Winners"></p>
+          <p align="center" class="caption">Jordan Waters, Mark van Loon (Captain), Ian Plummer and Martin Lester</p>--> 
+          <center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+<!-- InstanceEnd -->
+</body>
+</html>

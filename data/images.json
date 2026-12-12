@@ -1,4 +1,43 @@
 {
+  "college/archive/cuppers-lincoln1-2018.jpg": {
+    "sha256": "77bf13c65b8227ca52ad31f2140b834dda670909c9d9aacb6494b4af4780b075",
+    "width": 4181,
+    "height": 3617,
+    "variants": [
+      {
+        "url": "images/optimised/cuppers-lincoln1-2018-51d6ae65-480.webp",
+        "width": 480,
+        "height": 415
+      },
+      {
+        "url": "images/optimised/cuppers-lincoln1-2018-51d6ae65-960.webp",
+        "width": 960,
+        "height": 831
+      },
+      {
+        "url": "images/optimised/cuppers-lincoln1-2018-51d6ae65-1440.webp",
+        "width": 1440,
+        "height": 1246
+      }
+    ]
+  },
+  "images/2021_cuppers/cuppers-2021.jpg": {
+    "sha256": "c2e1cf3eb16d76f241e5ee8503192056585488a813b6e18bdb373bcf9efbb805",
+    "width": 716,
+    "height": 561,
+    "variants": [
+      {
+        "url": "images/optimised/cuppers-2021-1e5d6a0f-480.webp",
+        "width": 480,
+        "height": 376
+      },
+      {
+        "url": "images/optimised/cuppers-2021-1e5d6a0f-716.webp",
+        "width": 716,
+        "height": 561
+      }
+    ]
+  },
   "images/2022_cuppers/cuppers-2022-medium.jpg": {
     "sha256": "b504288485643a10e9c1e8d135805b01c94d98194a90d398171f01c53446b690",
     "width": 723,
@@ -16,6 +55,52 @@
       }
     ]
   },
+  "images/2022_cuppers/cuppers-2022a.jpg": {
+    "sha256": "a41bd1cf28ac801850a72bb336b990aa8d1a7adaa998a2f616216135fad20d36",
+    "width": 300,
+    "height": 225,
+    "variants": [
+      {
+        "url": "images/optimised/cuppers-2022a-c177fa4a-300.webp",
+        "width": 300,
+        "height": 225
+      }
+    ]
+  },
+  "images/2023_cuppers/BNC-AS-Hertford-cupper_sms.jpg": {
+    "sha256": "7facdcf90a54f2dd714c7b0f1c2421dc9bcc402ac9b0cbda168910e53bbcf87b",
+    "width": 700,
+    "height": 412,
+    "variants": [
+      {
+        "url": "images/optimised/bnc-as-hertford-cupper-sms-74d7b2be-480.webp",
+        "width": 480,
+        "height": 283
+      },
+      {
+        "url": "images/optimised/bnc-as-hertford-cupper-sms-74d7b2be-700.webp",
+        "width": 700,
+        "height": 412
+      }
+    ]
+  },
+  "images/2023_stu_champs/2023-stu-champs.jpg": {
+    "sha256": "a01a60b58822b2ac3c355149b60d7a66f8ebc09115b31bf5a837461de91db391",
+    "width": 700,
+    "height": 286,
+    "variants": [
+      {
+        "url": "images/optimised/2023-stu-champs-88d71aba-480.webp",
+        "width": 480,
+        "height": 196
+      },
+      {
+        "url": "images/optimised/2023-stu-champs-88d71aba-700.webp",
+        "width": 700,
+        "height": 286
+      }
+    ]
+  },
   "images/2023_varsity/2023-varsity.jpg": {
     "sha256": "f6c0e172072cb97f520ad06f51a2aeed03e87c9105c70e129b3af2402f8caf1e",
     "width": 700,
@@ -30,6 +115,50 @@
         "url": "images/optimised/2023-varsity-9c657a56-700.webp",
         "width": 700,
         "height": 246
+      }
+    ]
+  },
+  "images/2024_cuppers/bnc+seh(winners).jpg": {
+    "sha256": "f26fa1ec76322176f0de5510aa3284f3d8bb6c662b61b8c15f626b6ee5505567",
+    "width": 1024,
+    "height": 639,
+    "variants": [
+      {
+        "url": "images/optimised/bnc-seh-winners-627d3ee9-480.webp",
+        "width": 480,
+        "height": 300
+      },
+      {
+        "url": "images/optimised/bnc-seh-winners-627d3ee9-960.webp",
+        "width": 960,
+        "height": 599
+      },
+      {
+        "url": "images/optimised/bnc-seh-winners-627d3ee9-1024.webp",
+        "width": 1024,
+        "height": 639
+      }
+    ]
+  },
+  "images/2024_stu_champs/stu champs 24 players_sm .jpg": {
+    "sha256": "f5f6b76457f3650b96350195a0fb81dad9069a76d778932b2120ac0fad81a12a",
+    "width": 1024,
+    "height": 389,
+    "variants": [
+      {
+        "url": "images/optimised/stu-champs-24-players-sm-ccc6dbec-480.webp",
+        "width": 480,
+        "height": 182
+      },
+      {
+        "url": "images/optimised/stu-champs-24-players-sm-ccc6dbec-960.webp",
+        "width": 960,
+        "height": 365
+      },
+      {
+        "url": "images/optimised/stu-champs-24-players-sm-ccc6dbec-1024.webp",
+        "width": 1024,
+        "height": 389
       }
     ]
   },
@@ -83,6 +212,47 @@
     "width": 1044,
     "height": 572,
     "variants": []
+  },
+  "images/craig_winfield_singles_winner.jpg": {
+    "sha256": "e14ce219ff1beb544abc2096dea27d73c2fe1df0b56d24daed208389adb494b2",
+    "width": 215,
+    "height": 500,
+    "variants": [
+      {
+        "url": "images/optimised/craig-winfield-singles-winner-ab3516bf-215.webp",
+        "width": 215,
+        "height": 500
+      }
+    ]
+  },
+  "images/d2017_doubles.jpg": {
+    "sha256": "6b48bd682eb49766901a3f253dceec3fb4aa48ba466cf6a1f325eff1a77661f2",
+    "width": 723,
+    "height": 500,
+    "variants": [
+      {
+        "url": "images/optimised/d2017-doubles-bfed0cdf-480.webp",
+        "width": 480,
+        "height": 332
+      },
+      {
+        "url": "images/optimised/d2017-doubles-bfed0cdf-723.webp",
+        "width": 723,
+        "height": 500
+      }
+    ]
+  },
+  "images/doubles_winners.jpg": {
+    "sha256": "e91da64d6a8fefd3afdb7c66cc8b170001cb34de7b1963d798b54e4959854f66",
+    "width": 326,
+    "height": 500,
+    "variants": [
+      {
+        "url": "images/optimised/doubles-winners-e91dccdc-326.webp",
+        "width": 326,
+        "height": 500
+      }
+    ]
   },
   "images/editorial/coaching.jpg": {
     "sha256": "b4772d6269d840159d19f28bb5bcd3ab7c0e918b6e67ddf1654de4125e20693b",
@@ -147,28 +317,6 @@
         "url": "images/optimised/learning-09e6f962-1333.webp",
         "width": 1333,
         "height": 2000
-      }
-    ]
-  },
-  "images/editorial/measuring.jpg": {
-    "sha256": "8f148a3b295b270c4ac06ee722349173ecca595d400a8e86984ace8c0d74a1a9",
-    "width": 2000,
-    "height": 929,
-    "variants": [
-      {
-        "url": "images/optimised/measuring-6c392960-480.webp",
-        "width": 480,
-        "height": 223
-      },
-      {
-        "url": "images/optimised/measuring-6c392960-960.webp",
-        "width": 960,
-        "height": 446
-      },
-      {
-        "url": "images/optimised/measuring-6c392960-1440.webp",
-        "width": 1440,
-        "height": 669
       }
     ]
   },
@@ -300,6 +448,72 @@
     "width": 2556,
     "height": 982,
     "variants": []
+  },
+  "stu-champs/stu-champ-2018-action.jpg": {
+    "sha256": "85e17cf5c29071957c7c50e02af32a22f597e59c53f536c3052fe56ba6487201",
+    "width": 1024,
+    "height": 718,
+    "variants": [
+      {
+        "url": "images/optimised/stu-champ-2018-action-dd626319-480.webp",
+        "width": 480,
+        "height": 337
+      },
+      {
+        "url": "images/optimised/stu-champ-2018-action-dd626319-960.webp",
+        "width": 960,
+        "height": 673
+      },
+      {
+        "url": "images/optimised/stu-champ-2018-action-dd626319-1024.webp",
+        "width": 1024,
+        "height": 718
+      }
+    ]
+  },
+  "stu-champs/stu-champ-doubles-2018.jpg": {
+    "sha256": "2ae7604c8627be60a6bf1c39251d1540cdbca6ccb9aacf668036bbede4d98b08",
+    "width": 1227,
+    "height": 833,
+    "variants": [
+      {
+        "url": "images/optimised/stu-champ-doubles-2018-9e0eb76e-480.webp",
+        "width": 480,
+        "height": 326
+      },
+      {
+        "url": "images/optimised/stu-champ-doubles-2018-9e0eb76e-960.webp",
+        "width": 960,
+        "height": 652
+      },
+      {
+        "url": "images/optimised/stu-champ-doubles-2018-9e0eb76e-1227.webp",
+        "width": 1227,
+        "height": 833
+      }
+    ]
+  },
+  "stu-champs/stu-champ-singles-2018.jpg": {
+    "sha256": "c3eecf6aea107644805b5bfbf2fbb9d8af52fd1bc599e18f834825910d30c451",
+    "width": 1160,
+    "height": 1506,
+    "variants": [
+      {
+        "url": "images/optimised/stu-champ-singles-2018-4df5665e-480.webp",
+        "width": 480,
+        "height": 623
+      },
+      {
+        "url": "images/optimised/stu-champ-singles-2018-4df5665e-960.webp",
+        "width": 960,
+        "height": 1246
+      },
+      {
+        "url": "images/optimised/stu-champ-singles-2018-4df5665e-1160.webp",
+        "width": 1160,
+        "height": 1506
+      }
+    ]
   },
   "varsity/pictures/1978.jpg": {
     "sha256": "9164f278bf7b35a1e46a9dabeeac798f3a1d7415d621ac37554b229911d379f5",

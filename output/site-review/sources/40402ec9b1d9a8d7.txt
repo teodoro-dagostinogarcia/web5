@@ -1,0 +1,132 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OUACC - Week 2 email</title>
+<style>
+* { margin: 0; padding: 0; border-collapse: collapse; font-family: Arial, Helvetica, sans-serif; font-size 10px;
+}
+#container { background-color: #fcfff4; width: 640px; }
+#mytable { width: 100%; background-color: #fcfff4; border: #000000 1px solid; }
+.fifty { width: 50%; background-color: #FFFFFF; }
+.vspacer { height: 15px; background-color: #519160; }
+.title { color: #FF9900; font-weight: bold; font-size: 18px; }
+.link { text-align: center; background-color: #EEEEEE; font-weight: bold; }
+p { margin: 10px; }
+.alert { color: #FF66FF; font-weight: bold; }
+.fg_white { color: white; }
+#footer { color: #FFFFFF; background-color: #bfcf91; text-align: center; }
+.copyright { font-size: 8px; color: #444444; margin: 0 2px 2px 2px; }
+</style>
+</head>
+
+<body>
+<p align="center">Display email <a href="http://users.ox.ac.uk/~croquet/mailshot/wk2/index.htm">in your browser</a></p>
+<table width="100%">
+  <tr>
+    <td></td>
+    <td width="640"><div id="container">
+        <table id="mytable">
+          <tr>
+            <td colspan="2"><a href="http://users.ox.ac.uk/~croquet"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/banner.jpg" width="640" height="97" alt="Oxford University Association Croquet Club banner"></a></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td colspan="2"></td>
+          </tr>
+          <tr>
+            <td colspan="2" ><p class="title">Week 2 - News</p>
+              <p>Good to see so many enthusiastic people coming to the FREE Croquet  Coaching last week despite hail, rain and thunder. I was very impressed with everyone&rsquo;s ability and there is definitely varsity potential for a number of you. Coaching continues with session 2 - details below.</p>
+              <p><strong>Cuppers</strong>. The <a href="http://www.oxfordcroquet.com/oucc/" target="_blank">Cuppers draw</a> has been made and many first round  games have been arranged.</p>
+              <p>There  will be a southern league match on Saturday  Morning 6th May at the lawns.  Consequently the lawns will not be available  until 2 p.m. SPECTATORS WELCOME. Do come and see 'proper competitive croquet' in the  morning.  Play should start ~10:15. </p>
+              <p><strong>Read  on and discover more…</strong></p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk2/coach2.jpg" alt="OUACC - Beginners' Coaching Session" width="320">
+              <p>Coaching   Week 2 - &quot;<a href="http://www.oxfordcroquet.com/coach/beginners/bcn2.asp" target="_blank">lecture notes</a>&quot;</p></td>
+            <td class="fifty"><p class="title">Free Croquet Coaching</p>
+              <p>This week we will introduce how  use the individual components learnt last week into a mechanism to make loads  of hoops in a turn. </p>
+              <p>Do join us at the University <a href="http://users.ox.ac.uk/%7Ecroquet/oucc/directions.shtml" target="_blank">lawns</a> for  the free coaching sessions <strong>5 p.m.  Tuesdays and Thursdays</strong>, <strong>weeks 1 to 4</strong> Trinity Term. All you need  to bring are flat soled shoes. This is FREE - you do not need to be a member</p>
+              <p class="link"><a href="http://users.ox.ac.uk/~croquet/coaching/howtoplay.shtml" target="_blank" >FIND OUT  MORE</a></p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p class="title">Wednesday is Club Night!</p>
+              <p> Wednesday evenings are when Club members know there  will be other people at the lawns. </p>
+              <p> There is scope for getting to know other members and  having games with new people, as well as individual coaching and setting  handicaps.</p>
+              <p>Club  Nights continue throughout the season.</p></td>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk2/players.jpg" width="320" height="224" alt="Student at the OUACC lawns"></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk2/preparing for croquet.jpg" width="320" height="218" alt="Scythes used for lawn preparation"></td>
+            <td class="fifty"><p class="title">Random Croquet Facts</p>
+              <p> Although the antecedents of croquet started before 1830, it  was not until an '<em>enabling technology</em>'  made croquet popular.</p>
+              <p>In  1830 <a href="https://en.wikipedia.org/wiki/Lawn_mower" target="_blank">Edwin Budding</a> invented  the lawn mower! </p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td colspan="2" class="fifty"><p class="title">Want to play on Oxford's Best Lawns?</p>
+              <p>If you have not joined us already, do join!  We have two full-size lawns equipped to  championship standard and all the equipment you need. The lawns are in the University  Parks behind the science area.</p>
+              <p>If you are competitive then croquet is a <span class="alert">Half-Blue  sport </span>and we compete in local and national competitions as well as hosting the  UK Student Championships.</p>
+              <p>We offer members' coaching throughout the season and  really encourage players to play in our friendly fixtures - there is normally a  free pub lunch and drink!</p>
+              <p>The OU Club also welcomes social players who enjoy a relaxing  pursuit to play in the 'lazy' Oxford summer days.</p>
+              <p>Most Cuppers finalists wish that they had joined the Club  in their 1st or 2nd years!</p>
+              <p><a href="http://users.ox.ac.uk/~croquet/oucc/join.shtml" target="_blank">Joining the Club</a> is  easy - students may join for Trinity term (£12) or for the entire Summer (£24). You can  obtain you own key for the equipment hut for a £5 deposit.</p>
+              <p class="link"><a href="http://users.ox.ac.uk/~croquet/oucc/join.shtml" target="_blank">FIND OUT MORE</a></p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p class="title">Play Croquet for the University</p>
+              <p> Any member is welcome to play for the University in  our matches against local teams.  These  matches are played 'handicap' hence a novice or weaker player will get extra  turns to give them an equal chance of winning.</p>
+              <p> Student members are eligible to play in the Varsity  Match.</p>
+              <p>Contact  the Captain, <a href="mailto:mark.vanloon@merton.ox.ac.uk">Mark van Loon</a>, if you are interested in competitive play.</p></td>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk2/Croquet.jpg" width="320" height="248" alt="Mark van loon - OUACC Captain"><br/>
+              Mark posing for his college web site</td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><a href="court.gif" target="_blank"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk2/court.gif" width="320" alt="Standard Croquet lawn - dimensions in yards"></a></td>
+            <td><p class="title">Quick Quiz</p>
+              <p> No prizes but how many different  ways are there to put the hoops into the prepared holes in the croquet lawn and  get a correct lawn setting?</p>
+              <p>There  are six hoops painted white, one has a blue top (the 'starting hoop') and  another a red top (the last hoop).</p></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk0/bar.png" width="640" height="20" alt="layout"></td>
+          </tr>
+          <tr>
+            <td class="fifty"><p class="title">Croquet  Etiquette 1</p>
+              <p> Croquet  is the only game I know where it is up to the players to <em>request </em>a referee.</p>
+              <p>When replacing a ball, which has  crossed the boundary of the lawn, on the yard line, you should face out of the  lawn.</p>
+              <p> This is so there is no suspicion  that you may be seeing where other balls lie and are replacing the ball in a  different position to your advantage.</p>
+              </p></td>
+            <td class="fifty"><img src="http://users.ox.ac.uk/~croquet/mailshot/wk2/ref.jpg" width="320" height="250" alt="Refereeing a shot"></td>
+          </tr>
+          <tr class="vspacer">
+            <td colspan="2" id="footer"><p>This email  has been sent by the <a href="http://users.ox.ac.uk/~croquet/">Oxford  University Association Croquet Club</a>.</p>
+              <p> If  you have any questions please contact us: <a href="mailto:croquet.club@studentclubs.ox.ac.uk">croquet.club@studentclubs.ox.ac.uk</a></p>
+              <p class="copyright">Copyright &copy;2017 Dr Ian Plummer</p></td>
+          </tr>
+        </table>
+      </div></td>
+    <td></td>
+  </tr>
+</table>
+</body>
+</html>

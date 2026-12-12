@@ -1,0 +1,165 @@
+<!DOCTYPE html
+    PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Association Croquet Club - Cuppers Results</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/%7Ecroquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+<style>
+hr { width: 50% }
+h3 { padding: 20px 10px; margin: 0; }
+</style>
+</head>
+
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+    <!--  Get banner and top links bar from source file --> 
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file --> 
+          
+          <div id=sidebar align = left >
+  <ul class="menu1">
+    <li class="top"> <a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/directions.shtml" class="top_link"><span>How to Find Us</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a> </li>
+    <li class="title1"> College Croquet </li>
+    <li class="top"> <a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a> </li>
+    <li class="title1"> Fixtures </li>
+    <li class="top"> <a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a> </li>
+    <li class="top"> <a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a> </li>
+    <li class="title1"> Coaching </li>
+    <li class="top"> <a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a> </li>
+    <li class="title1"> Varsity </li>
+    <li class="top"> <a href="/~croquet/varsity/" class="top_link"><span>Varsity</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a> </li>
+    <li class="title1"> CUPPERS SPONSORS </li>
+    <li class = "top"><span class="top"><a href="https://sipsmith.com/?srsltid=AfmBOorgnSajbzt38yWucW660An1cpmFPjDBgLy-acD-ptrGHb9WS-wF"  target="blank"><img src="/~croquet/includes/sipsmith-small.png" border="0" alt="Sipsmith Gins" title="Sipsmith Gins" align="center" width="190"></a></span></li>
+        <li class = "top"><span class="top"><a href="https://www.croquetengland.org.uk/"  target="blank"><img src="/~croquet/includes/CroquetEngland_Logo_Circle-sm.jpg" border="0" alt="Croquet England" title="Croquet England" align="center" width="190"></a></span></li>
+  </ul>
+</div>
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" -->
+          <p>We hope you are enjoying croquet cuppers.</p>
+          <h3>Results should be emailed promptly to the Cuppers Director to allow the competition to
+            progress swiftly.</h3>
+          <p>Please include the information indicated below. Email templates are given to save you typing too much.</p>
+          <hr>
+          <h2>1). RESULTS: <a href="mailto:2026croquetcuppers@gmail.com?subject=RESULT%20-%20Cuppers%202026&body=Oxford%20email%20address%20(if%20different%20from%20where%20you%20are%20sending%20it):%20%20%0D%0A%0AWinning%20Team%20ID%20(e.g.%20bras2):%20%20%0D%0A%0ALosing%20Team%20ID%20(e.g.%20magd11):%20%20%0D%0A%0AScore%20and/or%20Additional%20Comments:%20%20%0D%0A%0A"> email template</a></h2>
+          <p>Please include:</p>
+          <ul>
+            <li>
+              <p>Your Oxford email address (if different from where you are sending it)</p>
+            </li>
+            <li>
+              <p>Winning Team ID (e.g. bras2)</p>
+            </li>
+            <li>
+              <p>Losing Team ID (e.g. magd11)</p>
+            </li>
+            <li>
+              <p>Score and/or Additional Comments</p>
+            </li>
+          </ul>
+          <hr>
+          <h2>2) EXTENSION REQUESTS: <a href="mailto:2026croquetcuppers@gmail.com?subject=EXTENSION%20-%20Cuppers%202026&body=Oxford%20email%20address%20(if%20different%20from%20where%20you%20are%20sending%20it):%20%20%0D%0A%0AYour%20Team%20ID%20(e.g.%20bras2):%20%20%0D%0A%0AOpponents'%20Team%20ID%20(e.g.%20magd11):%20%20%0D%0A%0ADate%20Requested%20(e.g.%20Tuesday%20of%205th%20May):%20%20%0D%0A%0AReason%20for%20Extension:%20%20%0D%0A"> email template</a></h2>
+          <p>Please include:</p>
+          <ul>
+            <li>
+              <p>Your Oxford email address (if different from where you are sending it)</p>
+            </li>
+            <li>
+              <p>Your Team ID (e.g. bras2)</p>
+            </li>
+            <li>
+              <p>Opponents' Team ID (e.g. magd11)</p>
+            </li>
+            <li>
+              <p>Date Requested (e.g. Tuesday of 5th May)</p>
+            </li>
+            <li>
+              <p>Reason for Extension</p>
+            </li>
+          </ul>
+          <hr>
+          <h2>2) DISPUTE REVIEW: <a href="mailto:2026croquetcuppers@gmail.com?subject=DISPUTE%20-%20Cuppers%202026&body=Oxford%20email%20address%20(if%20different%20from%20where%20you%20are%20sending%20it):%20%20%0D%0A%0AYour%20Team%20ID%20(e.g.%20bras2):%20%20%0D%0A%0AOpponents'%20Team%20ID%20(e.g.%20magd11):%20%20%0D%0A%0AReason%20for%20Dispute:%20%20%0D%0A"> email template</a></h2>
+          <p>If you and the team you are currently playing have a dispute that needs reviewing by the
+            Cuppers Director...</p>
+          <p>Please include:</p>
+          <ul>
+            <li>
+              <p>Your Oxford email address (if different from where you are sending it)</p>
+            </li>
+            <li>
+              <p>Your Team ID (e.g. bras2)</p>
+            </li>
+            <li>
+              <p>Opponents' Team ID (e.g. magd11)</p>
+            </li>
+            <li>
+              <p>Reason for Dispute</p>
+            </li>
+          </ul>
+          <hr>
+          <h3>If the templates are not working for you, please email the Cuppers Director (<a href="mailto:2026croquetcuppers@gmail.com">2026croquetcuppers@gmail.com</a>) directly. </h3>
+          <table align="center" cellpadding="5">
+            <tr>
+              <td bgcolor="#195042"><div align="center"><img src="../includes/sipsmith-small.png" width="190" height="113" alt="Sipsmiths"></div>
+                <p style="color:white;margin:0;padding:0;">Croquet Cuppers 2026 is supported by Sipsmith, our Official Drinks Partner. Founded in London in 2009, Sipsmith was the first copper-pot distillery to open in the city in nearly two centuries, playing a significant role in the revival of small-batch gin production in the UK. The distillery produces its spirits using traditional copper stills and a one-shot distillation process. Its core product, Sipsmith London Dry Gin, is made using a blend of botanicals including juniper berries, citrus peels, and spices, alongside a broader range of expressions such as sloe gin, overproof gin, and flavoured variants. Sipsmith has become an established name in the modern craft spirits sector, combining traditional distillation methods with a contemporary product range, and its support contributes to the delivery of Croquet Cuppers 2026, including the competition finals.</p></td>
+            </tr>
+          </table>
+          
+          <center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+<!-- InstanceEnd -->
+</body>
+</html>

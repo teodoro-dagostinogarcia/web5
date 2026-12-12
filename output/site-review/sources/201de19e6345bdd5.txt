@@ -1,0 +1,218 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Association Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/~croquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/~croquet/stylesheet_blue.css" rel="stylesheet" type="text/css">
+</head>
+
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+    
+    <!--  Get banner and top links bar from source file --> 
+    
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+    
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file --> 
+          
+		  <div id=sidebar align = left >
+  <ul class="menu1">
+    <li class="top"> <a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/directions.shtml" class="top_link"><span>How to Find Us</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a> </li>
+    <li class="top"> <a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a> </li>
+    <li class="title1"> College Croquet </li>
+    <li class="top"> <a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a> </li>
+    <li class="top"> <a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a> </li>
+    <li class="title1"> Fixtures </li>
+    <li class="top"> <a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a> </li>
+    <li class="top"> <a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a> </li>
+    <li class="title1"> Coaching </li>
+    <li class="top"> <a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a> </li>
+    <li class="top"> <a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a> </li>
+    <li class="title1"> Varsity </li>
+    <li class="top"> <a href="/~croquet/varsity/" class="top_link"><span>Varsity</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a> </li>
+    <li class="top"> <a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a> </li>
+    <li class="title1"> CUPPERS SPONSORS </li>
+    <li class = "top"><span class="top"><a href="https://sipsmith.com/?srsltid=AfmBOorgnSajbzt38yWucW660An1cpmFPjDBgLy-acD-ptrGHb9WS-wF"  target="blank"><img src="/~croquet/includes/sipsmith-small.png" border="0" alt="Sipsmith Gins" title="Sipsmith Gins" align="center" width="190"></a></span></li>
+        <li class = "top"><span class="top"><a href="https://www.croquetengland.org.uk/"  target="blank"><img src="/~croquet/includes/CroquetEngland_Logo_Circle-sm.jpg" border="0" alt="Croquet England" title="Croquet England" align="center" width="190"></a></span></li>
+  </ul>
+</div>
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" -->
+          <h1>The Rules of Croquet Cuppers</h1>
+          <ol>
+            <li><strong>Croquet Rules: </strong>
+              <ol type="i">
+                <li>All matches will be played to  <a href="https://www.croquet.org.uk/?p=games/association/laws/7th" target="_blank">The Laws of Association Croquet</a>, with dispensation made for the size of lawn and type of hoops, save that:</li>
+                <li>In rounds other than the quarter-finals, semi-finals, and final, teams may agree local rules dealing with 'special features' of the lawn (e.g. drain covers or trees). These must be agreed before the start of the game.</li>
+                <li>A full copy of the rules can be found <a href="https://www.croquet.org.uk/?p=games/association/laws/7th"> here</a> and a good summary can be downloaded <a href="http://users.ox.ac.uk/~croquet/college/howtoplay.pdf"> here</a>. <br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>Equipment: </strong>
+              <ol type="i">
+                <li>Visiting teams may bring their own mallets. Standard equipment may be substituted for absent or inferior equipment by the visiting team. Thus <a href="https://www.croquet.org.uk/?p=tournament/equipment/ApproBalls" target="_blank">Croquet England-approved balls</a> can be brought and substituted for lightweight or unmarked ones. Hoops should be set to CqE
+                  regulation width (<font size="-1"><sup>1</sup></font>/<font size="-1"><sub>8</sub></font>" to <font size="-1"><sup>3</sup></font>/<font size="-1"><sub>16</sub></font>", 3 mm to 4.5 mm, wider than the ball). </li>
+                <li><i>OUACC equipment may not be borrowed for Cuppers matches held in colleges</i>. <br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>Format: </strong>
+              <ol type="i">
+                <li>Croquet Cuppers takes the form of a seeded knock-out competition. </li>
+                <li>Each match will consist of two doubles 26-point games that are played level (i.e. not handicap). </li>
+                <li>There will be 8 seeded teams based on the previous year's competition (i.e. the quarter-finalists).</li>
+                <li>The remainder of the competition will be filled by a random draw. </li>
+                <li>During each round prior to the quarter finals each team has the option to play one of the games at home (any suitable venue of their choosing). Teams are reminded that the University courts can only be used for Cuppers if <strong>all players involved</strong> are members of OUACC or (in exceptional circumstances) if it has been agreed by the OUACC committee. 
+                <li>For the quarter-finals and semi-finals, games may be played at the OUACC courts upon request to the Cuppers Director. OUACC will endeavour to provide an experienced club member to referee in these rounds, upon request. Should no arrangements be made the matches will continue as with Rule 3(v). (See Rule 6.)</li>
+                <li>The final match will be played at the OUACC courts. The arrangements shall be made by the Cuppers Director at their sole discretion.
+
+<br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>Entries:</strong>
+              <ol type="i">
+                <li>An entry consists of 4 team members (<strong>all at the same college</strong>) with one as team captain. </li>
+                <li>Entries must be made by (a) submitting the <a href="http://users.ox.ac.uk/~croquet/college/cupperssignup.shtml"> cuppers entry form</a> and (b) paying the entry fee. </li>
+                <li>The Cuppers Director has the right to refuse any entry that is incomplete (in either 4(ii)(a) or (b) above), or made after the publicised deadline. </li>
+                <li>There may be multiple entries from a single college.</li>
+                <li>The capacity of the competition is 512 teams. The Cuppers Director has the right to refuse entries submitted once the competition has reached capacity.</li>
+                <li>The Cuppers Director may (at his discretion) remove from the competition any team that makes no effort to arrange their match, and may substitute any extra entry (excluded under 4(iii) or 4(v) above) in their place. (See rule 7(ii)). </li>
+                <li>Note rules below regarding Eligibility (8) and Substitutions (9). <br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>Draw Organisation: </strong>
+              <ol type="i">
+                <li>The rank of the 8 seeded teams will be determined by the results of the previous year's competition, through the interpretation of the Cuppers Director. </li>
+                <li>Teams submitted for entry into the competition will be added to the draw in the following way:
+                  <ol type="a">
+                    <li>The seeded teams will be entered in order of seed, and may be awarded first-round byes. </li>
+                    <li>All remaining teams will be randomly assigned to slots in the draw, filling gaps with first-round byes if necessary. </li>
+
+                  </ol>
+                </li>
+                <li>Any teams not entered into the draw will have their entry fee refunded if applicable. <br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>Deadlines: </strong>
+              <ol type="i">
+                <li>Deadlines for entry, arranging matches, and round completion will be determined and advertised by the Cuppers Director. The deadlines are considered to be midnight at the end of the stated day. A team that does not comply with an advertised deadline may be forced to concede their match or may be substituted under 4(vi) above. See also 7(ii)-(iii) below. <br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>Arranging matches: </strong>
+              <ol type="i">
+                <li>During the rounds before the quarter-final stage, arranging matches is the responsibility of both teams involved. Contact details of team captains will be published on the OUACC website for this purpose. During the last three rounds, matches will be played
+                  at times arranged by OUACC, unless otherwise stated by OUACC. </li>
+                <li>Matches not played, or whose results fail to reach the Cuppers Director by the deadline, may be decided on the toss of a coin by the Cuppers Director. (Alternatively the Director may knock out both teams and replace them with an extra entry, by the power under 4(vi) above). Games must be played by the deadline notwithstanding that the strongest team cannot be raised within the allowed time slot. </li>
+                <li>A team may claim a match if they can demonstrate to the Cuppers Director that they have made reasonable efforts to arrange the match before the deadline and that their opponents have not.</li>
+                <li>The winning side is responsible for notifying the Cuppers Director of the outcome of the match such that it is received before the deadline for results. <br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>Eligibility: </strong>
+              <ol type="i">
+                <li>Team members must be matriculated members of the University fulfilling the requirements to be eligible to compete in the Varsity match as defined in the OU Blues Committee's '<i><a href="https://www.sport.ox.ac.uk/files/varsity-match-eligibility-rules" target="_blank">Eligibility to Compete in a Varsity Match</a></i>'. </li>
+                <li>Entrants may only represent the college or hall of which they are currently full members. Clinical medics may choose to represent Osler House instead of their college. </li>
+                <li>Each team will contain players who must not play or have played in any other team. <br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>Substitutions: </strong>
+              <ol type="i">
+                <li>Any person, fulfilling, Rules 8(i)-(iii) who has not played for another team, may join a team and play for that team. </li>
+                <li>The team captain is responsible for making the Cuppers Director aware of the name of the intended substitute before the relevant game takes place. <br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>Time limits:</strong>
+              <ol type="i">
+                <li>Teams may practice for 5 minutes before the game. </li>
+                <li>Games may be played to a time limit, if desired. If one game is played to a time limit then the other game must also be played to the same time limit. Recommended reasonable time limits are between 2 and 3<font size="-1"><sup>1</sup></font>/<font size="-1"><sub>2</sub> </font>hours. If no agreement can be reached, there will be no time limit. </li>
+                <li>Matches arranged by OUACC will be played to a time limit of 3 hours unless otherwise set by OUACC. <br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>The Winner: </strong>
+              <ol type="i">
+                <li>A match consists of two doubles games. Standard doubles rules are for each player to have one colour ball, but 'alternate stroke' doubles can be played if both teams agree. </li>
+                <li>The winner of the match is the team that wins both games, or in the event of each side winning a game the side that has made the most hoop and peg points overall will win. </li>
+                <li>In the event of a draw, unfinished games will be played until one of the sides scores a point ('a golden hoop'), that side becoming the winner. For finished games a play-off or a mutually agreed contest takes place. <br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>Matters of Dispute:</strong>
+              <ol type="i">
+                <li>Any matters of dispute can be referred to the Cuppers Director for clarification or arbitration. If the Cuppers Director has a link to any party affected by the dispute they must refer the matter to the OUACC President or to the OUACC Committee as appropriate. </li>
+                <li>Teams wishing to appeal a decision of the Cuppers Director may refer the matter to the OUACC Committee.</li>
+                <li>The decision of the arbitrator under 12(i) above is final . <br>
+                  &nbsp; </li>
+              </ol>
+            </li>
+            <li><strong>Alterations to the Rules:</strong>
+              <ol type="i">
+                <li>These rules must be kept up-to-date by the Cuppers Director. </li>
+                <li>Alterations to the rules may only be made by a resolution of the Croquet Committee. </li>
+              </ol>
+            </li>
+          </ol>
+          <p>Version 30-Jun-2018, checked 24.ii.22</p>
+          
+          <center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+<!-- InstanceEnd -->
+</body>
+</html>

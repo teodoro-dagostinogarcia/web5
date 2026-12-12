@@ -1,0 +1,404 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<!-- InstanceBegin template="/Templates/template.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Oxford University Croquet Club - Welcome!</title>
+<!-- InstanceEndEditable -->
+<meta http-equiv="Content-Type"
+ content="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="/%7Ecroquet/favico.ico">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+<link href="/%7Ecroquet/stylesheet_blue.css" rel="stylesheet"
+ type="text/css">
+</head>
+<body background="/~croquet/Background_light_grey.jpg">
+<center>
+  <table border="0" cellpadding="0" cellspacing="0" width="1000px">
+    
+    <!--  Get banner and top links bar from source file --> 
+    
+    <!-- HTML source to control OUACC Banner and top links bar -->
+
+<div><br>
+</div>
+<tr >
+  <td align="center" valign="middle" height="130"><a href="/~croquet"><img src="/~croquet/images/OUACC_mallet_crown.png" border="0" alt="OUACC Logo" title="OUACC Home" height="130"></a></td>
+  <td width="100%" align="center" valign="middle"><IMG SRC="/~croquet/Banner_blue_w_logo.png" ALT="Oxford University Croquet Club"></td>
+</tr>
+<tr bgcolor="#002147" >
+  <td><div class="sidebart"> OUACC Info </div></td>
+  <td width="100%" align="center" valign="middle"><!-- Beginning of top links bar -->
+    
+    <div id=topbar align = center >
+      <ul class="menu">
+        <li class="top"> <a href="/~croquet" class="top_link"><span>Home</span></a> </li>
+        <li class="top"> <a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a> </li>
+        <li class="top"> <a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a> </li>
+        <li class="top"> <a href="http://www.oxfordcroquet.com/oucc/" class="top_link"><span>Cuppers Draw</span></a> </li>
+        <li class="top"> <a href="/~croquet/fixtures/index.shtml" class="top_link"><span>Fixtures Calendar</span></a> </li>
+        <li class="top"> <a href="/~croquet/varsity/photos.shtml" class="top_link"><span>Photos</span></a> </li>
+      </ul>
+    </div></td>
+</tr>
+
+    
+    <tbody>
+      <tr valign="top">
+        <td bgcolor="#dddddd"><!-- Get side navigation bar from file --> 
+          
+          <div id=sidebar align = left >
+<ul class="menu1">
+	
+	<li class="top">
+	<a href="/~croquet/oucc/about.shtml" class="top_link"><span>About the Club</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/join.shtml" class="top_link"><span>Join Now!</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/committee.shtml" class="top_link"><span>Committee</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/directions.shtml" class="top_link"><span>Club Location</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/history.shtml" class="top_link"><span>History</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/oucc/documents.shtml" class="top_link"><span>Club Documents</span></a>
+	</li>
+        <li class="top">
+	<a href="/~croquet/oucc/byelaws.shtml" class="top_link"><span>Byelaws</span></a>
+	</li>
+
+<li class="title1">
+	College Croquet
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersintro.shtml" class="top_link"><span>Cuppers</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cupperscaptains.shtml" class="top_link"><span>College Captains</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/equipment.shtml" class="top_link"><span>Equipment</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/college/cuppersarchive.shtml" class="top_link"><span>Cuppers Archive</span></a>
+	</li>
+
+<li class="title1">
+	Fixtures
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/" class="top_link"><span>Calendar</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/fixtures/studentchamps.shtml" class="top_link"><span>Student Championship</span></a>
+	</li>
+	
+<li class="title1">
+	Coaching
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/demomatch.shtml" class="top_link"><span>Demonstration Match</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/coaching/howtoplay.shtml" class="top_link"><span>Learn to Play</span></a>
+	</li>
+	<li class="top">
+        <a href="/~croquet/coaching/handicapping.shtml" class="top_link"><span>Handicapping</span></a>
+        </li>
+        <li class="top">
+	<a href="/~croquet/coaching/intermediate.shtml" class="top_link"><span>Intermediate Coaching</span></a>
+	</li>
+<li class="title1">
+	Varsity
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/" class="top_link"><span>Varsity </span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/archive.shtml" class="top_link"><span>Varsity Archive</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/varsity_results.shtml" class="top_link"><span>Results</span></a>
+	</li>
+	<li class="top">
+	<a href="/~croquet/varsity/halfblue.shtml" class="top_link"><span>Half Blues</span></a>
+	</li>
+
+<li class="title1">
+	OUR SPONSORS
+	</li>
+
+	<li class = "top">
+	<a href="https://primeofficespace.co.uk/oxford"><img src="/~croquet/images/primefind.gif" border="0" alt="Prime Find" title="Prime Find" align="center" width="190"></a>
+	</li>
+
+</ul>
+</div>
+
+</td>
+        <td colspan="2" class="bodytext" bgcolor="#FFFFFF"><!-- InstanceBeginEditable name="contents" -->
+          <h1>Half Blues Awarded for Croquet</h1>
+          <p>Croquet is a Half Blue sport in Oxford. Half Blues are
+            currently awarded to players who play off a handicap of 8<sup>&#8225;</sup> or lower at the annual Varsity match, although
+            these criteria have been different in the past. Here we aim to maintain
+            a record of all Half Blues awarded for croquet. If you received a Half
+            Blue and are not on the list, please let us know.</p>
+          <table cellpadding="2" cellspacing="0" height="817">
+            <tbody>
+              <tr>
+                <th height="19">Player</th>
+                <th height="19">Years Awarded</th>
+              </tr>
+              <tr>
+                <td height="2">Charlie Sharpe</td>
+                <td height="2">2024, 2025</td>
+              </tr>
+              <tr>
+                <td height="2">Teddy Wilmot-Sitwell</td>
+                <td height="2">2022</td>
+              </tr>
+              <tr>
+                <td height="2">Mark Baker</td>
+                <td height="2">2019, 2021</td>
+              </tr>
+              <tr>
+                <td height="2">Thomas Peak</td>
+                <td height="2">2018</td>
+              </tr>
+              <tr>
+                <td height="2">John-Francis Martin</td>
+                <td height="2">2018</td>
+              </tr>
+              <tr>
+                <td height="2">Kirandeep Saini</td>
+                <td height="2">2018</td>
+              </tr>
+              <tr>
+                <td height="2">Mark van Loon*</td>
+                <td height="2">2018, 2019</td>
+              </tr>
+              <tr>
+                <td height="2">Jordan Waters</td>
+                <td height="2">2016, 2017</td>
+              </tr>
+              <tr>
+                <td height="2">Martin Lester</td>
+                <td height="2">2015</td>
+              </tr>
+              <tr>
+                <td height="2">Joel Taylor</td>
+                <td height="2">2013</td>
+              </tr>
+              <tr>
+                <td height="2">Richard Sykes</td>
+                <td height="2">2013, 2015</td>
+              </tr>
+              <tr>
+                <td height="2">William Gee*</td>
+                <td height="2">2011, 2012, 2013, 2014</td>
+              </tr>
+              <tr>
+                <td height="2">Nigel Urban</td>
+                <td height="2">2011</td>
+              </tr>
+              <tr>
+                <td height="2">Robert Wilkinson</td>
+                <td height="2">2009</td>
+              </tr>
+              <tr>
+                <td height="2">Harry Fisher</td>
+                <td height="2">2009, 2011, 2013, 2014</td>
+              </tr>
+              <tr>
+                <td height="2">Thomas Whiteley</td>
+                <td height="2">2008, 2010</td>
+              </tr>
+              <tr>
+                <td height="2">Samuel Mooring</td>
+                <td height="2">2006</td>
+              </tr>
+              <tr>
+                <td height="2">Mark Snow</td>
+                <td height="2">2005</td>
+              </tr>
+              <tr>
+                <td height="19">Andrew Cottrell</td>
+                <td height="19">2005</td>
+              </tr>
+              <tr>
+                <td height="19">Jonathan Kirby*</td>
+                <td height="19">2003, 2004, 2005</td>
+              </tr>
+              <tr>
+                <td height="19">Simon Procter</td>
+                <td height="19">2003</td>
+              </tr>
+              <tr>
+                <td height="19">Stuart Romeril</td>
+                <td height="19">2002, 2003</td>
+              </tr>
+              <tr>
+                <td height="19">Mark Gooding</td>
+                <td height="19">2002, 2003, 2004</td>
+              </tr>
+              <tr>
+                <td height="19">Guy Towlson</td>
+                <td height="19">2001, 2002</td>
+              </tr>
+              <tr>
+                <td height="19">Jenny Williams</td>
+                <td height="19">2000</td>
+              </tr>
+              <tr>
+                <td height="19">Doug Burns</td>
+                <td height="19">1997</td>
+              </tr>
+              <tr>
+                <td height="19">Iain Fratter</td>
+                <td height="19">1996</td>
+              </tr>
+              <tr>
+                <td height="19">Chris Farthing</td>
+                <td height="19">1995</td>
+              </tr>
+              <tr>
+                <td height="19">Phil Rees</td>
+                <td height="19">1995, 1996</td>
+              </tr>
+              <tr>
+                <td height="19">David Burns</td>
+                <td height="19">1995, 1996</td>
+              </tr>
+              <tr>
+                <td height="19">Mike Porter</td>
+                <td height="19">1995</td>
+              </tr>
+              <tr>
+                <td height="19">Phil Camp</td>
+                <td height="19">1994</td>
+              </tr>
+              <tr>
+                <td height="19">Dominic Wreford</td>
+                <td height="19">1993, 1994</td>
+              </tr>
+              <tr>
+                <td height="19">Robin Brown</td>
+                <td height="19">1990</td>
+              </tr>
+              <tr>
+                <td height="19">Tony Whyte</td>
+                <td height="19">1990</td>
+              </tr>
+              <tr>
+                <td height="19">Michael O'Shaughnessy</td>
+                <td height="19">1990</td>
+              </tr>
+              <tr>
+                <td height="19">Peter Turner</td>
+                <td height="19">1989, 1990</td>
+              </tr>
+              <tr>
+                <td height="19">Mike Ainley-Walker</td>
+                <td height="19">1988, 1989, 1990</td>
+              </tr>
+              <tr>
+                <td height="19">Nigel Williams</td>
+                <td height="19">1988, 1989, 1990</td>
+              </tr>
+              <tr>
+                <td height="19">Stephen Heyes</td>
+                <td height="19">1988</td>
+              </tr>
+              <tr>
+                <td height="19">David Orchard</td>
+                <td height="19">1987, 1988</td>
+              </tr>
+              <tr>
+                <td height="19">Jon Calver</td>
+                <td height="19">1987</td>
+              </tr>
+              <tr>
+                <td height="19">John Watts</td>
+                <td height="19">1987</td>
+              </tr>
+              <tr>
+                <td height="19">Nick Luff</td>
+                <td height="19">1986,1987</td>
+              </tr>
+              <tr>
+                <td height="19">Andrew Sedcole</td>
+                <td height="19">1986</td>
+              </tr>
+              <tr>
+                <td height="19">Mark Wormald</td>
+                <td height="19">1985, 1986, 1987, 1988</td>
+              </tr>
+              <tr>
+                <td height="19">David Cohen</td>
+                <td height="19">1985, 1986</td>
+              </tr>
+              <tr>
+                <td height="19">David Peterson</td>
+                <td height="19">1985, 1986, 1987</td>
+              </tr>
+              <tr>
+                <td height="19">Tim Russell</td>
+                <td height="19">1984, 1985</td>
+              </tr>
+              <tr>
+                <td height="19">John Black</td>
+                <td height="19">1984, 1985</td>
+              </tr>
+              <tr>
+                <td height="19">Toby Brereton</td>
+                <td height="19">1984</td>
+              </tr>
+              <tr>
+                <td height="19">Ian Plummer</td>
+                <td height="19">1984</td>
+              </tr>
+              <tr>
+                <td height="19">Adam Berry*</td>
+                <td height="19">1983, 1984, 1985, 1986</td>
+              </tr>
+              <tr>
+                <td height="19">Nigel Harper</td>
+                <td height="19">1983</td>
+              </tr>
+              <tr>
+                <td height="19">Robert Andrews</td>
+                <td height="19">1983</td>
+              </tr>
+              <tr>
+                <td height="19">Marty Burns</td>
+                <td height="19">1982</td>
+              </tr>
+              <tr>
+                <td height="19">Peter West</td>
+                <td height="19">1982</td>
+              </tr>
+              <tr>
+                <td height="19">Phil Boddington</td>
+                <td height="19">1982</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>* Awarded a Full Blue (Adam Berry 1984, Jonathan Kirby 2004, William Gee 2011, Mark van Loon 2018)<br>
+          <sup>&#8225;</sup>2018: Qualifying handicap for Half-Blue raised from 6 to 8 handicap ratified by Blues Committee HT2018</p>
+<center>
+  <h3><span class="copyright">&copy; 2026 Oxford University Association Croquet Club</span></h3>
+</center>
+<!-- InstanceEndEditable --></td>
+      </tr>
+    </tbody>
+  </table>
+</center>
+<!-- InstanceEnd -->
+</body>
+</html>
