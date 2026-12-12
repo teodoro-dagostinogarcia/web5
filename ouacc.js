@@ -2,6 +2,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const nav = document.getElementById("main-nav");
     const toggle = document.querySelector(".nav-toggle");
     const groups = document.querySelectorAll(".nav-group");
+    const compactMenu = window.matchMedia("(max-width: 1100px)");
 
     function closeGroups() {
         groups.forEach(function (group) {
@@ -39,10 +40,29 @@ document.addEventListener("DOMContentLoaded", function () {
         menu.id = "nav-submenu-" + index;
         button.setAttribute("aria-controls", menu.id);
         group.addEventListener("pointerenter", function () {
-            group.classList.remove("is-dismissed");
+            if (!compactMenu.matches) {
+                closeGroups();
+                group.classList.remove("is-dismissed");
+                group.classList.add("is-open");
+                button.setAttribute("aria-expanded", "true");
+            }
+        });
+        group.addEventListener("pointerleave", function () {
+            if (!compactMenu.matches && !group.contains(document.activeElement)) {
+                group.classList.remove("is-open");
+                group.classList.add("is-dismissed");
+                button.setAttribute("aria-expanded", "false");
+            }
         });
         group.addEventListener("focusin", function () {
             group.classList.remove("is-dismissed");
+        });
+        group.addEventListener("focusout", function (event) {
+            if (!group.contains(event.relatedTarget)) {
+                group.classList.remove("is-open");
+                group.classList.add("is-dismissed");
+                button.setAttribute("aria-expanded", "false");
+            }
         });
         button.addEventListener("click", function (event) {
             event.preventDefault();
@@ -78,6 +98,30 @@ document.addEventListener("DOMContentLoaded", function () {
                 nav.classList.remove("is-open");
             }
         }
+    });
+
+    // Keep hash links usable when their destination is inside a collapsed record.
+    function revealAnchor() {
+        let id;
+        try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
+        const target = id && document.getElementById(id);
+        if (!target) return;
+        let parent = target.parentElement;
+        while (parent) {
+            if (parent.tagName === "DETAILS") parent.open = true;
+            parent = parent.parentElement;
+        }
+    }
+    revealAnchor();
+    window.addEventListener("hashchange", revealAnchor);
+
+    // A menu opened on a phone should not remain expanded after a breakpoint change.
+    compactMenu.addEventListener("change", function () {
+        if (toggle && nav) {
+            toggle.setAttribute("aria-expanded", "false");
+            nav.classList.remove("is-open");
+        }
+        closeGroups();
     });
 
     // Make images lazy by default, except the brand mark (logo) which should load eagerly.

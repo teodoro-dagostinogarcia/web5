@@ -11,10 +11,32 @@ from xml.sax.saxutils import escape
 import json
 import argparse
 import re
+from urllib.parse import urlsplit, unquote
+from html import escape as html_escape
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE_URL = "https://teodoro-dagostinogarcia.github.io/web5/"
 EXCLUDED = {"404.html", "search.html", "coaching/index.html", "college/join.html"}
+CLUB = json.loads((ROOT / "data/club.json").read_text(encoding="utf-8"))
+IMAGES = json.loads((ROOT / "data/images.json").read_text(encoding="utf-8")) if (ROOT / "data/images.json").exists() else {}
+
+
+def page_family(url):
+    if url == "index.html":
+        return "home"
+    if url in {"404.html", "search.html"}:
+        return "utility"
+    if "/reports/" in url or "/archive/" in url or url in {
+        "varsity/photos.html", "varsity/oxfordteam.html", "varsity/varsity_results.html",
+        "varsity/halfblue.html", "varsity/archive.html", "varsity/matchreports.html",
+        "college/cuppersarchive.html",
+    }:
+        return "archive"
+    if url in {"oucc/join.html", "oucc/directions.html", "members.html", "fixtures/index.html",
+               "fixtures/studentchamps.html", "college/cuppersintro.html", "college/cupperssignup.html",
+               "college/cuppersresults.html", "college/cupperspaypal.html"}:
+        return "practical"
+    return "reading"
 
 
 def site_pages():
@@ -26,6 +48,8 @@ def site_pages():
 
 
 def section_for(url):
+    if url == "college/equipment.html":
+        return "play"
     if url == "index.html":
         return "home"
     if url == "search.html":
@@ -35,13 +59,24 @@ def section_for(url):
     return {
         "oucc": "club", "coaching": "play", "college": "cuppers",
         "varsity": "varsity", "fixtures": "fixtures",
-    }.get(url.split("/")[0], "more")
+    }.get(url.split("/")[0], "club")
 
 
 def render_component(template, url):
     prefix = "../" * (len(Path(url).parts) - 1)
     section = section_for(url)
     rendered = template.replace("{{root}}", prefix).rstrip()
+    rows = "".join('<tr><th scope="row">' + escape(fee["category"]) + '</th><td>' +
+                   escape(fee["period"]) + '</td><td>£' + str(fee["price"]) + '</td></tr>'
+                   for fee in CLUB["membership"]["fees"])
+    replacements = {
+        "email": CLUB["email"], "booking_url": CLUB["booking_url"],
+        "applications_open": CLUB["membership"]["applications_open"],
+        "key_deposit": str(CLUB["membership"]["key_deposit"]),
+    }
+    for key, value in replacements.items():
+        rendered = rendered.replace("{{" + key + "}}", escape(value))
+    rendered = rendered.replace("{{membership_rows}}", rows)
     rendered = re.sub(r"\{\{active:(\w+)\}\}",
                       lambda match: " active" if match[1] == section else "", rendered)
     # Set the current page independently of the highlighted section.
@@ -54,16 +89,89 @@ def render_component(template, url):
 
 
 def render_page(source, url, templates):
+    for field in ("key_deposit", "applications_open"):
+        source = re.sub(r'<!-- CLUB:' + field + r' -->.*?<!-- /CLUB:' + field + r' -->',
+                        lambda _, field=field: '<!-- CLUB:' + field + ' -->' +
+                        html_escape(str(CLUB["membership"][field])) + '<!-- /CLUB:' + field + ' -->', source, flags=re.S)
+    source = re.sub(r'<body\b[^>]*>',
+                    lambda match: re.sub(r'\sdata-page-type="[^"]*"', '', match[0])[:-1] +
+                    f' data-page-type="{page_family(url)}">', source, count=1)
+    parents = {"club": ("oucc/about.html", "The Club"), "play": ("coaching/howtoplay.html", "Learn"),
+               "cuppers": ("college/cuppersintro.html", "Cuppers"), "varsity": ("varsity/index.html", "Varsity"),
+               "fixtures": ("fixtures/index.html", "Fixtures")}
+    prefix = "../" * (len(Path(url).parts) - 1)
+    trail = '<a href="' + prefix + 'index.html">Home</a>'
+    if section_for(url) in parents:
+        target, label = parents[section_for(url)]
+        trail += ' / ' + (label if target == url else '<a href="' + prefix + target + '">' + label + '</a>')
+    source = re.sub(r'<(?:div|nav) class="breadcrumb"[^>]*>.*?</(?:div|nav)>',
+                    lambda _: '<nav class="breadcrumb" aria-label="Breadcrumb">' + trail + '</nav>', source, flags=re.S)
     for name, template in templates.items():
         start = f"<!-- BEGIN SHARED {name.upper()} -->"
         end = f"<!-- END SHARED {name.upper()} -->"
         pattern = re.escape(start) + r".*?" + re.escape(end)
+        if start not in source and name not in {"header", "footer"}:
+            continue
         component = render_component(template, url)
         source, count = re.subn(pattern, lambda _: start + "\n" + component + "\n" + end,
                                 source, flags=re.S)
         if count != 1:
             raise ValueError(f"Expected one shared {name} region in {url}; found {count}")
-    return source
+    def contact(match):
+        link = match[0]
+        old = re.search(r'href="mailto:([^"?]+)', link)
+        if not old:
+            return link
+        link = link.replace('href="mailto:' + old[1], 'href="mailto:' + html_escape(CLUB["email"]))
+        if re.search(r'>' + re.escape(old[1]) + r'</a>$', link):
+            link = link.replace('>' + old[1] + '</a>', '>' + html_escape(CLUB["email"]) + '</a>')
+        return link
+    source = re.sub(r'<a\b[^>]*data-club-contact="true"[^>]*>.*?</a>', contact, source, flags=re.S)
+    source = re.sub(r'<a\b[^>]*data-club-booking="true"[^>]*>',
+                    lambda m: re.sub(r'href="[^"]*"', 'href="' + html_escape(CLUB["booking_url"], quote=True) + '"', m[0]), source)
+    return render_images(source, url)
+
+
+class ImageAttributes(HTMLParser):
+    def handle_starttag(self, tag, attrs):
+        self.attrs = dict(attrs)
+
+
+def render_images(source, url):
+    def image(match):
+        parser = ImageAttributes()
+        parser.feed(match[0])
+        attrs = parser.attrs
+        original = attrs.get("data-source", attrs.get("src", ""))
+        if urlsplit(original).scheme:
+            return match[0]
+        path = (ROOT / Path(url).parent / unquote(original)).resolve()
+        try:
+            key = path.relative_to(ROOT).as_posix()
+        except ValueError:
+            return match[0]
+        info = IMAGES.get(key)
+        if info:
+            attrs["width"], attrs["height"] = str(info["width"]), str(info["height"])
+            variants = info["variants"]
+            if variants:
+                prefix = "../" * (len(Path(url).parts) - 1)
+                attrs["data-source"] = original
+                preferred = next((v for v in variants if v["width"] >= 960), variants[-1])
+                attrs["src"] = prefix + preferred["url"]
+                attrs["srcset"] = ", ".join(prefix + v["url"] + " " + str(v["width"]) + "w" for v in variants)
+                attrs["sizes"] = "(max-width: 900px) calc(100vw - 72px), (max-width: 1200px) calc(100vw - 360px), 960px"
+                if attrs.get("data-size") == "card":
+                    attrs["sizes"] = "(max-width: 600px) calc(100vw - 32px), 360px"
+                if attrs.get("fetchpriority") == "high":
+                    attrs["sizes"] = "(max-width: 900px) 100vw, 650px"
+        if "images/partners/" in original:
+            attrs["data-logo"] = "true"
+        attrs.setdefault("loading", "eager" if "brand-mark" in attrs.get("class", "") else "lazy")
+        attrs.setdefault("decoding", "async")
+        return "<img " + " ".join(key if value is None else key + '="' + html_escape(value, quote=True) + '"'
+                                  for key, value in attrs.items()) + ">"
+    return re.sub(r'<img\b[^>]*>', image, source, flags=re.S | re.I)
 
 
 class Page(HTMLParser):
@@ -103,7 +211,7 @@ def main():
     parser.add_argument("--check", action="store_true", help="Fail if generated files need updating")
     args = parser.parse_args()
     templates = {name: (ROOT / "_includes" / f"{name}.html").read_text(encoding="utf-8")
-                 for name in ("header", "footer")}
+                 for name in ("header", "footer", "sponsor", "membership")}
     stale = []
 
     def update(path, content):
@@ -128,6 +236,9 @@ def main():
             "title": " ".join("".join(page.heading).split()),
             "url": url,
             "text": " ".join(" ".join(page.text).split()),
+            "section": {"club": "The Club", "play": "Learn", "cuppers": "Cuppers",
+                        "varsity": "Varsity", "fixtures": "Fixtures", "home": "Home"}.get(section_for(url), "The Club"),
+            "archive": page_family(url) == "archive" or url in {"college/join.html", "oucc/constitution.html", "oucc/codeofconduct.html"},
         })
 
     update(ROOT / "search-index.json", json.dumps(entries, ensure_ascii=False, indent=2) + "\n")

@@ -1,0 +1,24 @@
+name: Check website
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Check generated pages
+        run: python scripts/update_site.py --check
+      - name: Check content and local assets
+        run: python scripts/check_site.py
+      - name: Check JavaScript syntax
+        run: |
+          node --check ouacc.js
+          node --check search.js

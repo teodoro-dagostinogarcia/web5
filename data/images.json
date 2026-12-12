@@ -1,0 +1,1051 @@
+{
+  "images/2022_cuppers/cuppers-2022-medium.jpg": {
+    "sha256": "b504288485643a10e9c1e8d135805b01c94d98194a90d398171f01c53446b690",
+    "width": 723,
+    "height": 458,
+    "variants": [
+      {
+        "url": "images/optimised/cuppers-2022-medium-829dc9f4-480.webp",
+        "width": 480,
+        "height": 304
+      },
+      {
+        "url": "images/optimised/cuppers-2022-medium-829dc9f4-723.webp",
+        "width": 723,
+        "height": 458
+      }
+    ]
+  },
+  "images/2023_varsity/2023-varsity.jpg": {
+    "sha256": "f6c0e172072cb97f520ad06f51a2aeed03e87c9105c70e129b3af2402f8caf1e",
+    "width": 700,
+    "height": 246,
+    "variants": [
+      {
+        "url": "images/optimised/2023-varsity-9c657a56-480.webp",
+        "width": 480,
+        "height": 169
+      },
+      {
+        "url": "images/optimised/2023-varsity-9c657a56-700.webp",
+        "width": 700,
+        "height": 246
+      }
+    ]
+  },
+  "images/2024_varsity/2024-varsity.jpg": {
+    "sha256": "a5d2c3472568c44df186fd63ecf3ba9a4ecf29652930f5d8f491e76e7f8fd14e",
+    "width": 1024,
+    "height": 383,
+    "variants": [
+      {
+        "url": "images/optimised/2024-varsity-5d9031a9-480.webp",
+        "width": 480,
+        "height": 180
+      },
+      {
+        "url": "images/optimised/2024-varsity-5d9031a9-960.webp",
+        "width": 960,
+        "height": 359
+      },
+      {
+        "url": "images/optimised/2024-varsity-5d9031a9-1024.webp",
+        "width": 1024,
+        "height": 383
+      }
+    ]
+  },
+  "images/2025_stu_champs/2025-stu-champs-sm.jpg": {
+    "sha256": "fe5ce8ac8e123966441bf6638473dd0daecf8830cb7178da3a531009f167deb2",
+    "width": 700,
+    "height": 375,
+    "variants": [
+      {
+        "url": "images/optimised/2025-stu-champs-sm-9850fdb7-480.webp",
+        "width": 480,
+        "height": 257
+      },
+      {
+        "url": "images/optimised/2025-stu-champs-sm-9850fdb7-700.webp",
+        "width": 700,
+        "height": 375
+      }
+    ]
+  },
+  "images/ca-logo.png": {
+    "sha256": "f7b3aabb565d704f553b12a180f076b8ea1a9a0c41a07a8280266cad9ad4fd9e",
+    "width": 91,
+    "height": 91,
+    "variants": []
+  },
+  "images/CA.png": {
+    "sha256": "e01a89e038fb67815f2d1197df643089951b8b98d8a1284ae6ff1791b3cd2bac",
+    "width": 1044,
+    "height": 572,
+    "variants": []
+  },
+  "images/editorial/coaching.jpg": {
+    "sha256": "b4772d6269d840159d19f28bb5bcd3ab7c0e918b6e67ddf1654de4125e20693b",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/coaching-7dd5f189-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/coaching-7dd5f189-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/coaching-7dd5f189-1440.webp",
+        "width": 1440,
+        "height": 960
+      }
+    ]
+  },
+  "images/editorial/feet.jpg": {
+    "sha256": "15a33a3231e2ed0ef8c8f7cc9947b92268af57bb78e3b4eb20bb773757b3b8b7",
+    "width": 2000,
+    "height": 1068,
+    "variants": [
+      {
+        "url": "images/optimised/feet-7af09885-480.webp",
+        "width": 480,
+        "height": 256
+      },
+      {
+        "url": "images/optimised/feet-7af09885-960.webp",
+        "width": 960,
+        "height": 513
+      },
+      {
+        "url": "images/optimised/feet-7af09885-1440.webp",
+        "width": 1440,
+        "height": 769
+      }
+    ]
+  },
+  "images/editorial/learning.jpg": {
+    "sha256": "1fa01bd08d1895fa0f231be2623cb9e17e8f484215ad2da5628189942872eeb7",
+    "width": 1333,
+    "height": 2000,
+    "variants": [
+      {
+        "url": "images/optimised/learning-09e6f962-480.webp",
+        "width": 480,
+        "height": 720
+      },
+      {
+        "url": "images/optimised/learning-09e6f962-960.webp",
+        "width": 960,
+        "height": 1440
+      },
+      {
+        "url": "images/optimised/learning-09e6f962-1333.webp",
+        "width": 1333,
+        "height": 2000
+      }
+    ]
+  },
+  "images/editorial/measuring.jpg": {
+    "sha256": "8f148a3b295b270c4ac06ee722349173ecca595d400a8e86984ace8c0d74a1a9",
+    "width": 2000,
+    "height": 929,
+    "variants": [
+      {
+        "url": "images/optimised/measuring-6c392960-480.webp",
+        "width": 480,
+        "height": 223
+      },
+      {
+        "url": "images/optimised/measuring-6c392960-960.webp",
+        "width": 960,
+        "height": 446
+      },
+      {
+        "url": "images/optimised/measuring-6c392960-1440.webp",
+        "width": 1440,
+        "height": 669
+      }
+    ]
+  },
+  "images/editorial/playing_all_balls.jpg": {
+    "sha256": "bdce0c0d22c834948eff0ff7bebefaf97a5933bfe4e7f874394604a2a4eb4d7f",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/playing-all-balls-99625fb7-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/playing-all-balls-99625fb7-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/playing-all-balls-99625fb7-1440.webp",
+        "width": 1440,
+        "height": 960
+      }
+    ]
+  },
+  "images/editorial/playing_in_the_parks.jpg": {
+    "sha256": "fd2b1b364be23cd05d10b7abb5793830a8d98f7a7b8bca7a014af284625fb2e0",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/playing-in-the-parks-001ae26a-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/playing-in-the-parks-001ae26a-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/playing-in-the-parks-001ae26a-1440.webp",
+        "width": 1440,
+        "height": 960
+      }
+    ]
+  },
+  "images/editorial/prizes_bundle_fl.jpg": {
+    "sha256": "af12852e3060757da5702af9055acc2f92f5db455f9d7913deb7791a5ad147d6",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/prizes-bundle-fl-e374fd1b-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/prizes-bundle-fl-e374fd1b-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/prizes-bundle-fl-e374fd1b-1440.webp",
+        "width": 1440,
+        "height": 960
+      }
+    ]
+  },
+  "images/editorial/varsity_1983.jpg": {
+    "sha256": "f98bef605b55ddce4946c24d235bd0c3ca04d5bef8568f7febbfcc9e00eb9765",
+    "width": 900,
+    "height": 351,
+    "variants": [
+      {
+        "url": "images/optimised/varsity-1983-4d860df5-480.webp",
+        "width": 480,
+        "height": 187
+      },
+      {
+        "url": "images/optimised/varsity-1983-4d860df5-900.webp",
+        "width": 900,
+        "height": 351
+      }
+    ]
+  },
+  "images/editorial/winners_cuppers_2026.jpg": {
+    "sha256": "4ed03f4338f6914b45435b4fb82163573e3003007b3132fdd3b65b7b9c6b6f8e",
+    "width": 1333,
+    "height": 949,
+    "variants": [
+      {
+        "url": "images/optimised/winners-cuppers-2026-0677da7d-480.webp",
+        "width": 480,
+        "height": 342
+      },
+      {
+        "url": "images/optimised/winners-cuppers-2026-0677da7d-960.webp",
+        "width": 960,
+        "height": 683
+      },
+      {
+        "url": "images/optimised/winners-cuppers-2026-0677da7d-1333.webp",
+        "width": 1333,
+        "height": 949
+      }
+    ]
+  },
+  "images/lawn.gif": {
+    "sha256": "dee007db4035102de9f70966e9523536a6395b5284f7ca5ecf8d37fda362959d",
+    "width": 321,
+    "height": 400,
+    "variants": []
+  },
+  "images/ouacc-crest.png": {
+    "sha256": "ad14a1a3e0a51a518b7217829b141dca838ebaba20c0be68123b67f41797f7de",
+    "width": 141,
+    "height": 160,
+    "variants": []
+  },
+  "images/parkmap.gif": {
+    "sha256": "01e423af0ad745a837ad93a60ac8664d318345d7cf13a56b9a227a3d30fe79bc",
+    "width": 960,
+    "height": 959,
+    "variants": []
+  },
+  "images/partners/ce-logo-long.png": {
+    "sha256": "56c70fa83b1e2531d7cca8b65f18b962d8d7b92551df082b8fe798ce5296f872",
+    "width": 2556,
+    "height": 982,
+    "variants": []
+  },
+  "varsity/pictures/1978.jpg": {
+    "sha256": "9164f278bf7b35a1e46a9dabeeac798f3a1d7415d621ac37554b229911d379f5",
+    "width": 961,
+    "height": 894,
+    "variants": [
+      {
+        "url": "images/optimised/1978-428f0191-480.webp",
+        "width": 480,
+        "height": 447
+      },
+      {
+        "url": "images/optimised/1978-428f0191-960.webp",
+        "width": 960,
+        "height": 893
+      },
+      {
+        "url": "images/optimised/1978-428f0191-961.webp",
+        "width": 961,
+        "height": 894
+      }
+    ]
+  },
+  "varsity/pictures/1983.jpg": {
+    "sha256": "f17cf5456b306b7fbdac462e60d6b9027868c9627fcb852ab024f090efe98bed",
+    "width": 900,
+    "height": 783,
+    "variants": [
+      {
+        "url": "images/optimised/1983-29f7818b-480.webp",
+        "width": 480,
+        "height": 418
+      },
+      {
+        "url": "images/optimised/1983-29f7818b-900.webp",
+        "width": 900,
+        "height": 783
+      }
+    ]
+  },
+  "varsity/pictures/1990.jpg": {
+    "sha256": "33d59096aaea88f298a072da8c3cc88ab6ac100824c62d4bc103f681199a9d4f",
+    "width": 580,
+    "height": 461,
+    "variants": [
+      {
+        "url": "images/optimised/1990-7c5e323d-480.webp",
+        "width": 480,
+        "height": 382
+      },
+      {
+        "url": "images/optimised/1990-7c5e323d-580.webp",
+        "width": 580,
+        "height": 461
+      }
+    ]
+  },
+  "varsity/pictures/1991.jpg": {
+    "sha256": "8deadfe3bd122ad1aaca2172b25fcca1f68c4f86335f9ef58488a1b4a7859cfa",
+    "width": 710,
+    "height": 447,
+    "variants": [
+      {
+        "url": "images/optimised/1991-1eed1edf-480.webp",
+        "width": 480,
+        "height": 302
+      },
+      {
+        "url": "images/optimised/1991-1eed1edf-710.webp",
+        "width": 710,
+        "height": 447
+      }
+    ]
+  },
+  "varsity/pictures/1992.jpg": {
+    "sha256": "b3b78fa10ac914b0c81fb41ad54cce66a287a15541b29f7c5ba94e98e5b145bb",
+    "width": 714,
+    "height": 361,
+    "variants": [
+      {
+        "url": "images/optimised/1992-804fac49-480.webp",
+        "width": 480,
+        "height": 243
+      },
+      {
+        "url": "images/optimised/1992-804fac49-714.webp",
+        "width": 714,
+        "height": 361
+      }
+    ]
+  },
+  "varsity/pictures/1993.jpg": {
+    "sha256": "e018f088863049dbb6db211e40323fc0141f85713f97ad42aab4f857b79e671d",
+    "width": 540,
+    "height": 332,
+    "variants": [
+      {
+        "url": "images/optimised/1993-fd85e12a-480.webp",
+        "width": 480,
+        "height": 295
+      },
+      {
+        "url": "images/optimised/1993-fd85e12a-540.webp",
+        "width": 540,
+        "height": 332
+      }
+    ]
+  },
+  "varsity/pictures/1994a.jpg": {
+    "sha256": "8a60981c2fb7d9e684a85580d37d256f06ca612a58efd1db0075c97bfcb9336f",
+    "width": 757,
+    "height": 718,
+    "variants": [
+      {
+        "url": "images/optimised/1994a-f4287ad9-480.webp",
+        "width": 480,
+        "height": 455
+      },
+      {
+        "url": "images/optimised/1994a-f4287ad9-757.webp",
+        "width": 757,
+        "height": 718
+      }
+    ]
+  },
+  "varsity/pictures/1996.jpg": {
+    "sha256": "997ea886de51cf18f71256403dc22abc555cf065c9bb70e5847e81fd77e4d60f",
+    "width": 900,
+    "height": 501,
+    "variants": [
+      {
+        "url": "images/optimised/1996-127bebdf-480.webp",
+        "width": 480,
+        "height": 267
+      },
+      {
+        "url": "images/optimised/1996-127bebdf-900.webp",
+        "width": 900,
+        "height": 501
+      }
+    ]
+  },
+  "varsity/pictures/1997.jpg": {
+    "sha256": "5a98739f007b07046a80dda7278de27b7e4a5f9e8f16c9fe3be7884205e18287",
+    "width": 649,
+    "height": 530,
+    "variants": [
+      {
+        "url": "images/optimised/1997-a8084d91-480.webp",
+        "width": 480,
+        "height": 392
+      },
+      {
+        "url": "images/optimised/1997-a8084d91-649.webp",
+        "width": 649,
+        "height": 530
+      }
+    ]
+  },
+  "varsity/pictures/1999.jpg": {
+    "sha256": "7a8b4edbb0b2225c5c279f78324b8ce3c09d323036b513f61ad782f22f0ace69",
+    "width": 576,
+    "height": 464,
+    "variants": [
+      {
+        "url": "images/optimised/1999-bde65451-480.webp",
+        "width": 480,
+        "height": 387
+      },
+      {
+        "url": "images/optimised/1999-bde65451-576.webp",
+        "width": 576,
+        "height": 464
+      }
+    ]
+  },
+  "varsity/pictures/2000.jpg": {
+    "sha256": "d78e7ae4129ea5efebcdd6435dce45c21922b8a0509fc57471eb22d9c78b594e",
+    "width": 862,
+    "height": 763,
+    "variants": [
+      {
+        "url": "images/optimised/2000-04924c2f-480.webp",
+        "width": 480,
+        "height": 425
+      },
+      {
+        "url": "images/optimised/2000-04924c2f-862.webp",
+        "width": 862,
+        "height": 763
+      }
+    ]
+  },
+  "varsity/pictures/2001.jpg": {
+    "sha256": "2074144f16dcda07660ee6c46bec8d1882c38a41cf152079df8a4c25f2e1963a",
+    "width": 949,
+    "height": 575,
+    "variants": [
+      {
+        "url": "images/optimised/2001-3d055e33-480.webp",
+        "width": 480,
+        "height": 291
+      },
+      {
+        "url": "images/optimised/2001-3d055e33-949.webp",
+        "width": 949,
+        "height": 575
+      }
+    ]
+  },
+  "varsity/pictures/2002.jpg": {
+    "sha256": "3ed5f940cddd22418d4c20ec584d283ab54f17a7bc6520006869efff6878e68e",
+    "width": 1280,
+    "height": 960,
+    "variants": [
+      {
+        "url": "images/optimised/2002-68b4cd14-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "url": "images/optimised/2002-68b4cd14-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "images/optimised/2002-68b4cd14-1280.webp",
+        "width": 1280,
+        "height": 960
+      }
+    ]
+  },
+  "varsity/pictures/2004.jpg": {
+    "sha256": "9550924e81de38ffcbe9e7c2e0238f53d9d4bd7ed2e323b82944493a23811e5e",
+    "width": 632,
+    "height": 540,
+    "variants": [
+      {
+        "url": "images/optimised/2004-b71fb9c0-480.webp",
+        "width": 480,
+        "height": 410
+      },
+      {
+        "url": "images/optimised/2004-b71fb9c0-632.webp",
+        "width": 632,
+        "height": 540
+      }
+    ]
+  },
+  "varsity/pictures/2005.jpg": {
+    "sha256": "fbf05dda0424f373f5ea328973767061c223e788c092f06fb1037e85b14cd37b",
+    "width": 480,
+    "height": 350,
+    "variants": [
+      {
+        "url": "images/optimised/2005-e4137367-480.webp",
+        "width": 480,
+        "height": 350
+      }
+    ]
+  },
+  "varsity/pictures/2009Cam.jpg": {
+    "sha256": "f67cf0a606c74e19a2fc0713225d4dac36cfbbf4f225d522c622cb66935c2787",
+    "width": 1024,
+    "height": 768,
+    "variants": [
+      {
+        "url": "images/optimised/2009cam-18595d55-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "url": "images/optimised/2009cam-18595d55-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "images/optimised/2009cam-18595d55-1024.webp",
+        "width": 1024,
+        "height": 768
+      }
+    ]
+  },
+  "varsity/pictures/2009Ox.jpg": {
+    "sha256": "3e29c0b471dbf4006fc4d882d019da566429b5fab38ea3c89d25a62904256290",
+    "width": 1024,
+    "height": 769,
+    "variants": [
+      {
+        "url": "images/optimised/2009ox-cb341795-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "url": "images/optimised/2009ox-cb341795-960.webp",
+        "width": 960,
+        "height": 721
+      },
+      {
+        "url": "images/optimised/2009ox-cb341795-1024.webp",
+        "width": 1024,
+        "height": 769
+      }
+    ]
+  },
+  "varsity/pictures/2010.jpg": {
+    "sha256": "9e1f3e902a5425b2880cf0e450a8f08ab7261ac341ecb74ada02a7a5e8f37dc1",
+    "width": 1024,
+    "height": 768,
+    "variants": [
+      {
+        "url": "images/optimised/2010-f4bfe083-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "url": "images/optimised/2010-f4bfe083-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "images/optimised/2010-f4bfe083-1024.webp",
+        "width": 1024,
+        "height": 768
+      }
+    ]
+  },
+  "varsity/pictures/2011.jpg": {
+    "sha256": "7f291ef6d63050304f8d40c49a944c8741518bee0c8ebd5cdcaa2bfeb809f6f3",
+    "width": 1024,
+    "height": 768,
+    "variants": [
+      {
+        "url": "images/optimised/2011-1c83fb85-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "url": "images/optimised/2011-1c83fb85-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "images/optimised/2011-1c83fb85-1024.webp",
+        "width": 1024,
+        "height": 768
+      }
+    ]
+  },
+  "varsity/pictures/2012.jpg": {
+    "sha256": "dafd33a4e16429b27a6439fb50e4c81191ece55900b63633ebb91004da9db6bc",
+    "width": 1024,
+    "height": 768,
+    "variants": [
+      {
+        "url": "images/optimised/2012-4bbad2d7-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "url": "images/optimised/2012-4bbad2d7-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "images/optimised/2012-4bbad2d7-1024.webp",
+        "width": 1024,
+        "height": 768
+      }
+    ]
+  },
+  "varsity/pictures/2013.jpg": {
+    "sha256": "aac0ddc92364e23f45c2c365c9be9a79090c095100758fd5c15dd42c7089d8e9",
+    "width": 4320,
+    "height": 3240,
+    "variants": [
+      {
+        "url": "images/optimised/2013-dc4bc5e2-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "url": "images/optimised/2013-dc4bc5e2-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "images/optimised/2013-dc4bc5e2-1440.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ]
+  },
+  "varsity/pictures/2014.jpg": {
+    "sha256": "debb7f1ce3378f1b730384d2b77f36fbc7ce7dd5db16a6a07ff36a00cb9fedd6",
+    "width": 4320,
+    "height": 3240,
+    "variants": [
+      {
+        "url": "images/optimised/2014-0cc8d1ba-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "url": "images/optimised/2014-0cc8d1ba-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "images/optimised/2014-0cc8d1ba-1440.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ]
+  },
+  "varsity/pictures/2015/photo[1]_sm.jpg": {
+    "sha256": "61d52424b35a0ce9794c861111e7261c816caee144001985ca35a39e17646cf6",
+    "width": 600,
+    "height": 399,
+    "variants": [
+      {
+        "url": "images/optimised/photo-1-sm-53ddfd5e-480.webp",
+        "width": 480,
+        "height": 319
+      },
+      {
+        "url": "images/optimised/photo-1-sm-53ddfd5e-600.webp",
+        "width": 600,
+        "height": 399
+      }
+    ]
+  },
+  "varsity/pictures/2015/photo[2]_sm.jpg": {
+    "sha256": "e6f5fdc7deaaede0d5f0c3df89abc49dc3fcfef0dceaefcab5a02928e4651ed5",
+    "width": 300,
+    "height": 452,
+    "variants": [
+      {
+        "url": "images/optimised/photo-2-sm-f9d40ea9-300.webp",
+        "width": 300,
+        "height": 452
+      }
+    ]
+  },
+  "varsity/pictures/2015/photo[3]_sm.jpg": {
+    "sha256": "3831335c78ff114f1f993036871d62b030e4188d53c8ce463d68991718218b6a",
+    "width": 250,
+    "height": 166,
+    "variants": [
+      {
+        "url": "images/optimised/photo-3-sm-2358d6e5-250.webp",
+        "width": 250,
+        "height": 166
+      }
+    ]
+  },
+  "varsity/pictures/2015/photo[4]_sm.jpg": {
+    "sha256": "31888051edcb3ac44ef2fb1b59aac8666aba1ae908b474b0cb999aba3758b45c",
+    "width": 600,
+    "height": 399,
+    "variants": [
+      {
+        "url": "images/optimised/photo-4-sm-3d8fe7aa-480.webp",
+        "width": 480,
+        "height": 319
+      },
+      {
+        "url": "images/optimised/photo-4-sm-3d8fe7aa-600.webp",
+        "width": 600,
+        "height": 399
+      }
+    ]
+  },
+  "varsity/pictures/2015/photo[5]_sm.jpg": {
+    "sha256": "4b31d5821d683722ba496f996cd471e36a81376d4f90f3616478cc891d8b1a30",
+    "width": 600,
+    "height": 399,
+    "variants": [
+      {
+        "url": "images/optimised/photo-5-sm-f2fe46e2-480.webp",
+        "width": 480,
+        "height": 319
+      },
+      {
+        "url": "images/optimised/photo-5-sm-f2fe46e2-600.webp",
+        "width": 600,
+        "height": 399
+      }
+    ]
+  },
+  "varsity/pictures/2015/photo[6]_sm.jpg": {
+    "sha256": "a4bdfa437614ef0bf1258c40be091e1c577eaebc4bdff01bd4fc39cc9e95eddf",
+    "width": 600,
+    "height": 399,
+    "variants": [
+      {
+        "url": "images/optimised/photo-6-sm-d550d22f-480.webp",
+        "width": 480,
+        "height": 319
+      },
+      {
+        "url": "images/optimised/photo-6-sm-d550d22f-600.webp",
+        "width": 600,
+        "height": 399
+      }
+    ]
+  },
+  "varsity/pictures/2015.jpg": {
+    "sha256": "2432dec6110cbd716c7289d27fdcd42b7d29726412ce3128b2ee38d81ebefe31",
+    "width": 790,
+    "height": 518,
+    "variants": [
+      {
+        "url": "images/optimised/2015-2528d14b-480.webp",
+        "width": 480,
+        "height": 315
+      },
+      {
+        "url": "images/optimised/2015-2528d14b-790.webp",
+        "width": 790,
+        "height": 518
+      }
+    ]
+  },
+  "varsity/pictures/2016.jpg": {
+    "sha256": "3e04a1a02aefc43f93be3d3efcb090e4f4944206e8d20672ff57dd027cac4700",
+    "width": 790,
+    "height": 550,
+    "variants": [
+      {
+        "url": "images/optimised/2016-73c1a6e0-480.webp",
+        "width": 480,
+        "height": 334
+      },
+      {
+        "url": "images/optimised/2016-73c1a6e0-790.webp",
+        "width": 790,
+        "height": 550
+      }
+    ]
+  },
+  "varsity/pictures/2017.jpg": {
+    "sha256": "942874aaa9ed1c44da1eb3165c63a8afc5c371923e5bb2bc89a18e1aac046966",
+    "width": 790,
+    "height": 554,
+    "variants": [
+      {
+        "url": "images/optimised/2017-2cf2682e-480.webp",
+        "width": 480,
+        "height": 337
+      },
+      {
+        "url": "images/optimised/2017-2cf2682e-790.webp",
+        "width": 790,
+        "height": 554
+      }
+    ]
+  },
+  "varsity/pictures/2018Ox.jpg": {
+    "sha256": "6542b43c62441ef0adace3376b492b779c9819c0e3d214cdd5179593546f029d",
+    "width": 955,
+    "height": 641,
+    "variants": [
+      {
+        "url": "images/optimised/2018ox-2b4d2762-480.webp",
+        "width": 480,
+        "height": 322
+      },
+      {
+        "url": "images/optimised/2018ox-2b4d2762-955.webp",
+        "width": 955,
+        "height": 641
+      }
+    ]
+  },
+  "varsity/pictures/2018OxCam.jpg": {
+    "sha256": "9133c8dfd16868cbe89aff752893ab0c2408fd597a4035621f71f4dbcfa9e1aa",
+    "width": 1709,
+    "height": 719,
+    "variants": [
+      {
+        "url": "images/optimised/2018oxcam-3e5caee8-480.webp",
+        "width": 480,
+        "height": 202
+      },
+      {
+        "url": "images/optimised/2018oxcam-3e5caee8-960.webp",
+        "width": 960,
+        "height": 404
+      },
+      {
+        "url": "images/optimised/2018oxcam-3e5caee8-1440.webp",
+        "width": 1440,
+        "height": 606
+      }
+    ]
+  },
+  "varsity/pictures/2019Ox.jpg": {
+    "sha256": "fc4e94a476d636dab90a9b8bf638bc5c21f900c0fe759b5297eb953dac1f7399",
+    "width": 1776,
+    "height": 1126,
+    "variants": [
+      {
+        "url": "images/optimised/2019ox-3e74cbb2-480.webp",
+        "width": 480,
+        "height": 304
+      },
+      {
+        "url": "images/optimised/2019ox-3e74cbb2-960.webp",
+        "width": 960,
+        "height": 609
+      },
+      {
+        "url": "images/optimised/2019ox-3e74cbb2-1440.webp",
+        "width": 1440,
+        "height": 913
+      }
+    ]
+  },
+  "varsity/pictures/2021.jpg": {
+    "sha256": "2e2cd18af8d26212036d2200ac0e46cfc22bbf81c784033a422c3c8d569ddc93",
+    "width": 1071,
+    "height": 704,
+    "variants": [
+      {
+        "url": "images/optimised/2021-e10dd191-480.webp",
+        "width": 480,
+        "height": 316
+      },
+      {
+        "url": "images/optimised/2021-e10dd191-960.webp",
+        "width": 960,
+        "height": 631
+      },
+      {
+        "url": "images/optimised/2021-e10dd191-1071.webp",
+        "width": 1071,
+        "height": 704
+      }
+    ]
+  },
+  "varsity/pictures/2022Ox.jpg": {
+    "sha256": "96869895af7616f5a76b8368c60017c6aa45c8e0b6798c6fa7e64e55c56e52e1",
+    "width": 921,
+    "height": 636,
+    "variants": [
+      {
+        "url": "images/optimised/2022ox-9557ad11-480.webp",
+        "width": 480,
+        "height": 331
+      },
+      {
+        "url": "images/optimised/2022ox-9557ad11-921.webp",
+        "width": 921,
+        "height": 636
+      }
+    ]
+  },
+  "varsity/pictures/2022OxCam.jpg": {
+    "sha256": "f3cb9db1eeb7f3f3df93662390127d173ff1bee07d91cf1f1a828431ad2690b5",
+    "width": 1246,
+    "height": 498,
+    "variants": [
+      {
+        "url": "images/optimised/2022oxcam-88d646aa-480.webp",
+        "width": 480,
+        "height": 192
+      },
+      {
+        "url": "images/optimised/2022oxcam-88d646aa-960.webp",
+        "width": 960,
+        "height": 384
+      },
+      {
+        "url": "images/optimised/2022oxcam-88d646aa-1246.webp",
+        "width": 1246,
+        "height": 498
+      }
+    ]
+  },
+  "varsity/pictures/2023Ox.jpg": {
+    "sha256": "49e234163bd30c1ab6895fae590a630860fd71102c635bba016e742b23675650",
+    "width": 920,
+    "height": 630,
+    "variants": [
+      {
+        "url": "images/optimised/2023ox-c20834d4-480.webp",
+        "width": 480,
+        "height": 329
+      },
+      {
+        "url": "images/optimised/2023ox-c20834d4-920.webp",
+        "width": 920,
+        "height": 630
+      }
+    ]
+  },
+  "varsity/pictures/2024Ox.JPG": {
+    "sha256": "f34e873046ced9ac75fb08533352bb826509e4d3aaf3bba6b0f385cdc7b79e4c",
+    "width": 790,
+    "height": 504,
+    "variants": [
+      {
+        "url": "images/optimised/2024ox-5a108595-480.webp",
+        "width": 480,
+        "height": 306
+      },
+      {
+        "url": "images/optimised/2024ox-5a108595-790.webp",
+        "width": 790,
+        "height": 504
+      }
+    ]
+  },
+  "varsity/pictures/2025Ox.jpg": {
+    "sha256": "a6b2043d791950de1f6ef3a5f042e4a14c46e56f8e4967d01c53c929fb72d2e6",
+    "width": 790,
+    "height": 504,
+    "variants": [
+      {
+        "url": "images/optimised/2025ox-dc475051-480.webp",
+        "width": 480,
+        "height": 306
+      },
+      {
+        "url": "images/optimised/2025ox-dc475051-790.webp",
+        "width": 790,
+        "height": 504
+      }
+    ]
+  },
+  "varsity/pictures/2026Ox.jpg": {
+    "sha256": "28d7790d48c75345a8b809cf4c7303090ed1a3be626785ddf17fa96768501708",
+    "width": 790,
+    "height": 551,
+    "variants": [
+      {
+        "url": "images/optimised/2026ox-dff0b264-480.webp",
+        "width": 480,
+        "height": 335
+      },
+      {
+        "url": "images/optimised/2026ox-dff0b264-790.webp",
+        "width": 790,
+        "height": 551
+      }
+    ]
+  }
+}

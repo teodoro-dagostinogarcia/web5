@@ -1,0 +1,14 @@
+{
+  "email": "croquet.club@studentclubs.ox.ac.uk",
+  "booking_url": "https://croquetbooking.com/book/index.php?view=day&area=1&room=1&site=53",
+  "membership": {
+    "applications_open": "at the end of Hilary term",
+    "key_deposit": 6,
+    "fees": [
+      {"category": "Oxford University student", "period": "Trinity term", "price": 12},
+      {"category": "Oxford University student", "period": "Full summer season", "price": 24},
+      {"category": "University member, non-student", "period": "Full summer season", "price": 36},
+      {"category": "Non-University members and alumni", "period": "Full summer season", "price": 56}
+    ]
+  }
+}
