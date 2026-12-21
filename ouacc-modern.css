@@ -490,7 +490,7 @@ body[data-page-type="utility"] .page-shell > .content-wrap { position: relative;
 .site-search-form label { display: block; margin-bottom: 14px; color: var(--navy-900); font-size: 15px; font-weight: 600; }
 .search-form-row { display: flex; gap: 10px; padding: 5px; border: 1px solid var(--stone-300); border-radius: var(--pill); background: var(--white); transition: border-color .2s var(--ease), box-shadow .2s var(--ease); }
 .search-form-row:focus-within { border-color: var(--gold-500); box-shadow: var(--ring); }
-.content .search-form-row input, .search-form-row input { flex: 1; min-width: 0; min-height: 46px; padding: 0 18px; border: 0 !important; border-radius: var(--pill); background: transparent; font-size: 17px; box-shadow: none !important; outline: none !important; -webkit-appearance: none; appearance: none; }
+.content .search-form-row input, .search-form-row input { flex: 1; min-width: 0; min-height: 46px; padding: 0 18px; border: 0 !important; border-radius: var(--pill) !important; background: transparent !important; font-size: 17px; box-shadow: none !important; outline: none !important; -webkit-appearance: none; appearance: none; }
 .search-form-row input::-webkit-search-decoration { -webkit-appearance: none; }
 .search-form-row .button { min-height: 46px; padding: 0 28px; }
 .search-form-row .button::after { content: none !important; }
@@ -642,8 +642,8 @@ mark { padding: 0 2px; border-radius: 3px; color: inherit; background: var(--gol
     .partner-banner { flex-direction: column; align-items: flex-start; gap: 14px; }
     .partner-logos img { max-width: 100%; height: auto; max-height: 52px; }
     .site-search-form { padding: 24px 20px; }
-    .search-form-row { flex-direction: column; padding: 0; border: 0; box-shadow: none !important; }
-    .search-form-row input { border: 1px solid var(--stone-300) !important; }
+    .search-form-row { flex-direction: column; padding: 0; border: 0; background: transparent; box-shadow: none !important; }
+    .search-form-row input { border: 1px solid var(--stone-300) !important; background: var(--white) !important; }
     .search-form-row:focus-within input { border-color: var(--gold-500) !important; box-shadow: var(--ring) !important; }
     .search-form-row .button { width: 100%; }
     .search-result { padding: 20px 22px; }

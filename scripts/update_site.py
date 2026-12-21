@@ -288,7 +288,9 @@ def render_images(source, url):
                 if attrs.get("data-size") == "mosaic-wide":
                     attrs["sizes"] = "(max-width: 900px) 100vw, 800px"
                 if attrs.get("data-size") == "half":
-                    attrs["sizes"] = "(max-width: 900px) 100vw, 50vw"
+                    # Half-width but cropped to a near-square box: the 3:2 image
+                    # is drawn at about 80% of the viewport width.
+                    attrs["sizes"] = "(max-width: 900px) 100vw, 80vw"
                 if attrs.get("fetchpriority") == "high":
                     attrs["sizes"] = "100vw"
         if "images/partners/" in original:
