@@ -66,6 +66,13 @@ document.addEventListener("DOMContentLoaded", function () {
         });
         button.addEventListener("click", function (event) {
             event.preventDefault();
+            // A mouse click on a caret already opened by hover should keep the menu open.
+            if (!compactMenu.matches && event.detail > 0 && group.matches(":hover")) {
+                group.classList.remove("is-dismissed");
+                group.classList.add("is-open");
+                button.setAttribute("aria-expanded", "true");
+                return;
+            }
             const open = group.classList.contains("is-open");
             closeGroups();
             if (!open) {
@@ -123,6 +130,14 @@ document.addEventListener("DOMContentLoaded", function () {
         }
         closeGroups();
     });
+
+    // Give the sticky header a shadow once the page has scrolled.
+    const header = document.querySelector(".site-header");
+    if (header) {
+        const onScroll = function () { header.classList.toggle("is-scrolled", window.scrollY > 8); };
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+    }
 
     // Make images lazy by default, except the brand mark (logo) which should load eagerly.
     document.querySelectorAll('img').forEach(function(img){

@@ -93,6 +93,13 @@ The site has reading, practical and archive layouts. Keep the Oxford blue,
 ivory, green and restrained gold palette. Typography, spacing, buttons, tables,
 notices and focus styles are defined together in `ouacc-modern.css`.
 
+Interior pages share one shell: a full-width Oxford-blue title band (breadcrumb,
+`h1`, `hero-dek`) with the white content card overlapping it. External links in
+page content, menus and the footer receive a small "↗" automatically, so do not
+add "(external)" to link text. Numbered `ol.steps` lists render as step markers
+and `ul.resource-list` items as cards. Use one `<p class="archive-note">` at the
+top of archive pages.
+
 Use British English and sentence case for ordinary headings. Preserve proper
 names, quoted material, results and the substance of historical records. Prefer
 descriptive link labels, complete dates and clear membership periods.

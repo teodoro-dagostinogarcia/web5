@@ -77,7 +77,7 @@ def render_component(template, url):
     rendered = rendered.replace("{{footer_sponsors}}", logos if url in {"index.html", "search.html", "404.html"} else '<a href="' + prefix + 'partnerships.html">Our sponsor: ' + html_escape(CLUB["sponsors"][0]["name"]) + '</a>')
     resource = '<p class="sponsor-resource">New to the sport? <a href="' + prefix + 'coaching/howtoplay.html">Explore learning resources</a>.</p>' if section in {"members", "varsity", "fixtures"} else ""
     rendered = rendered.replace("{{sponsor_resource}}", resource)
-    rendered = rendered.replace("{{social_links}}", " · ".join('<a href="' + html_escape(item["url"], quote=True) + '">' + html_escape(item["name"]) + ' (external)</a>' for item in CLUB["social_links"]))
+    rendered = rendered.replace("{{social_links}}", " · ".join('<a href="' + html_escape(item["url"], quote=True) + '">' + html_escape(item["name"]) + '</a>' for item in CLUB["social_links"]))
     rows = "".join('<tr><th scope="row">' + escape(fee["category"]) + '</th><td>' +
                    escape(fee["period"]) + '</td><td>£' + str(fee["price"]) + '</td></tr>'
                    for fee in CLUB["membership"]["fees"])
@@ -283,8 +283,10 @@ def render_images(source, url):
                 attrs["sizes"] = "(max-width: 900px) calc(100vw - 72px), (max-width: 1200px) calc(100vw - 360px), 960px"
                 if attrs.get("data-size") == "card":
                     attrs["sizes"] = "(max-width: 600px) calc(100vw - 32px), 360px"
+                if attrs.get("data-size") == "half":
+                    attrs["sizes"] = "(max-width: 900px) 100vw, 50vw"
                 if attrs.get("fetchpriority") == "high":
-                    attrs["sizes"] = "(max-width: 900px) 100vw, 650px"
+                    attrs["sizes"] = "100vw"
         if "images/partners/" in original:
             attrs["data-logo"] = "true"
         attrs.setdefault("loading", "eager" if "brand-mark" in attrs.get("class", "") else "lazy")
@@ -355,7 +357,8 @@ def main():
         entries.append({
             "title": " ".join("".join(page.heading).split()),
             "url": url,
-            "text": " ".join(" ".join(page.text).split()),
+            # Text nodes are joined with spaces; drop the stray space this leaves before punctuation.
+            "text": re.sub(r"\s+([.,;:!?)\]])", r"\1", " ".join(" ".join(page.text).split())),
             "section": {"club": "The Club", "play": "Learn", "cuppers": "Cuppers",
                         "varsity": "Varsity", "fixtures": "Fixtures", "members": "Members", "home": "Home"}.get(section_for(url), "The Club"),
             "archive": page_family(url) == "archive" or url in {"college/join.html", "oucc/constitution.html", "oucc/codeofconduct.html"},
