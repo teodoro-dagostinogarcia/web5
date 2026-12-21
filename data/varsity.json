@@ -110,7 +110,7 @@
     "year": 2019,
     "winner": "Cambridge",
     "score": "6–3",
-    "report": "http://www.angliacroquet.uk/2019/varsity/varsity_match.php",
+    "report": "https://www.angliacroquet.uk/2019/varsity/varsity_match.php",
     "players": [
       "Mark van Loon (-0.5)",
       "Mark Baker (7)",
@@ -126,7 +126,7 @@
     "year": 2018,
     "winner": "Oxford",
     "score": "6–3",
-    "report": "http://www.angliacroquet.uk/2018/varsity/varsity_match.php",
+    "report": "https://www.angliacroquet.uk/2018/varsity/varsity_match.php",
     "players": [
       "Mark van Loon (0)",
       "Thomas Peak (5)",
@@ -142,7 +142,7 @@
     "year": 2017,
     "winner": "Cambridge",
     "score": "7–2",
-    "report": "http://www.angliacroquet.uk/2017/varsity/varsity_match.php",
+    "report": "https://www.angliacroquet.uk/2017/varsity/varsity_match.php",
     "players": [
       "Jordan Waters (4.5)",
       "Alex Bishop (9)",
@@ -222,7 +222,7 @@
     "year": 2012,
     "winner": "Not recorded",
     "score": "Not recorded",
-    "report": null,
+    "report": "varsity/reports/varsity_12.html",
     "players": [
       "Will Gee (-1)",
       "John Gale (7)",

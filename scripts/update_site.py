@@ -118,7 +118,7 @@ def render_varsity(name, url):
         if row["photographs"]:
             links.append(link("varsity/photos.html#year" + year, "Photographs"))
         if row["report"] and name != "varsity_reports":
-            label = "Report — Anglia Croquet" if "angliacroquet.uk" in row["report"] else "Match report"
+            label = "Report – Anglia Croquet" if "angliacroquet.uk" in row["report"] else "Match report"
             links.append(link(row["report"], label))
         if name != "varsity_results":
             links.append(link("varsity/varsity_results.html#year" + year, "Result"))
@@ -126,7 +126,7 @@ def render_varsity(name, url):
             links.append(link(row["source"], "Contemporary source"))
         return " · ".join(links) or "No further record available"
     if name == "varsity_reports":
-        return '<ul class="resource-list">' + ''.join('<li><strong>' + str(row["year"]) + '</strong> — ' +
+        return '<ul class="resource-list">' + ''.join('<li><strong>' + str(row["year"]) + '</strong> – ' +
             link(row["report"], "Anglia Croquet report" if "angliacroquet.uk" in row["report"] else "Club match report") +
             '<p class="archive-related">' + related(row) + '</p></li>' for row in VARSITY if row["report"]) + '</ul>'
     heads = ["Year", "Winning side", "Score", "Related records"] if name == "varsity_results" else ["Year", "Oxford players (recorded handicaps)", "Related records"]
