@@ -33,7 +33,8 @@ are still needed after layout or interaction changes.
   the only current sponsor.
 - `data/varsity.json`: recorded results, players and available year resources.
   Shared result/team tables, report links and photograph cross-links are generated
-  from this file. Keep disputed records explicitly qualified and cite corrections.
+  from this file. It holds the Club's own recorded scores; an empty score
+  renders as "Not recorded".
 - `data/archive-integrity.json`: row counts and cell-text fingerprints for the
   restored 2011 draw and the 1997/2005 Varsity score records. Update only after
   checking an intentional correction against its recorded source.
@@ -76,11 +77,11 @@ not a live news feed. The 2022 demonstration announcement is also preserved as
 `coaching/demomatch.html`. Keep original names, captions and credits; distinguish
 an editorial correction from the original narrative.
 
-Source checks made on 12 December 2026 confirmed the 1965 Varsity score as 6–0
-in the contemporary Croquet Gazette (August 1965, issue 82, PDF page 4), and
+The Varsity results show the Club's records as they stand, without editorial
+qualification. Source checks made on 12 December 2026 confirmed the 1965 score as
+6–0 in the contemporary Croquet Gazette (August 1965, issue 82, PDF page 4), and
 the 2002 match date as 20 June in the Croquet Association's news archive. The
-1967 score and the 1968–1969 entries remain qualified because the available
-records conflict. Do not calculate definitive cumulative totals from them.
+Club records only the winner for 1968 and 1969, so no score is shown.
 
 For a new page, copy a page of the same type, retaining one shared header and
 footer region and, on interior pages, the shared sponsor region. Update
@@ -94,11 +95,16 @@ ivory, green and restrained gold palette. Typography, spacing, buttons, tables,
 notices and focus styles are defined together in `ouacc-modern.css`.
 
 Interior pages share one shell: a full-width Oxford-blue title band (breadcrumb,
-`h1`, `hero-dek`) with the white content card overlapping it. External links in
-page content, menus and the footer receive a small "↗" automatically, so do not
-add "(external)" to link text. Numbered `ol.steps` lists render as step markers
-and `ul.resource-list` items as cards. Use one `<p class="archive-note">` at the
-top of archive pages.
+`h1`, `hero-dek`) with the white content card overlapping it. Section landing
+pages add a photograph to the band (`page-hero has-photo` with an
+`img.page-hero-image`); choose landscape photographs whose subjects sit right of
+centre, clear of the title, and set `object-position` for the crop. Put text and
+a small diagram side by side with `div.split` rather than floating the figure.
+
+External links in page content, menus and the footer receive a small "↗"
+automatically, so do not add "(external)" to link text. Numbered `ol.steps`
+lists render as step markers and `ul.resource-list` items as cards. Use one
+`<p class="archive-note">` at the top of archive pages.
 
 Use British English and sentence case for ordinary headings. Preserve proper
 names, quoted material, results and the substance of historical records. Prefer
@@ -132,7 +138,8 @@ python scripts/update_site.py
 python scripts/check_site.py
 ```
 
-The asset script rebuilds only changed sources. The site renderer adds intrinsic
+The asset script makes 480, 960, 1440 and 2400 px variants (never wider than the
+original) and rebuilds only changed sources. The site renderer adds intrinsic
 image dimensions, responsive sources, asynchronous decoding and lazy loading;
 the homepage hero loads eagerly. Do not remove `data-source` from an optimised
 image, as it identifies the original for future regeneration.

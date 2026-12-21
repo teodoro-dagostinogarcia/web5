@@ -15,6 +15,8 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / "images/optimised"
 MANIFEST = ROOT / "data/images.json"
+# Widths of the WebP display copies. 2400 keeps full-width banners sharp on high-density screens.
+TARGETS = (480, 960, 1440, 2400)
 
 
 class ImageSource(HTMLParser):
@@ -58,7 +60,11 @@ def main():
             continue
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
         cached = previous.get(key)
-        if cached and cached.get("sha256") == digest and all((ROOT / v["url"]).exists() for v in cached["variants"]):
+        expected = None
+        if path.suffix.lower() in {".jpg", ".jpeg"} and cached:
+            expected = sorted({min(cached["width"], target) for target in TARGETS})
+        if (cached and cached.get("sha256") == digest and all((ROOT / v["url"]).exists() for v in cached["variants"])
+                and (expected is None or [v["width"] for v in cached["variants"]] == expected)):
             manifest[key] = cached
             continue
         with Image.open(path) as source:
@@ -70,7 +76,7 @@ def main():
             slug = re.sub(r"[^a-z0-9]+", "-", path.stem.lower()).strip("-")
             stem = slug + "-" + hashlib.sha1(key.encode()).hexdigest()[:8]
             variants = []
-            for size in sorted({min(width, target) for target in (480, 960, 1440)}):
+            for size in sorted({min(width, target) for target in TARGETS}):
                 copy = image.copy()
                 copy.thumbnail((size, 10000), Image.Resampling.LANCZOS)
                 destination = DEST / f"{stem}-{size}.webp"

@@ -18,6 +18,11 @@
         "url": "images/optimised/cuppers-lincoln1-2018-51d6ae65-1440.webp",
         "width": 1440,
         "height": 1246
+      },
+      {
+        "url": "images/optimised/cuppers-lincoln1-2018-51d6ae65-2400.webp",
+        "width": 2400,
+        "height": 2076
       }
     ]
   },
@@ -162,6 +167,33 @@
       }
     ]
   },
+  "images/2024_stu_champs/stu-champs-24-players -lg2.jpg": {
+    "sha256": "8f347298999e873380a60f464ca626a9e3a01784348658723ed4cdb27b9a493e",
+    "width": 3605,
+    "height": 1522,
+    "variants": [
+      {
+        "url": "images/optimised/stu-champs-24-players-lg2-b0a4b776-480.webp",
+        "width": 480,
+        "height": 203
+      },
+      {
+        "url": "images/optimised/stu-champs-24-players-lg2-b0a4b776-960.webp",
+        "width": 960,
+        "height": 405
+      },
+      {
+        "url": "images/optimised/stu-champs-24-players-lg2-b0a4b776-1440.webp",
+        "width": 1440,
+        "height": 608
+      },
+      {
+        "url": "images/optimised/stu-champs-24-players-lg2-b0a4b776-2400.webp",
+        "width": 2400,
+        "height": 1013
+      }
+    ]
+  },
   "images/2024_varsity/2024-varsity.jpg": {
     "sha256": "a5d2c3472568c44df186fd63ecf3ba9a4ecf29652930f5d8f491e76e7f8fd14e",
     "width": 1024,
@@ -184,20 +216,30 @@
       }
     ]
   },
-  "images/2025_stu_champs/2025-stu-champs-sm.jpg": {
-    "sha256": "fe5ce8ac8e123966441bf6638473dd0daecf8830cb7178da3a531009f167deb2",
-    "width": 700,
-    "height": 375,
+  "images/2025_stu_champs/2025-stu-champs.jpg": {
+    "sha256": "3d76f77470daa13cd4fd1978f679a2197ce1df980d644a8e42b0484085c22558",
+    "width": 1500,
+    "height": 804,
     "variants": [
       {
-        "url": "images/optimised/2025-stu-champs-sm-9850fdb7-480.webp",
+        "url": "images/optimised/2025-stu-champs-d0a5ca97-480.webp",
         "width": 480,
         "height": 257
       },
       {
-        "url": "images/optimised/2025-stu-champs-sm-9850fdb7-700.webp",
-        "width": 700,
-        "height": 375
+        "url": "images/optimised/2025-stu-champs-d0a5ca97-960.webp",
+        "width": 960,
+        "height": 515
+      },
+      {
+        "url": "images/optimised/2025-stu-champs-d0a5ca97-1440.webp",
+        "width": 1440,
+        "height": 772
+      },
+      {
+        "url": "images/optimised/2025-stu-champs-d0a5ca97-1500.webp",
+        "width": 1500,
+        "height": 804
       }
     ]
   },
@@ -273,6 +315,65 @@
         "url": "images/optimised/coaching-7dd5f189-1440.webp",
         "width": 1440,
         "height": 960
+      },
+      {
+        "url": "images/optimised/coaching-7dd5f189-2000.webp",
+        "width": 2000,
+        "height": 1333
+      }
+    ]
+  },
+  "images/editorial/college_players_fl.jpg": {
+    "sha256": "274b4be8eff866b862bb547bb97d9b7cb755937762f92196136940e5bed439b8",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/college-players-fl-f5cc40d0-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/college-players-fl-f5cc40d0-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/college-players-fl-f5cc40d0-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "url": "images/optimised/college-players-fl-f5cc40d0-2000.webp",
+        "width": 2000,
+        "height": 1333
+      }
+    ]
+  },
+  "images/editorial/cuppers_finalists_2026.jpg": {
+    "sha256": "9e8c2005874f6ad97c227bdbd42724ec80544c8d1b0a49815daeaa42ef5a6ba8",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/cuppers-finalists-2026-10837443-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/cuppers-finalists-2026-10837443-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/cuppers-finalists-2026-10837443-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "url": "images/optimised/cuppers-finalists-2026-10837443-2000.webp",
+        "width": 2000,
+        "height": 1333
       }
     ]
   },
@@ -295,6 +396,11 @@
         "url": "images/optimised/feet-7af09885-1440.webp",
         "width": 1440,
         "height": 769
+      },
+      {
+        "url": "images/optimised/feet-7af09885-2000.webp",
+        "width": 2000,
+        "height": 1068
       }
     ]
   },
@@ -320,6 +426,60 @@
       }
     ]
   },
+  "images/editorial/measuring.jpg": {
+    "sha256": "8f148a3b295b270c4ac06ee722349173ecca595d400a8e86984ace8c0d74a1a9",
+    "width": 2000,
+    "height": 929,
+    "variants": [
+      {
+        "url": "images/optimised/measuring-6c392960-480.webp",
+        "width": 480,
+        "height": 223
+      },
+      {
+        "url": "images/optimised/measuring-6c392960-960.webp",
+        "width": 960,
+        "height": 446
+      },
+      {
+        "url": "images/optimised/measuring-6c392960-1440.webp",
+        "width": 1440,
+        "height": 669
+      },
+      {
+        "url": "images/optimised/measuring-6c392960-2000.webp",
+        "width": 2000,
+        "height": 929
+      }
+    ]
+  },
+  "images/editorial/more_spectators.jpg": {
+    "sha256": "92f72dbe6e9535cf5b3bb1dd10838247689901cd8acce9d745c76bc977b1fc31",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/more-spectators-c97fb3fc-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/more-spectators-c97fb3fc-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/more-spectators-c97fb3fc-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "url": "images/optimised/more-spectators-c97fb3fc-2000.webp",
+        "width": 2000,
+        "height": 1333
+      }
+    ]
+  },
   "images/editorial/playing_all_balls.jpg": {
     "sha256": "bdce0c0d22c834948eff0ff7bebefaf97a5933bfe4e7f874394604a2a4eb4d7f",
     "width": 2000,
@@ -339,6 +499,33 @@
         "url": "images/optimised/playing-all-balls-99625fb7-1440.webp",
         "width": 1440,
         "height": 960
+      },
+      {
+        "url": "images/optimised/playing-all-balls-99625fb7-2000.webp",
+        "width": 2000,
+        "height": 1333
+      }
+    ]
+  },
+  "images/editorial/playing_in_the_observatory.jpg": {
+    "sha256": "833685fb816cacb1825bd12d5baad45f1ebbb095bdbaa77639deaad9eca5f426",
+    "width": 1333,
+    "height": 2000,
+    "variants": [
+      {
+        "url": "images/optimised/playing-in-the-observatory-e5710076-480.webp",
+        "width": 480,
+        "height": 720
+      },
+      {
+        "url": "images/optimised/playing-in-the-observatory-e5710076-960.webp",
+        "width": 960,
+        "height": 1440
+      },
+      {
+        "url": "images/optimised/playing-in-the-observatory-e5710076-1333.webp",
+        "width": 1333,
+        "height": 2000
       }
     ]
   },
@@ -361,6 +548,33 @@
         "url": "images/optimised/playing-in-the-parks-001ae26a-1440.webp",
         "width": 1440,
         "height": 960
+      },
+      {
+        "url": "images/optimised/playing-in-the-parks-001ae26a-2000.webp",
+        "width": 2000,
+        "height": 1333
+      }
+    ]
+  },
+  "images/editorial/playing_observatory_fl.jpg": {
+    "sha256": "e8a399f10ef924be8efd2de43e0e56f2e0533596425f32663dea2e27e3a639e0",
+    "width": 1333,
+    "height": 2000,
+    "variants": [
+      {
+        "url": "images/optimised/playing-observatory-fl-a7b8c82f-480.webp",
+        "width": 480,
+        "height": 720
+      },
+      {
+        "url": "images/optimised/playing-observatory-fl-a7b8c82f-960.webp",
+        "width": 960,
+        "height": 1440
+      },
+      {
+        "url": "images/optimised/playing-observatory-fl-a7b8c82f-1333.webp",
+        "width": 1333,
+        "height": 2000
       }
     ]
   },
@@ -383,6 +597,146 @@
         "url": "images/optimised/prizes-bundle-fl-e374fd1b-1440.webp",
         "width": 1440,
         "height": 960
+      },
+      {
+        "url": "images/optimised/prizes-bundle-fl-e374fd1b-2000.webp",
+        "width": 2000,
+        "height": 1333
+      }
+    ]
+  },
+  "images/editorial/rules.jpg": {
+    "sha256": "cd4f6cf2d8da5cdfa2cedf9fc5f45246f04be5f6f98552c7bce42b6061471563",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/rules-614e1d19-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/rules-614e1d19-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/rules-614e1d19-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "url": "images/optimised/rules-614e1d19-2000.webp",
+        "width": 2000,
+        "height": 1333
+      }
+    ]
+  },
+  "images/editorial/sipsmith_players_fl.jpg": {
+    "sha256": "87b2b168f7db7062d253c5fbb8449b8539cc37fab271fe10396549a878aebd57",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/sipsmith-players-fl-564fea04-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/sipsmith-players-fl-564fea04-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/sipsmith-players-fl-564fea04-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "url": "images/optimised/sipsmith-players-fl-564fea04-2000.webp",
+        "width": 2000,
+        "height": 1333
+      }
+    ]
+  },
+  "images/editorial/spectators.jpg": {
+    "sha256": "aecf09b3afabda3904a0fe5fcdaeb873a0bd779838712f3da459b3d57221d788",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/spectators-6f386eb2-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/spectators-6f386eb2-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/spectators-6f386eb2-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "url": "images/optimised/spectators-6f386eb2-2000.webp",
+        "width": 2000,
+        "height": 1333
+      }
+    ]
+  },
+  "images/editorial/takeoff_fl.jpg": {
+    "sha256": "7d28500a7a282d8e0647e01cff1013bf00124f379874f5c010d98e4e516075da",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/takeoff-fl-b917d3cd-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/takeoff-fl-b917d3cd-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/takeoff-fl-b917d3cd-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "url": "images/optimised/takeoff-fl-b917d3cd-2000.webp",
+        "width": 2000,
+        "height": 1333
+      }
+    ]
+  },
+  "images/editorial/talking_socially.jpg": {
+    "sha256": "66ad7ac9dc66ecd6ccae20e791ebf38fa2ae44c4ddf87aebf51dbc01cc3f1c62",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/talking-socially-db7dcb0f-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/talking-socially-db7dcb0f-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/talking-socially-db7dcb0f-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "url": "images/optimised/talking-socially-db7dcb0f-2000.webp",
+        "width": 2000,
+        "height": 1333
       }
     ]
   },
@@ -400,6 +754,60 @@
         "url": "images/optimised/varsity-1983-4d860df5-900.webp",
         "width": 900,
         "height": 351
+      }
+    ]
+  },
+  "images/editorial/walking.jpg": {
+    "sha256": "b3197b1e5e3c8b9f096ae2f34802b6487884b8ce90207bfa72f940ea148f68e1",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/walking-dbcc16fa-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/walking-dbcc16fa-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/walking-dbcc16fa-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "url": "images/optimised/walking-dbcc16fa-2000.webp",
+        "width": 2000,
+        "height": 1333
+      }
+    ]
+  },
+  "images/editorial/walking_backs.jpg": {
+    "sha256": "2cca740c1d48eb54e9f3ee1b86621892158177b8fd6108b149e8c76789097788",
+    "width": 2000,
+    "height": 1333,
+    "variants": [
+      {
+        "url": "images/optimised/walking-backs-70a26a21-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/walking-backs-70a26a21-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "url": "images/optimised/walking-backs-70a26a21-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "url": "images/optimised/walking-backs-70a26a21-2000.webp",
+        "width": 2000,
+        "height": 1333
       }
     ]
   },
@@ -422,6 +830,28 @@
         "url": "images/optimised/winners-cuppers-2026-0677da7d-1333.webp",
         "width": 1333,
         "height": 949
+      }
+    ]
+  },
+  "images/Hurlingham.jpg": {
+    "sha256": "958407ed5eec7efe8b144f5d63ae0bcfa0610d9c9dadd2dfb49721b936fd55a4",
+    "width": 1200,
+    "height": 799,
+    "variants": [
+      {
+        "url": "images/optimised/hurlingham-8d14966a-480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "url": "images/optimised/hurlingham-8d14966a-960.webp",
+        "width": 960,
+        "height": 639
+      },
+      {
+        "url": "images/optimised/hurlingham-8d14966a-1200.webp",
+        "width": 1200,
+        "height": 799
       }
     ]
   },
@@ -904,6 +1334,11 @@
         "url": "images/optimised/2013-dc4bc5e2-1440.webp",
         "width": 1440,
         "height": 1080
+      },
+      {
+        "url": "images/optimised/2013-dc4bc5e2-2400.webp",
+        "width": 2400,
+        "height": 1800
       }
     ]
   },
@@ -926,6 +1361,11 @@
         "url": "images/optimised/2014-0cc8d1ba-1440.webp",
         "width": 1440,
         "height": 1080
+      },
+      {
+        "url": "images/optimised/2014-0cc8d1ba-2400.webp",
+        "width": 2400,
+        "height": 1800
       }
     ]
   },
@@ -1108,6 +1548,11 @@
         "url": "images/optimised/2018oxcam-3e5caee8-1440.webp",
         "width": 1440,
         "height": 606
+      },
+      {
+        "url": "images/optimised/2018oxcam-3e5caee8-1709.webp",
+        "width": 1709,
+        "height": 719
       }
     ]
   },
@@ -1130,6 +1575,11 @@
         "url": "images/optimised/2019ox-3e74cbb2-1440.webp",
         "width": 1440,
         "height": 913
+      },
+      {
+        "url": "images/optimised/2019ox-3e74cbb2-1776.webp",
+        "width": 1776,
+        "height": 1126
       }
     ]
   },

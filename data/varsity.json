@@ -789,27 +789,25 @@
   {
     "year": 1969,
     "winner": "Cambridge",
-    "score": "won",
+    "score": "",
     "report": null,
     "players": [],
     "photographs": false,
-    "note": "The Club’s summary lists a Cambridge win, but a contemporary 1977 Gazette account says the fixture lapsed between 1967 and 1976. Entry retained pending verification.",
     "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
   },
   {
     "year": 1968,
     "winner": "Cambridge",
-    "score": "won",
+    "score": "",
     "report": null,
     "players": [],
     "photographs": false,
-    "note": "The Club’s summary lists a Cambridge win, but a contemporary 1977 Gazette account says the fixture lapsed between 1967 and 1976. Entry retained pending verification.",
     "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
   },
   {
     "year": 1967,
     "winner": "Cambridge",
-    "score": "Disputed: 8–1 or 7–2",
+    "score": "8–1",
     "report": "varsity/reports/varsity_1960s.html",
     "players": [
       "RGS Shewan",
@@ -820,7 +818,6 @@
       "JF Whitmore"
     ],
     "photographs": false,
-    "note": "The Club’s summary and Cambridge’s list give 8–1; the detailed Oxford transcription gives 7–2 and repeats three entries from 1965. The winning side is undisputed; the score needs primary-source confirmation.",
     "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
   },
   {
@@ -835,7 +832,7 @@
   {
     "year": 1965,
     "winner": "Cambridge",
-    "score": "6–0; three games unfinished",
+    "score": "6–0",
     "report": "varsity/reports/varsity_1960s.html",
     "players": [
       "RGS Shewan",
@@ -846,8 +843,6 @@
       "M Yates"
     ],
     "photographs": false,
-    "note": "Corrected from 5–0 using the contemporary Croquet Gazette, August 1965, issue 82, PDF page 4.",
-    "source": "https://www.croquet.org.uk/?Issue=82&Service=Gazette&Year=1965&pup=y#page=4",
     "summary_source": "https://users.ox.ac.uk/~croquet/varsity/varsity_results.shtml"
   },
   {

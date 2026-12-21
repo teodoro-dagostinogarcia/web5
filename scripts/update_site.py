@@ -283,6 +283,10 @@ def render_images(source, url):
                 attrs["sizes"] = "(max-width: 900px) calc(100vw - 72px), (max-width: 1200px) calc(100vw - 360px), 960px"
                 if attrs.get("data-size") == "card":
                     attrs["sizes"] = "(max-width: 600px) calc(100vw - 32px), 360px"
+                if attrs.get("data-size") == "mosaic":
+                    attrs["sizes"] = "(max-width: 600px) 100vw, (max-width: 900px) 50vw, 400px"
+                if attrs.get("data-size") == "mosaic-wide":
+                    attrs["sizes"] = "(max-width: 900px) 100vw, 800px"
                 if attrs.get("data-size") == "half":
                     attrs["sizes"] = "(max-width: 900px) 100vw, 50vw"
                 if attrs.get("fetchpriority") == "high":
@@ -302,6 +306,7 @@ class Page(HTMLParser):
         self.in_main = False
         self.in_heading = False
         self.nav_depth = 0
+        self.in_caption = False
         self.heading = []
         self.text = []
 
@@ -312,6 +317,8 @@ class Page(HTMLParser):
             self.in_heading = True
         if self.in_main and tag == "nav":
             self.nav_depth += 1
+        if tag == "figcaption":
+            self.in_caption = True
 
     def handle_endtag(self, tag):
         if tag == "main":
@@ -320,11 +327,14 @@ class Page(HTMLParser):
             self.in_heading = False
         if self.in_main and tag == "nav":
             self.nav_depth = max(0, self.nav_depth - 1)
+        if tag == "figcaption":
+            self.in_caption = False
 
     def handle_data(self, text):
         if self.in_heading:
             self.heading.append(text)
-        if self.in_main and not self.nav_depth:
+        # Photo captions and credits make poor search snippets.
+        if self.in_main and not self.nav_depth and not self.in_caption:
             self.text.append(text)
 
 

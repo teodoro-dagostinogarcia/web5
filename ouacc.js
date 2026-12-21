@@ -39,20 +39,31 @@ document.addEventListener("DOMContentLoaded", function () {
         if (!button || !menu) return;
         menu.id = "nav-submenu-" + index;
         button.setAttribute("aria-controls", menu.id);
-        group.addEventListener("pointerenter", function () {
-            if (!compactMenu.matches) {
-                closeGroups();
-                group.classList.remove("is-dismissed");
-                group.classList.add("is-open");
-                button.setAttribute("aria-expanded", "true");
-            }
+        // A short grace period lets the pointer travel diagonally into the menu.
+        let closeTimer = null;
+        group.addEventListener("pointerenter", function (event) {
+            if (compactMenu.matches || event.pointerType === "touch") return;
+            clearTimeout(closeTimer);
+            groups.forEach(function (other) {
+                if (other === group) return;
+                other.classList.remove("is-open");
+                other.classList.add("is-dismissed");
+                const otherButton = other.querySelector(".nav-caret");
+                if (otherButton) otherButton.setAttribute("aria-expanded", "false");
+            });
+            group.classList.remove("is-dismissed");
+            group.classList.add("is-open");
+            button.setAttribute("aria-expanded", "true");
         });
-        group.addEventListener("pointerleave", function () {
-            if (!compactMenu.matches && !group.contains(document.activeElement)) {
+        group.addEventListener("pointerleave", function (event) {
+            if (compactMenu.matches || event.pointerType === "touch") return;
+            clearTimeout(closeTimer);
+            closeTimer = setTimeout(function () {
+                if (group.matches(":hover") || group.contains(document.activeElement)) return;
                 group.classList.remove("is-open");
                 group.classList.add("is-dismissed");
                 button.setAttribute("aria-expanded", "false");
-            }
+            }, 260);
         });
         group.addEventListener("focusin", function () {
             group.classList.remove("is-dismissed");
