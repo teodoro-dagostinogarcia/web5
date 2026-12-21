@@ -18,7 +18,8 @@ document.addEventListener("DOMContentLoaded", async function () {
     const next = new URLSearchParams();
     if (q) next.set("q", q);
     if (scope && scope.value === "current") next.set("scope", "current");
-    history.replaceState({}, "", location.pathname + (next.size ? "?" + next : ""));
+    const queryString = next.toString(); // URLSearchParams.size is missing in older Safari
+    history.replaceState({}, "", location.pathname + (queryString ? "?" + queryString : ""));
     render(q);
   }
   form.addEventListener("submit", function (event) {
@@ -96,7 +97,8 @@ document.addEventListener("DOMContentLoaded", async function () {
       ? "Showing 30 of " + ranked.length + " results. Refine your search to narrow the results."
       : ranked.length + " result" + (ranked.length === 1 ? "" : "s");
     if (!ranked.length) {
-      results.innerHTML = '<p class="no-results">No pages matched your search. Try fewer words or a broader topic, or include historical records when looking for past players and events.</p>';
+      results.innerHTML = '<p class="no-results">No pages matched your search. Try fewer words or a broader topic' +
+        (scope && scope.value === "current" ? ', or search all pages to include historical records of past players and events.' : '.') + '</p>';
       return;
     }
 

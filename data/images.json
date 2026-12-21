@@ -833,28 +833,6 @@
       }
     ]
   },
-  "images/Hurlingham.jpg": {
-    "sha256": "958407ed5eec7efe8b144f5d63ae0bcfa0610d9c9dadd2dfb49721b936fd55a4",
-    "width": 1200,
-    "height": 799,
-    "variants": [
-      {
-        "url": "images/optimised/hurlingham-8d14966a-480.webp",
-        "width": 480,
-        "height": 320
-      },
-      {
-        "url": "images/optimised/hurlingham-8d14966a-960.webp",
-        "width": 960,
-        "height": 639
-      },
-      {
-        "url": "images/optimised/hurlingham-8d14966a-1200.webp",
-        "width": 1200,
-        "height": 799
-      }
-    ]
-  },
   "images/lawn.gif": {
     "sha256": "dee007db4035102de9f70966e9523536a6395b5284f7ca5ecf8d37fda362959d",
     "width": 321,
@@ -1366,6 +1344,33 @@
         "url": "images/optimised/2014-0cc8d1ba-2400.webp",
         "width": 2400,
         "height": 1800
+      }
+    ]
+  },
+  "varsity/pictures/2015/photo[1].jpg": {
+    "sha256": "0fce8663c267b1906b307d726da14ebe44f206d5c9d1d0f9f11ea2349e7ea491",
+    "width": 6016,
+    "height": 4000,
+    "variants": [
+      {
+        "url": "images/optimised/photo-1-73340b7e-480.webp",
+        "width": 480,
+        "height": 319
+      },
+      {
+        "url": "images/optimised/photo-1-73340b7e-960.webp",
+        "width": 960,
+        "height": 638
+      },
+      {
+        "url": "images/optimised/photo-1-73340b7e-1440.webp",
+        "width": 1440,
+        "height": 957
+      },
+      {
+        "url": "images/optimised/photo-1-73340b7e-2400.webp",
+        "width": 2400,
+        "height": 1596
       }
     ]
   },
