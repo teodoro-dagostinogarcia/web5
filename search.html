@@ -142,7 +142,15 @@
           Try a player’s name, an event, a place or a topic, such as “Cuppers” or “handicap”.
         </p>
 
+        <div class="search-scope">
+          <label for="search-scope">Search in</label>
+          <select id="search-scope" name="scope">
+            <option value="all">All pages</option>
+            <option value="current">Current information</option>
+          </select>
+        </div>
       </form>
+      <noscript><p>Search needs JavaScript. Use the navigation and footer links to browse the website.</p></noscript>
 
 
       <p id="search-status" class="search-status" aria-live="polite"></p>

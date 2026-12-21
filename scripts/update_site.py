@@ -140,7 +140,8 @@ def render_varsity(name, url):
             cells[-1] += '<p class="record-note">' + html_escape(row["note"]) + '</p>'
         rows.append('<tr id="year' + year + '"><th scope="row">' + year + '</th>' + ''.join('<td>' + c + '</td>' for c in cells) + '<td>' + related(row) + '</td></tr>')
     caption = "Recorded Varsity match results" if name == "varsity_results" else "Recorded Oxford Varsity teams"
-    return '<div class="table-scroll" role="region" aria-label="' + caption + ': horizontal scrolling available" tabindex="0"><table><caption>' + caption + '</caption><thead><tr>' + ''.join('<th scope="col">' + h + '</th>' for h in heads) + '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div>'
+    table_class = name.replace("_", "-")
+    return '<div class="table-scroll" role="region" aria-label="' + caption + ': horizontal scrolling available" tabindex="0"><table class="' + table_class + '"><caption>' + caption + '</caption><thead><tr>' + ''.join('<th scope="col">' + h + '</th>' for h in heads) + '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div>'
 
 
 def render_page(source, url, templates):
@@ -373,7 +374,7 @@ def main():
             "text": re.sub(r"\s+([.,;:!?)\]])", r"\1", " ".join(" ".join(page.text).split())),
             "section": {"club": "The Club", "play": "Learn", "cuppers": "Cuppers",
                         "varsity": "Varsity", "fixtures": "Fixtures", "members": "Members", "home": "Home"}.get(section_for(url), "The Club"),
-            "archive": page_family(url) == "archive" or url in {"college/join.html", "oucc/constitution.html", "oucc/codeofconduct.html"},
+            "archive": page_family(url) == "archive" or "/history/" in url or url in {"oucc/history.html", "college/join.html", "oucc/constitution.html", "oucc/codeofconduct.html"},
         })
 
     update(ROOT / "search-index.json", json.dumps(entries, ensure_ascii=False, indent=2) + "\n")

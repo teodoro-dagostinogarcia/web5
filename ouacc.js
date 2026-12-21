@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", function () {
         button.addEventListener("click", function (event) {
             event.preventDefault();
             // A mouse click on a caret already opened by hover should keep the menu open.
-            if (!compactMenu.matches && event.detail > 0 && group.matches(":hover")) {
+            if (!compactMenu.matches && event.detail > 0 && event.pointerType !== "touch" && group.matches(":hover")) {
                 group.classList.remove("is-dismissed");
                 group.classList.add("is-open");
                 button.setAttribute("aria-expanded", "true");
@@ -105,7 +105,12 @@ document.addEventListener("DOMContentLoaded", function () {
     document.addEventListener("keydown", function (event) {
         if (event.key === "Escape") {
             const activeGroup = document.activeElement.closest(".nav-group");
-            if (toggle && nav && nav.classList.contains("is-open")) {
+            if (activeGroup && activeGroup.classList.contains("is-open")) {
+                event.preventDefault();
+                closeGroups();
+                activeGroup.querySelector(".nav-caret").focus();
+                return;
+            } else if (toggle && nav && nav.classList.contains("is-open")) {
                 toggle.focus();
             } else if (activeGroup) {
                 activeGroup.querySelector(".nav-caret").focus();
@@ -116,6 +121,39 @@ document.addEventListener("DOMContentLoaded", function () {
                 nav.classList.remove("is-open");
             }
         }
+    });
+
+    // Close the compact disclosure once keyboard focus moves back into the page.
+    const navShell = document.querySelector(".nav-shell");
+    if (navShell) navShell.addEventListener("focusout", function (event) {
+        if (!event.relatedTarget || navShell.contains(event.relatedTarget)) return;
+        closeGroups();
+        if (nav && toggle) {
+            nav.classList.remove("is-open");
+            toggle.setAttribute("aria-expanded", "false");
+        }
+    });
+
+    // Only advertise scrolling when a table actually exceeds its container.
+    const tableRegions = document.querySelectorAll(".table-scroll");
+    tableRegions.forEach(function (region) {
+        const hint = document.createElement("p");
+        hint.className = "table-scroll-hint";
+        hint.textContent = "Scroll sideways to see all columns.";
+        hint.hidden = true;
+        region.before(hint);
+        function updateOverflow() {
+            const overflows = region.scrollWidth > region.clientWidth + 1;
+            hint.hidden = !overflows;
+            region.classList.toggle("has-overflow", overflows);
+        }
+        if (window.ResizeObserver) {
+            const observer = new ResizeObserver(updateOverflow);
+            observer.observe(region);
+            const table = region.querySelector("table");
+            if (table) observer.observe(table);
+        } else window.addEventListener("resize", updateOverflow, { passive: true });
+        updateOverflow();
     });
 
     // Keep hash links usable when their destination is inside a collapsed record.
