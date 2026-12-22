@@ -384,11 +384,14 @@ body[data-page-type="utility"] .page-grid { grid-template-columns: minmax(0,1fr)
 .key-facts dd > span { display: block; margin-top: 6px; color: var(--muted); font-size: var(--fs-small); }
 
 .editorial, .club-life { max-width: var(--max); margin: auto; padding: 88px var(--gutter) 0; }
-.editorial-head, .club-life-head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 24px 56px; align-items: center; margin-bottom: 36px; }
 .editorial h2, .club-life h2, .feature-copy h2, .membership-callout h2 { margin: 0; color: var(--navy-900); font-family: var(--serif); font-size: var(--fs-section); font-weight: 400; letter-spacing: -.012em; line-height: 1.2; text-wrap: balance; }
-.editorial .lead { max-width: var(--measure); margin: 0 0 12px; color: var(--ink-soft); font-size: 18px; }
-.editorial .game-introduction, .club-life-head p { max-width: var(--measure); margin: 0; color: var(--muted); font-size: 16px; line-height: 1.65; }
-.club-life-head p { font-size: 18px; color: var(--ink-soft); }
+/* Section intros: a hairline frames the pair; the copy's first line sits level with
+   the heading's first line (label height + gap = --intro-offset). */
+.editorial-head, .club-life-head { --intro-offset: 30px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 72px; align-items: start; margin-bottom: 44px; padding-top: 28px; border-top: 1px solid var(--stone-300); }
+.editorial-head h2, .club-life-head h2 { max-width: 20ch; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.12; letter-spacing: -.016em; }
+.editorial-head > :last-child, .club-life-head > p { max-width: 54ch; margin: 0; padding-top: calc(var(--intro-offset) - 5px); }
+.editorial-head .lead, .club-life-head > p { margin: 0; color: var(--ink); font-size: 19px; line-height: 1.6; text-wrap: pretty; }
+.editorial-head .game-introduction { margin: 16px 0 0; color: var(--muted); font-size: 16px; line-height: 1.65; text-wrap: pretty; }
 
 .three-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px; }
 .news-card { position: relative; display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--stone-200); border-radius: var(--radius-lg); background: var(--white); box-shadow: var(--shadow-sm); transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
@@ -540,6 +543,8 @@ mark { padding: 0 2px; border-radius: 3px; color: inherit; background: var(--gol
     .sponsor-rail p { margin: 0; }
     .sponsor-resource { grid-column: 2; margin-top: 8px !important; }
     .editorial-head, .club-life-head { grid-template-columns: 1fr; }
+    .editorial-head h2, .club-life-head h2 { max-width: 22ch; }
+    .editorial-head > :last-child, .club-life-head > p { padding-top: 0; }
     .three-grid { grid-template-columns: 1fr; gap: 24px; }
     .news-card { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); grid-template-rows: auto auto 1fr auto; }
     .news-card-media { grid-column: 1; grid-row: 1 / -1; display: flex; flex-direction: column; }
@@ -616,7 +621,8 @@ mark { padding: 0 2px; border-radius: 3px; color: inherit; background: var(--gol
     .home-actions .button { flex: 1 1 100%; }
     .key-facts-inner { margin-top: -52px; padding: 24px 22px; }
     .editorial, .club-life { padding-top: 56px; }
-    .editorial-head, .club-life-head { margin-bottom: 32px; }
+    .editorial-head, .club-life-head { margin-bottom: 32px; padding-top: 22px; }
+    .editorial-head .lead, .club-life-head > p { font-size: 18px; }
     .three-grid { grid-template-columns: 1fr; gap: 20px; }
     .news-card { display: flex; flex-direction: column; }
     .news-card-media { display: block; }
